@@ -1,0 +1,79 @@
+ARABIC DIALECTOMETRY: SUMMARY OF WORK AND METHODS
+=================================================
+
+1. DATA
+- Swadesh-100 word lists for 18 varieties: MSA plus 17 dialects (Emirati, Qatari,
+  Kuwaiti, Saudi/Najdi, Omani, Yemeni, Iraqi, Syrian, Lebanese, Palestinian,
+  Jordanian, Egyptian, Sudanese, Libyan, Tunisian, Algerian, Moroccan).
+  Each file is Data/<variety>.csv.
+- Words are written as pronounced in a reference city, using a phonemic
+  romanization with one character per sound, so one sound change = one edit.
+  Rules are in Data/README.md; validate with scripts/validate_data.py.
+- The lists were compiled from model knowledge. They were then checked against
+  published sources (section 5), which led to 45 corrections. 112 entries are
+  still flagged "uncertain". The Qatari list is nearly a copy of Emirati
+  (distance 0.007, an artifact).
+
+2. DISTANCE CALCULATION
+- Each word pair: Levenshtein edit distance (insertions, deletions and
+  substitutions each cost 1), divided by the length of the longer word
+  (LDN, as in ASJP). Computed with rapidfuzz.
+- Each pair of varieties: the mean LDN over the 100 concepts. This gives an
+  18 x 18 distance matrix.
+- Alternative normalizations, for comparison:
+    * divide by alignment length (Heeringa 2004)
+    * raw edit count
+    * LDND: divide by the mean LDN between different-concept word pairs,
+      which corrects for chance similarity (Wichmann et al. 2010)
+  All four produce nearly the same matrix (r >= 0.998) and the same tree.
+
+3. CLASSIFICATION AND PLOTS
+- Heatmap of the distance matrix.
+- UPGMA dendrogram: average-linkage clustering (scipy). Cophenetic r = 0.91
+  (how well the tree reproduces the distances).
+- Distance network: Kamada-Kawai layout with edge lengths set to the distances.
+- NeighborNet (Bryant & Moulton 2004, via SplitsPy). Shows conflicting signal
+  that a tree cannot. Least-squares fit 99.9%.
+- MSA is treated as a reference point rather than a dialect. It is left out of
+  the robustness trees, and each dialect's distance to MSA is plotted
+  separately with 95% intervals.
+
+4. ROBUSTNESS CHECKS (scripts/robustness.py, scripts/validation.py)
+- Bootstrap: resample the 100 concepts with replacement 1000 times (seed 0)
+  and rebuild the tree each time. Support = % of trees containing a group.
+- Rerun with all "uncertain" entries dropped.
+- Mantel test against log great-circle distance between reference cities:
+  r = 0.80, p = 0.0001.
+- Other clustering methods: Neighbor-Joining, Ward, complete and single linkage.
+- Noisy clustering (Nerbonne et al. 2008): noise up to 0.2 x the standard
+  deviation of the distances, 1000 runs.
+- Leave-one-semantic-field-out jackknife (8 fields).
+
+5. CHECK AGAINST PUBLISHED SOURCES (scripts/external_check.py)
+- Sources: Ratcliffe 2021, "The glottometrics of Arabic" (dictionary-based
+  Swadesh lists), and the ASJP database v21. Both are CC-BY.
+- The comparison uses a coarse shared transcription, so differences in
+  spelling convention do not count as disagreements.
+- Before corrections, 83% of our entries agreed with the sources; for entries
+  we had flagged "uncertain", only 37% agreed.
+- 45 entries were corrected. A published form was adopted only when the source
+  describes the same reference city and the concept matches exactly. Each
+  change is recorded in the entry's notes.
+
+6. MAIN RESULTS (dialects, after corrections)
+- Robust groups (>= 86% bootstrap support and stable under all checks):
+  Maghreb (Moroccan+Algerian, Libyan+Tunisian), Levant
+  (Syrian, Lebanese, Palestinian, Jordanian), Gulf core
+  (Emirati, Qatari, Kuwaiti), and Gulf+Iraqi.
+- Weaker groups: Gulf with Omani (71%); Egyptian+Sudanese ("Nile") (43%);
+  Nile+Levant (31%). Yemeni stands apart from the other eastern dialects.
+- Distance to MSA: smallest for Yemeni and Omani (~0.30); about 0.36-0.41
+  for most eastern dialects; largest for Algerian and Moroccan (~0.56).
+
+7. LIMITATIONS
+- No native-speaker verification. Some published sources are old (1960s).
+- No same-city source was available for Omani, Qatari, Jordanian or Beirut.
+- Swadesh-100 is small and was designed for comparing separate languages, so
+  higher-level groupings remain uncertain.
+
+Outputs: results/ (CSV tables and PNG figures). Commands: see CLAUDE.md.

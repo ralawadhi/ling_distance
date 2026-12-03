@@ -1,0 +1,17 @@
+clade,pronouns & function words,quantity & size,people & animals,plants,body,verbs,nature,properties & other
+Algerian + Moroccan,True,True,True,True,True,True,True,True
+Emirati + Qatari,True,True,True,True,True,True,True,True
+Lebanese + Palestinian,True,True,True,True,True,True,True,True
+Libyan + Tunisian,True,True,True,True,True,True,True,True
+Nile,True,False,True,True,True,False,True,True
+Emirati + Qatari + Kuwaiti,True,True,True,True,True,True,True,True
+Syrian + Lebanese + Palestinian,True,True,True,True,True,True,True,True
+Emirati + Qatari + Kuwaiti + Saudi (Najdi),True,True,True,True,True,True,True,True
+Levant,True,True,True,True,True,True,True,True
+Maghreb,True,True,True,True,True,True,True,True
+Gulf,True,True,True,True,True,True,True,True
+Gulf + Iraqi,True,True,True,True,True,True,True,True
+Levant + Nile,True,False,True,True,True,False,True,True
+Gulf + Iraqi + Levant + Nile,True,True,True,True,True,False,True,True
+Gulf + Yemeni + Iraqi + Levant + Nile,True,True,True,True,True,True,True,True
+(concepts in field),9,6,7,5,26,19,15,13

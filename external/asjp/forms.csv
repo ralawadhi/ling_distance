@@ -1,0 +1,564 @@
+ID,Local_ID,Language_ID,Parameter_ID,Value,Form,Segments,Comment,Source,Cognacy,Loan,Graphemes,Profile,gloss_in_source
+ARABIC_GULF_SPOKEN-1-1,,ARABIC_GULF_SPOKEN,1,ana,ana,ɐ n ɐ,,425,,false,^ a n a $,default,I
+ARABIC_GULF_SPOKEN-2-1,,ARABIC_GULF_SPOKEN,2,inta,inta,i n t ɐ,,425,,false,^ i n t a $,default,you
+ARABIC_GULF_SPOKEN-2-2,,ARABIC_GULF_SPOKEN,2,inti,inti,i n t i,,425,,false,^ i n t i $,default,you
+ARABIC_GULF_SPOKEN-3-1,,ARABIC_GULF_SPOKEN,3,ihna,ihna,i h n ɐ,,425,,false,^ i h n a $,default,we
+ARABIC_GULF_SPOKEN-11-1,,ARABIC_GULF_SPOKEN,11,wahid,wahid,w ɐ h i d,,425,,false,^ w a h i d $,default,one
+ARABIC_GULF_SPOKEN-12-1,,ARABIC_GULF_SPOKEN,12,i8nen,i8nen,i θ n e n,,425,,false,^ i 8 n e n $,default,two
+ARABIC_GULF_SPOKEN-18-1,,ARABIC_GULF_SPOKEN,18,nafar,nafar,n ɐ f ɐ r,,425,,false,^ n a f a r $,default,person
+ARABIC_GULF_SPOKEN-19-1,,ARABIC_GULF_SPOKEN,19,simaC,simaC,s i m ɐ tʃ,,425,,false,^ s i m a C $,default,fish
+ARABIC_GULF_SPOKEN-21-1,,ARABIC_GULF_SPOKEN,21,Calb,Calb,tʃ ɐ l b,,425,,false,^ C a l b $,default,dog
+ARABIC_GULF_SPOKEN-22-1,,ARABIC_GULF_SPOKEN,22,gamla,gamla,g ɐ m l ɐ,,425,,false,^ g a m l a $,default,louse
+ARABIC_GULF_SPOKEN-23-1,,ARABIC_GULF_SPOKEN,23,Sijara,Sijara,ʃ i dʒ ɐ r ɐ,,425,,false,^ S i j a r a $,default,tree
+ARABIC_GULF_SPOKEN-25-1,,ARABIC_GULF_SPOKEN,25,wriga,wriga,w r i g ɐ,,425,,false,^ w r i g a $,default,leaf
+ARABIC_GULF_SPOKEN-28-1,,ARABIC_GULF_SPOKEN,28,jild,jild,dʒ i l d,,425,,false,^ j i l d $,default,skin
+ARABIC_GULF_SPOKEN-30-1,,ARABIC_GULF_SPOKEN,30,dam,dam,d ɐ m,,425,,false,^ d a m $,default,blood
+ARABIC_GULF_SPOKEN-31-1,,ARABIC_GULF_SPOKEN,31,xa8im,xa8im,x ɐ θ i m,,425,,false,^ x a 8 i m $,default,bone
+ARABIC_GULF_SPOKEN-34-1,,ARABIC_GULF_SPOKEN,34,garn,garn,g ɐ r n,,425,,false,^ g a r n $,default,horn
+ARABIC_GULF_SPOKEN-39-1,,ARABIC_GULF_SPOKEN,39,idhin,idhin,i d h i n,,425,,false,^ i d h i n $,default,ear
+ARABIC_GULF_SPOKEN-40-1,,ARABIC_GULF_SPOKEN,40,xen,xen,x e n,,425,,false,^ x e n $,default,eye
+ARABIC_GULF_SPOKEN-41-1,,ARABIC_GULF_SPOKEN,41,xaSim,xaSim,x ɐ ʃ i m,,425,,false,^ x a S i m $,default,nose
+ARABIC_GULF_SPOKEN-43-1,,ARABIC_GULF_SPOKEN,43,sin,sin,s i n,,425,,false,^ s i n $,default,tooth
+ARABIC_GULF_SPOKEN-44-1,,ARABIC_GULF_SPOKEN,44,lisan,lisan,l i s ɐ n,,425,,false,^ l i s a n $,default,tongue
+ARABIC_GULF_SPOKEN-47-1,,ARABIC_GULF_SPOKEN,47,rikba,rikba,r i k b ɐ,,425,,false,^ r i k b a $,default,knee
+ARABIC_GULF_SPOKEN-48-1,,ARABIC_GULF_SPOKEN,48,yad,yad,j ɐ d,,425,,false,^ y a d $,default,hand
+ARABIC_GULF_SPOKEN-51-1,,ARABIC_GULF_SPOKEN,51,sadir,sadir,s ɐ d i r,,425,,false,^ s a d i r $,default,breast
+ARABIC_GULF_SPOKEN-53-1,,ARABIC_GULF_SPOKEN,53,Cibd,Cibd,tʃ i b d,,425,,false,^ C i b d $,default,liver
+ARABIC_GULF_SPOKEN-54-1,,ARABIC_GULF_SPOKEN,54,Sarab,Sarab,ʃ ɐ r ɐ b,,425,,false,^ S a r a b $,default,drink
+ARABIC_GULF_SPOKEN-57-1,,ARABIC_GULF_SPOKEN,57,Saf,Saf,ʃ ɐ f,,425,,false,^ S a f $,default,see
+ARABIC_GULF_SPOKEN-58-1,,ARABIC_GULF_SPOKEN,58,simax,simax,s i m ɐ x,,425,,false,^ s i m a x $,default,hear
+ARABIC_GULF_SPOKEN-61-1,,ARABIC_GULF_SPOKEN,61,mat,mat,m ɐ t,,425,,false,^ m a t $,default,die
+ARABIC_GULF_SPOKEN-66-1,,ARABIC_GULF_SPOKEN,66,ja,ja,dʒ ɐ,,425,,false,^ j a $,default,come
+ARABIC_GULF_SPOKEN-72-1,,ARABIC_GULF_SPOKEN,72,Sams,Sams,ʃ ɐ m s,,425,,false,^ S a m s $,default,sun
+ARABIC_GULF_SPOKEN-74-1,,ARABIC_GULF_SPOKEN,74,najma,najma,n ɐ dʒ m ɐ,,425,,false,^ n a j m a $,default,star
+ARABIC_GULF_SPOKEN-75-1,,ARABIC_GULF_SPOKEN,75,may,may,m ɐ j,,425,,false,^ m a y $,default,water
+ARABIC_GULF_SPOKEN-77-1,,ARABIC_GULF_SPOKEN,77,hajar,hajar,h ɐ dʒ ɐ r,,425,,false,^ h a j a r $,default,stone
+ARABIC_GULF_SPOKEN-82-1,,ARABIC_GULF_SPOKEN,82,nar,nar,n ɐ r,,425,,false,^ n a r $,default,fire
+ARABIC_GULF_SPOKEN-82-2,,ARABIC_GULF_SPOKEN,82,dav,dav,d ɐ v,,425,,false,^ d a v $,default,fire
+ARABIC_GULF_SPOKEN-85-1,,ARABIC_GULF_SPOKEN,85,tarig,tarig,t ɐ r i g,,425,,false,^ t a r i g $,default,path
+ARABIC_GULF_SPOKEN-86-1,,ARABIC_GULF_SPOKEN,86,jibal,jibal,dʒ i b ɐ l,,425,,false,^ j i b a l $,default,mountain
+ARABIC_GULF_SPOKEN-92-1,,ARABIC_GULF_SPOKEN,92,lel,lel,l e l,,425,,false,^ l e l $,default,night
+ARABIC_GULF_SPOKEN-95-1,,ARABIC_GULF_SPOKEN,95,matrus,matrus,m ɐ t r u s,,425,,false,^ m a t r u s $,default,full
+ARABIC_GULF_SPOKEN-96-1,,ARABIC_GULF_SPOKEN,96,jadid,jadid,dʒ ɐ d i d,,425,,false,^ j a d i d $,default,new
+ARABIC_GULF_SPOKEN-100-1,,ARABIC_GULF_SPOKEN,100,isim,isim,i s i m,,425,,false,^ i s i m $,default,name
+ARABIC_LIBYAN_SPOKEN-1-1,,ARABIC_LIBYAN_SPOKEN,1,ana,ana,ɐ n ɐ,,427,,false,^ a n a $,default,I
+ARABIC_LIBYAN_SPOKEN-1-2,,ARABIC_LIBYAN_SPOKEN,1,na,na,n ɐ,,427,,false,^ n a $,default,I
+ARABIC_LIBYAN_SPOKEN-1-3,,ARABIC_LIBYAN_SPOKEN,1,no,no,n o,,427,,false,^ n o $,default,I
+ARABIC_LIBYAN_SPOKEN-2-1,,ARABIC_LIBYAN_SPOKEN,2,inta,inta,i n t ɐ,,427,,false,^ i n t a $,default,you
+ARABIC_LIBYAN_SPOKEN-2-2,,ARABIC_LIBYAN_SPOKEN,2,inti,inti,i n t i,,427,,false,^ i n t i $,default,you
+ARABIC_LIBYAN_SPOKEN-3-1,,ARABIC_LIBYAN_SPOKEN,3,nihna,nihna,n i h n ɐ,,427,,false,^ n i h n a $,default,we
+ARABIC_LIBYAN_SPOKEN-11-1,,ARABIC_LIBYAN_SPOKEN,11,wohxad,wohxad,w o h x ɐ d,,427,,false,^ w o h x a d $,default,one
+ARABIC_LIBYAN_SPOKEN-12-1,,ARABIC_LIBYAN_SPOKEN,12,i8nen,i8nen,i θ n e n,,427,,false,^ i 8 n e n $,default,two
+ARABIC_LIBYAN_SPOKEN-19-1,,ARABIC_LIBYAN_SPOKEN,19,hxut,hxut,h x u t,,427,,false,^ h x u t $,default,fish
+ARABIC_LIBYAN_SPOKEN-21-1,,ARABIC_LIBYAN_SPOKEN,21,kalib,kalib,k ɐ l i b,,427,,false,^ k a l i b $,default,dog
+ARABIC_LIBYAN_SPOKEN-23-1,,ARABIC_LIBYAN_SPOKEN,23,SuZor,SuZor,ʃ u ʒ o r,,427,,false,^ S u Z o r $,default,tree
+ARABIC_LIBYAN_SPOKEN-25-1,,ARABIC_LIBYAN_SPOKEN,25,urugo,urugo,u r u g o,,427,,false,^ u r u g o $,default,leaf
+ARABIC_LIBYAN_SPOKEN-28-1,,ARABIC_LIBYAN_SPOKEN,28,Zilid,Zilid,ʒ i l i d,,427,,false,^ Z i l i d $,default,skin
+ARABIC_LIBYAN_SPOKEN-30-1,,ARABIC_LIBYAN_SPOKEN,30,dam,dam,d ɐ m,,427,,false,^ d a m $,default,blood
+ARABIC_LIBYAN_SPOKEN-31-1,,ARABIC_LIBYAN_SPOKEN,31,Xodxum,Xodxum,χ o d x u m,,427,,false,^ X o d x u m $,default,bone
+ARABIC_LIBYAN_SPOKEN-34-1,,ARABIC_LIBYAN_SPOKEN,34,gorun,gorun,g o r u n,,427,,false,^ g o r u n $,default,horn
+ARABIC_LIBYAN_SPOKEN-39-1,,ARABIC_LIBYAN_SPOKEN,39,wi8in,wi8in,w i θ i n,,427,,false,^ w i 8 i n $,default,ear
+ARABIC_LIBYAN_SPOKEN-40-1,,ARABIC_LIBYAN_SPOKEN,40,Xayn,Xayn,χ ɐ j n,,427,,false,^ X a y n $,default,eye
+ARABIC_LIBYAN_SPOKEN-41-1,,ARABIC_LIBYAN_SPOKEN,41,xoSim,xoSim,x o ʃ i m,,427,,false,^ x o S i m $,default,nose
+ARABIC_LIBYAN_SPOKEN-43-1,,ARABIC_LIBYAN_SPOKEN,43,sinn,sinn,s i n n,,427,,false,^ s i n n $,default,tooth
+ARABIC_LIBYAN_SPOKEN-44-1,,ARABIC_LIBYAN_SPOKEN,44,ilsan,ilsan,i l s ɐ n,,427,,false,^ i l s a n $,default,tongue
+ARABIC_LIBYAN_SPOKEN-47-1,,ARABIC_LIBYAN_SPOKEN,47,rukbo,rukbo,r u k b o,,427,,false,^ r u k b o $,default,knee
+ARABIC_LIBYAN_SPOKEN-48-1,,ARABIC_LIBYAN_SPOKEN,48,yad,yad,j ɐ d,,427,,false,^ y a d $,default,hand
+ARABIC_LIBYAN_SPOKEN-53-1,,ARABIC_LIBYAN_SPOKEN,53,kabda,kabda,k ɐ b d ɐ,,427,,false,^ k a b d a $,default,liver
+ARABIC_LIBYAN_SPOKEN-54-1,,ARABIC_LIBYAN_SPOKEN,54,iSrib,iSrib,i ʃ r i b,,427,,false,^ i S r i b $,default,drink
+ARABIC_LIBYAN_SPOKEN-57-1,,ARABIC_LIBYAN_SPOKEN,57,Sap,Sap,ʃ ɐ p,,427,,false,^ S a p $,default,see
+ARABIC_LIBYAN_SPOKEN-58-1,,ARABIC_LIBYAN_SPOKEN,58,ismiX,ismiX,i s m i χ,,427,,false,^ i s m i X $,default,hear
+ARABIC_LIBYAN_SPOKEN-61-1,,ARABIC_LIBYAN_SPOKEN,61,mat,mat,m ɐ t,,427,,false,^ m a t $,default,die
+ARABIC_LIBYAN_SPOKEN-66-1,,ARABIC_LIBYAN_SPOKEN,66,Za,Za,ʒ ɐ,,427,,false,^ Z a $,default,come
+ARABIC_LIBYAN_SPOKEN-72-1,,ARABIC_LIBYAN_SPOKEN,72,Samis,Samis,ʃ ɐ m i s,,427,,false,^ S a m i s $,default,sun
+ARABIC_LIBYAN_SPOKEN-74-1,,ARABIC_LIBYAN_SPOKEN,74,najma,najma,n ɐ dʒ m ɐ,,427,,false,^ n a j m a $,default,star
+ARABIC_LIBYAN_SPOKEN-82-1,,ARABIC_LIBYAN_SPOKEN,82,nor,nor,n o r,,427,,false,^ n o r $,default,fire
+ARABIC_LIBYAN_SPOKEN-85-1,,ARABIC_LIBYAN_SPOKEN,85,zanga,zanga,z ɐ n g ɐ,,427,,false,^ z a n g a $,default,path
+ARABIC_LIBYAN_SPOKEN-86-1,,ARABIC_LIBYAN_SPOKEN,86,Zibal,Zibal,ʒ i b ɐ l,,427,,false,^ Z i b a l $,default,mountain
+ARABIC_LIBYAN_SPOKEN-96-1,,ARABIC_LIBYAN_SPOKEN,96,jidid,jidid,dʒ i d i d,,427,,false,^ j i d i d $,default,new
+ARABIC_LIBYAN_SPOKEN-100-1,,ARABIC_LIBYAN_SPOKEN,100,isim,isim,i s i m,,427,,false,^ i s i m $,default,name
+ARABIC_NORTH_LEVANTINE_SPOKEN-1-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,1,ani,ani,ɐ n i,,431,,false,^ a n i $,default,I
+ARABIC_NORTH_LEVANTINE_SPOKEN-2-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,2,int,int,i n t,,431,,false,^ i n t $,default,you
+ARABIC_NORTH_LEVANTINE_SPOKEN-2-2,,ARABIC_NORTH_LEVANTINE_SPOKEN,2,int3,int3,i n t ə,,431,,false,^ i n t 3 $,default,you
+ARABIC_NORTH_LEVANTINE_SPOKEN-3-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,3,neXni,neXni,n e χ n i,,431,,false,^ n e X n i $,default,we
+ARABIC_NORTH_LEVANTINE_SPOKEN-11-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,11,w3Xad,w3Xad,w ə χ ɐ d,,431,,false,^ w 3 X a d $,default,one
+ARABIC_NORTH_LEVANTINE_SPOKEN-12-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,12,tneyn,tneyn,t n e j n,,431,,false,^ t n e y n $,default,two
+ARABIC_NORTH_LEVANTINE_SPOKEN-18-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,18,insen,insen,i n s e n,,431,,false,^ i n s e n $,default,person
+ARABIC_NORTH_LEVANTINE_SPOKEN-19-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,19,nun,nun,n u n,,431,,false,^ n u n $,default,fish
+ARABIC_NORTH_LEVANTINE_SPOKEN-21-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,21,kal3b,kal3b,k ɐ l ə b,,431,,false,^ k a l 3 b $,default,dog
+ARABIC_NORTH_LEVANTINE_SPOKEN-22-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,22,amol,amol,ɐ m o l,,431,,false,^ a m o l $,default,louse
+ARABIC_NORTH_LEVANTINE_SPOKEN-23-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,23,SaZar,SaZar,ʃ ɐ ʒ ɐ r,,431,,false,^ S a Z a r $,default,tree
+ARABIC_NORTH_LEVANTINE_SPOKEN-25-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,25,wara7a,wara7a,w ɐ r ɐ ʔ ɐ,,431,,false,^ w a r a 7 a $,default,leaf
+ARABIC_NORTH_LEVANTINE_SPOKEN-28-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,28,Zild,Zild,ʒ i l d,,431,,false,^ Z i l d $,default,skin
+ARABIC_NORTH_LEVANTINE_SPOKEN-30-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,30,dam,dam,d ɐ m,,431,,false,^ d a m $,default,blood
+ARABIC_NORTH_LEVANTINE_SPOKEN-31-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,31,XazX~am,XazX~am,χ ɐ zˠ ɐ m,,431,,false,^ X a zX~ a m $,default,bone
+ARABIC_NORTH_LEVANTINE_SPOKEN-34-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,34,aran,aran,ɐ r ɐ n,,431,,false,^ a r a n $,default,horn
+ARABIC_NORTH_LEVANTINE_SPOKEN-39-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,39,3d3n,3d3n,ə d ə n,,431,,false,^ 3 d 3 n $,default,ear
+ARABIC_NORTH_LEVANTINE_SPOKEN-40-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,40,Xayn,Xayn,χ ɐ j n,,431,,false,^ X a y n $,default,eye
+ARABIC_NORTH_LEVANTINE_SPOKEN-41-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,41,m3nXar,m3nXar,m ə n χ ɐ r,,431,,false,^ m 3 n X a r $,default,nose
+ARABIC_NORTH_LEVANTINE_SPOKEN-43-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,43,s3n,s3n,s ə n,,431,,false,^ s 3 n $,default,tooth
+ARABIC_NORTH_LEVANTINE_SPOKEN-44-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,44,lsen,lsen,l s e n,,431,,false,^ l s e n $,default,tongue
+ARABIC_NORTH_LEVANTINE_SPOKEN-47-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,47,rikbi,rikbi,r i k b i,,431,,false,^ r i k b i $,default,knee
+ARABIC_NORTH_LEVANTINE_SPOKEN-48-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,48,3d,3d,ə d,,431,,false,^ 3 d $,default,hand
+ARABIC_NORTH_LEVANTINE_SPOKEN-51-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,51,sidr,sidr,s i d r,,431,,false,^ s i d r $,default,breast
+ARABIC_NORTH_LEVANTINE_SPOKEN-53-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,53,k3bdi,k3bdi,k ə b d i,,431,,false,^ k 3 b d i $,default,liver
+ARABIC_NORTH_LEVANTINE_SPOKEN-54-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,54,S3r3b,S3r3b,ʃ ə r ə b,,431,,false,^ S 3 r 3 b $,default,drink
+ARABIC_NORTH_LEVANTINE_SPOKEN-57-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,57,Sef,Sef,ʃ e f,,431,,false,^ S e f $,default,see
+ARABIC_NORTH_LEVANTINE_SPOKEN-58-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,58,s3m3Xa,s3m3Xa,s ə m ə χ ɐ,,431,,false,^ s 3 m 3 X a $,default,hear
+ARABIC_NORTH_LEVANTINE_SPOKEN-61-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,61,m3t,m3t,m ə t,,431,,false,^ m 3 t $,default,die
+ARABIC_NORTH_LEVANTINE_SPOKEN-66-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,66,3Za,3Za,ə ʒ ɐ,,431,,false,^ 3 Z a $,default,come
+ARABIC_NORTH_LEVANTINE_SPOKEN-72-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,72,Sam3s,Sam3s,ʃ ɐ m ə s,,431,,false,^ S a m 3 s $,default,sun
+ARABIC_NORTH_LEVANTINE_SPOKEN-74-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,74,niZmi,niZmi,n i ʒ m i,,431,,false,^ n i Z m i $,default,star
+ARABIC_NORTH_LEVANTINE_SPOKEN-75-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,75,may,may,m ɐ j,,431,,false,^ m a y $,default,water
+ARABIC_NORTH_LEVANTINE_SPOKEN-77-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,77,XaZar,XaZar,χ ɐ ʒ ɐ r,,431,,false,^ X a Z a r $,default,stone
+ARABIC_NORTH_LEVANTINE_SPOKEN-82-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,82,nar,nar,n ɐ r,,431,,false,^ n a r $,default,fire
+ARABIC_NORTH_LEVANTINE_SPOKEN-85-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,85,darab,darab,d ɐ r ɐ b,,431,,false,^ d a r a b $,default,path
+ARABIC_NORTH_LEVANTINE_SPOKEN-86-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,86,Zabel,Zabel,ʒ ɐ b e l,,431,,false,^ Z a b e l $,default,mountain
+ARABIC_NORTH_LEVANTINE_SPOKEN-92-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,92,layl,layl,l ɐ j l,,431,,false,^ l a y l $,default,night
+ARABIC_NORTH_LEVANTINE_SPOKEN-95-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,95,m3lin,m3lin,m ə l i n,,431,,false,^ m 3 l i n $,default,full
+ARABIC_NORTH_LEVANTINE_SPOKEN-96-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,96,Zdid,Zdid,ʒ d i d,,431,,false,^ Z d i d $,default,new
+ARABIC_NORTH_LEVANTINE_SPOKEN-100-1,,ARABIC_NORTH_LEVANTINE_SPOKEN,100,3s3m,3s3m,ə s ə m,,431,,false,^ 3 s 3 m $,default,name
+CAIRO_ARABIC-1-1,,CAIRO_ARABIC,1,ana,ana,ɐ n ɐ,,1640,,false,^ a n a $,default,I
+CAIRO_ARABIC-2-1,,CAIRO_ARABIC,2,inta,inta,i n t ɐ,,1640,,false,^ i n t a $,default,you
+CAIRO_ARABIC-3-1,,CAIRO_ARABIC,3,iXna,iXna,i χ n ɐ,,1640,,false,^ i X n a $,default,we
+CAIRO_ARABIC-11-1,,CAIRO_ARABIC,11,waXid,waXid,w ɐ χ i d,,1640,,false,^ w a X i d $,default,one
+CAIRO_ARABIC-12-1,,CAIRO_ARABIC,12,itneen,itneen,i t n e e n,,1640,,false,^ i t n e e n $,default,two
+CAIRO_ARABIC-18-1,,CAIRO_ARABIC,18,SaxsX~,SaxsX~,ʃ ɐ x sˠ,,1640,,false,^ S a x sX~ $,default,person
+CAIRO_ARABIC-19-1,,CAIRO_ARABIC,19,samak,samak,s ɐ m ɐ k,,1640,,false,^ s a m a k $,default,fish
+CAIRO_ARABIC-21-1,,CAIRO_ARABIC,21,kalb,kalb,k ɐ l b,,1640,,false,^ k a l b $,default,dog
+CAIRO_ARABIC-22-1,,CAIRO_ARABIC,22,7amla,7amla,ʔ ɐ m l ɐ,,1640,,false,^ 7 a m l a $,default,louse
+CAIRO_ARABIC-23-1,,CAIRO_ARABIC,23,Sagara,Sagara,ʃ ɐ g ɐ r ɐ,,1640,,false,^ S a g a r a $,default,tree
+CAIRO_ARABIC-25-1,,CAIRO_ARABIC,25,war7a,war7a,w ɐ r ʔ ɐ,,1640,,false,^ w a r 7 a $,default,leaf
+CAIRO_ARABIC-28-1,,CAIRO_ARABIC,28,gild,gild,g i l d,,1640,,false,^ g i l d $,default,skin
+CAIRO_ARABIC-30-1,,CAIRO_ARABIC,30,damm,damm,d ɐ m m,,1640,,false,^ d a m m $,default,blood
+CAIRO_ARABIC-31-1,,CAIRO_ARABIC,31,Xadma,Xadma,χ ɐ d m ɐ,,1640,,false,^ X a d m a $,default,bone
+CAIRO_ARABIC-34-1,,CAIRO_ARABIC,34,7arn,7arn,ʔ ɐ r n,,1640,,false,^ 7 a r n $,default,horn
+CAIRO_ARABIC-39-1,,CAIRO_ARABIC,39,widn,widn,w i d n,,1640,,false,^ w i d n $,default,ear
+CAIRO_ARABIC-40-1,,CAIRO_ARABIC,40,Xen,Xen,χ e n,,1640,,false,^ X e n $,default,eye
+CAIRO_ARABIC-41-1,,CAIRO_ARABIC,41,manaxiir,manaxiir,m ɐ n ɐ x i i r,,1640,,false,^ m a n a x i i r $,default,nose
+CAIRO_ARABIC-43-1,,CAIRO_ARABIC,43,sinn,sinn,s i n n,,1640,,false,^ s i n n $,default,tooth
+CAIRO_ARABIC-44-1,,CAIRO_ARABIC,44,lisan,lisan,l i s ɐ n,,1640,,false,^ l i s a n $,default,tongue
+CAIRO_ARABIC-47-1,,CAIRO_ARABIC,47,rukba,rukba,r u k b ɐ,,1640,,false,^ r u k b a $,default,knee
+CAIRO_ARABIC-48-1,,CAIRO_ARABIC,48,id,id,i d,,1640,,false,^ i d $,default,hand
+CAIRO_ARABIC-51-1,,CAIRO_ARABIC,51,nahd,nahd,n ɐ h d,,1640,,false,^ n a h d $,default,breast
+CAIRO_ARABIC-53-1,,CAIRO_ARABIC,53,kibda,kibda,k i b d ɐ,,1640,,false,^ k i b d a $,default,liver
+CAIRO_ARABIC-54-1,,CAIRO_ARABIC,54,Sirib,Sirib,ʃ i r i b,,1640,,false,^ S i r i b $,default,drink
+CAIRO_ARABIC-57-1,,CAIRO_ARABIC,57,Saf,Saf,ʃ ɐ f,,1640,,false,^ S a f $,default,see
+CAIRO_ARABIC-58-1,,CAIRO_ARABIC,58,simiX,simiX,s i m i χ,,1640,,false,^ s i m i X $,default,hear
+CAIRO_ARABIC-61-1,,CAIRO_ARABIC,61,mat,mat,m ɐ t,,1640,,false,^ m a t $,default,die
+CAIRO_ARABIC-66-1,,CAIRO_ARABIC,66,ga,ga,g ɐ,,1640,,false,^ g a $,default,come
+CAIRO_ARABIC-72-1,,CAIRO_ARABIC,72,Sams,Sams,ʃ ɐ m s,,1640,,false,^ S a m s $,default,sun
+CAIRO_ARABIC-74-1,,CAIRO_ARABIC,74,nigma,nigma,n i g m ɐ,,1640,,false,^ n i g m a $,default,star
+CAIRO_ARABIC-75-1,,CAIRO_ARABIC,75,mayya,mayya,m ɐ j j ɐ,,1640,,false,^ m a y y a $,default,water
+CAIRO_ARABIC-77-1,,CAIRO_ARABIC,77,XagarX~a,XagarX~a,χ ɐ g ɐ rˠ ɐ,,1640,,false,^ X a g a rX~ a $,default,stone
+CAIRO_ARABIC-82-1,,CAIRO_ARABIC,82,nar,nar,n ɐ r,,1640,,false,^ n a r $,default,fire
+CAIRO_ARABIC-85-1,,CAIRO_ARABIC,85,tX~ari7,tX~ari7,t χ ɐ r i ʔ,,1640,,false,^ tX~ a r i 7 $,default,path
+CAIRO_ARABIC-86-1,,CAIRO_ARABIC,86,gabal,gabal,g ɐ b ɐ l,,1640,,false,^ g a b a l $,default,mountain
+CAIRO_ARABIC-92-1,,CAIRO_ARABIC,92,lela,lela,l e l ɐ,,1640,,false,^ l e l a $,default,night
+CAIRO_ARABIC-95-1,,CAIRO_ARABIC,95,malyan,malyan,m ɐ l j ɐ n,,1640,,false,^ m a l y a n $,default,full
+CAIRO_ARABIC-96-1,,CAIRO_ARABIC,96,gidid,gidid,g i d i d,,1640,,false,^ g i d i d $,default,new
+CAIRO_ARABIC-100-1,,CAIRO_ARABIC,100,ism,ism,i s m,,1640,,false,^ i s m $,default,name
+DAMASCUS_ARABIC-1-1,,DAMASCUS_ARABIC,1,7ana,7ana,ʔ ɐ n ɐ,,2051,,false,^ 7 a n a $,default,I
+DAMASCUS_ARABIC-2-1,,DAMASCUS_ARABIC,2,73nte,73nte,ʔ ə n t e,,2051,,false,^ 7 3 n t e $,default,you
+DAMASCUS_ARABIC-3-1,,DAMASCUS_ARABIC,3,n3Xna,n3Xna,n ə χ n ɐ,,2051,,false,^ n 3 X n a $,default,we
+DAMASCUS_ARABIC-11-1,,DAMASCUS_ARABIC,11,waXed,waXed,w ɐ χ e d,,2051,,false,^ w a X e d $,default,one
+DAMASCUS_ARABIC-12-1,,DAMASCUS_ARABIC,12,tnen,tnen,t n e n,,2051,,false,^ t n e n $,default,two
+DAMASCUS_ARABIC-12-2,,DAMASCUS_ARABIC,12,tinten,tinten,t i n t e n,,2051,,false,^ t i n t e n $,default,two
+DAMASCUS_ARABIC-18-1,,DAMASCUS_ARABIC,18,zalame,zalame,z ɐ l ɐ m e,,2051,,false,^ z a l a m e $,default,person
+DAMASCUS_ARABIC-19-1,,DAMASCUS_ARABIC,19,samak,samak,s ɐ m ɐ k,,2051,,false,^ s a m a k $,default,fish
+DAMASCUS_ARABIC-21-1,,DAMASCUS_ARABIC,21,kalb,kalb,k ɐ l b,,2051,,false,^ k a l b $,default,dog
+DAMASCUS_ARABIC-22-1,,DAMASCUS_ARABIC,22,7amle,7amle,ʔ ɐ m l e,,2051,,false,^ 7 a m l e $,default,louse
+DAMASCUS_ARABIC-23-1,,DAMASCUS_ARABIC,23,Sajara,Sajara,ʃ ɐ dʒ ɐ r ɐ,,2051,,false,^ S a j a r a $,default,tree
+DAMASCUS_ARABIC-25-1,,DAMASCUS_ARABIC,25,wara7a,wara7a,w ɐ r ɐ ʔ ɐ,,2051,,false,^ w a r a 7 a $,default,leaf
+DAMASCUS_ARABIC-28-1,,DAMASCUS_ARABIC,28,j3l3d,j3l3d,dʒ ə l ə d,,2051,,false,^ j 3 l 3 d $,default,skin
+DAMASCUS_ARABIC-30-1,,DAMASCUS_ARABIC,30,damm,damm,d ɐ m m,,2051,,false,^ d a m m $,default,blood
+DAMASCUS_ARABIC-31-1,,DAMASCUS_ARABIC,31,XadX~me,XadX~me,χ ɐ dˠ m e,,2051,,false,^ X a dX~ m e $,default,bone
+DAMASCUS_ARABIC-34-1,,DAMASCUS_ARABIC,34,7ar3n,7ar3n,ʔ ɐ r ə n,,2051,,false,^ 7 a r 3 n $,default,horn
+DAMASCUS_ARABIC-39-1,,DAMASCUS_ARABIC,39,73d3n,73d3n,ʔ ə d ə n,,2051,,false,^ 7 3 d 3 n $,default,ear
+DAMASCUS_ARABIC-40-1,,DAMASCUS_ARABIC,40,Xen,Xen,χ e n,,2051,,false,^ X e n $,default,eye
+DAMASCUS_ARABIC-41-1,,DAMASCUS_ARABIC,41,73nf,73nf,ʔ ə n f,,2051,,false,^ 7 3 n f $,default,nose
+DAMASCUS_ARABIC-43-1,,DAMASCUS_ARABIC,43,s3nn,s3nn,s ə n n,,2051,,false,^ s 3 n n $,default,tooth
+DAMASCUS_ARABIC-44-1,,DAMASCUS_ARABIC,44,lsan,lsan,l s ɐ n,,2051,,false,^ l s a n $,default,tongue
+DAMASCUS_ARABIC-47-1,,DAMASCUS_ARABIC,47,r3kbe,r3kbe,r ə k b e,,2051,,false,^ r 3 k b e $,default,knee
+DAMASCUS_ARABIC-48-1,,DAMASCUS_ARABIC,48,7id,7id,ʔ i d,,2051,,false,^ 7 i d $,default,hand
+DAMASCUS_ARABIC-51-1,,DAMASCUS_ARABIC,51,b3zz,b3zz,b ə z z,,2051,,false,^ b 3 z z $,default,breast
+DAMASCUS_ARABIC-53-1,,DAMASCUS_ARABIC,53,k3b3d,k3b3d,k ə b ə d,,2051,,false,^ k 3 b 3 d $,default,liver
+DAMASCUS_ARABIC-54-1,,DAMASCUS_ARABIC,54,S3reb,S3reb,ʃ ə r e b,,2051,,false,^ S 3 r e b $,default,drink
+DAMASCUS_ARABIC-57-1,,DAMASCUS_ARABIC,57,Saf,Saf,ʃ ɐ f,,2051,,false,^ S a f $,default,see
+DAMASCUS_ARABIC-58-1,,DAMASCUS_ARABIC,58,s3meX,s3meX,s ə m e χ,,2051,,false,^ s 3 m e X $,default,hear
+DAMASCUS_ARABIC-61-1,,DAMASCUS_ARABIC,61,mat,mat,m ɐ t,,2051,,false,^ m a t $,default,die
+DAMASCUS_ARABIC-66-1,,DAMASCUS_ARABIC,66,73ja,73ja,ʔ ə dʒ ɐ,,2051,,false,^ 7 3 j a $,default,come
+DAMASCUS_ARABIC-72-1,,DAMASCUS_ARABIC,72,Sam3s,Sam3s,ʃ ɐ m ə s,,2051,,false,^ S a m 3 s $,default,sun
+DAMASCUS_ARABIC-74-1,,DAMASCUS_ARABIC,74,najme,najme,n ɐ dʒ m e,,2051,,false,^ n a j m e $,default,star
+DAMASCUS_ARABIC-75-1,,DAMASCUS_ARABIC,75,mX~ayy,mX~ayy,mˠ ɐ j j,,2051,,false,^ mX~ a y y $,default,water
+DAMASCUS_ARABIC-75-2,,DAMASCUS_ARABIC,75,mX~ayye,mX~ayye,mˠ ɐ j j e,,2051,,false,^ mX~ a y y e $,default,water
+DAMASCUS_ARABIC-77-1,,DAMASCUS_ARABIC,77,Xajara,Xajara,χ ɐ dʒ ɐ r ɐ,,2051,,false,^ X a j a r a $,default,stone
+DAMASCUS_ARABIC-82-1,,DAMASCUS_ARABIC,82,nX~arX~,nX~arX~,n χ ɐ rˠ,,2051,,false,^ nX~ a rX~ $,default,fire
+DAMASCUS_ARABIC-85-1,,DAMASCUS_ARABIC,85,tX~ari7,tX~ari7,t χ ɐ r i ʔ,,2051,,false,^ tX~ a r i 7 $,default,path
+DAMASCUS_ARABIC-86-1,,DAMASCUS_ARABIC,86,jabal,jabal,dʒ ɐ b ɐ l,,2051,,false,^ j a b a l $,default,mountain
+DAMASCUS_ARABIC-92-1,,DAMASCUS_ARABIC,92,lele,lele,l e l e,,2051,,false,^ l e l e $,default,night
+DAMASCUS_ARABIC-95-1,,DAMASCUS_ARABIC,95,malan,malan,m ɐ l ɐ n,,2051,,false,^ m a l a n $,default,full
+DAMASCUS_ARABIC-95-2,,DAMASCUS_ARABIC,95,malyan,malyan,m ɐ l j ɐ n,,2051,,false,^ m a l y a n $,default,full
+DAMASCUS_ARABIC-96-1,,DAMASCUS_ARABIC,96,jdid,jdid,dʒ d i d,,2051,,false,^ j d i d $,default,new
+DAMASCUS_ARABIC-100-1,,DAMASCUS_ARABIC,100,73s3m,73s3m,ʔ ə s ə m,,2051,,false,^ 7 3 s 3 m $,default,name
+DELLYS-1-1,,DELLYS,1,ana,ana,ɐ n ɐ,,2141,,false,^ a n a $,default,I
+DELLYS-2-1,,DELLYS,2,nta,nta,n t ɐ,,2141,,false,^ n t a $,default,you
+DELLYS-2-2,,DELLYS,2,nti,nti,n t i,,2141,,false,^ n t i $,default,you
+DELLYS-3-1,,DELLYS,3,Xna,Xna,χ n ɐ,,2141,,false,^ X n a $,default,we
+DELLYS-11-1,,DELLYS,11,waX3d,waX3d,w ɐ χ ə d,,2141,,false,^ w a X 3 d $,default,one
+DELLYS-12-1,,DELLYS,12,zuj,zuj,z u dʒ,,2141,,false,^ z u j $,default,two
+DELLYS-18-1,,DELLYS,18,bnad3m,bnad3m,b n ɐ d ə m,,2141,,false,^ b n a d 3 m $,default,person
+DELLYS-19-1,,DELLYS,19,Xuta,Xuta,χ u t ɐ,,2141,,false,^ X u t a $,default,fish
+DELLYS-21-1,,DELLYS,21,k3lb,k3lb,k ə l b,,2141,,false,^ k 3 l b $,default,dog
+DELLYS-22-1,,DELLYS,22,q3mla,q3mla,q ə m l ɐ,,2141,,false,^ q 3 m l a $,default,louse
+DELLYS-23-1,,DELLYS,23,S3jra,S3jra,ʃ ə dʒ r ɐ,,2141,,false,^ S 3 j r a $,default,tree
+DELLYS-25-1,,DELLYS,25,w3rqa,w3rqa,w ə r q ɐ,,2141,,false,^ w 3 r q a $,default,leaf
+DELLYS-28-1,,DELLYS,28,j3ld,j3ld,dʒ ə l d,,2141,,false,^ j 3 l d $,default,skin
+DELLYS-30-1,,DELLYS,30,d3mm,d3mm,d ə m m,,2141,,false,^ d 3 m m $,default,blood
+DELLYS-31-1,,DELLYS,31,X38ma,X38ma,χ ə θ m ɐ,,2141,,false,^ X 3 8 m a $,default,bone
+DELLYS-34-1,,DELLYS,34,g3rn,g3rn,g ə r n,,2141,,false,^ g 3 r n $,default,horn
+DELLYS-39-1,,DELLYS,39,w83n,w83n,w θ ə n,,2141,,false,^ w 8 3 n $,default,ear
+DELLYS-40-1,,DELLYS,40,Xin,Xin,χ i n,,2141,,false,^ X i n $,default,eye
+DELLYS-41-1,,DELLYS,41,nif,nif,n i f,,2141,,false,^ n i f $,default,nose
+DELLYS-43-1,,DELLYS,43,s3nn,s3nn,s ə n n,,2141,,false,^ s 3 n n $,default,tooth
+DELLYS-44-1,,DELLYS,44,lsan,lsan,l s ɐ n,,2141,,false,^ l s a n $,default,tongue
+DELLYS-48-1,,DELLYS,48,y3dd,y3dd,j ə d d,,2141,,false,^ y 3 d d $,default,hand
+DELLYS-53-1,,DELLYS,53,k3bda,k3bda,k ə b d ɐ,,2141,,false,^ k 3 b d a $,default,liver
+DELLYS-54-1,,DELLYS,54,Sr3b,Sr3b,ʃ r ə b,,2141,,false,^ S r 3 b $,default,drink
+DELLYS-57-1,,DELLYS,57,Suf,Suf,ʃ u f,,2141,,false,^ S u f $,default,see
+DELLYS-58-1,,DELLYS,58,sm3X,sm3X,s m ə χ,,2141,,false,^ s m 3 X $,default,hear
+DELLYS-61-1,,DELLYS,61,mut,mut,m u t,,2141,,false,^ m u t $,default,die
+DELLYS-66-1,,DELLYS,66,yi,yi,j i,,2141,,false,^ y i $,default,come
+DELLYS-72-1,,DELLYS,72,S3ms,S3ms,ʃ ə m s,,2141,,false,^ S 3 m s $,default,sun
+DELLYS-74-1,,DELLYS,74,n3jma,n3jma,n ə dʒ m ɐ,,2141,,false,^ n 3 j m a $,default,star
+DELLYS-75-1,,DELLYS,75,ma,ma,m ɐ,,2141,,false,^ m a $,default,water
+DELLYS-77-1,,DELLYS,77,X3jra,X3jra,χ ə dʒ r ɐ,,2141,,false,^ X 3 j r a $,default,stone
+DELLYS-82-1,,DELLYS,82,nar,nar,n ɐ r,,2141,,false,^ n a r $,default,fire
+DELLYS-85-1,,DELLYS,85,triq,triq,t r i q,,2141,,false,^ t r i q $,default,path
+DELLYS-86-1,,DELLYS,86,jb3l,jb3l,dʒ b ə l,,2141,,false,^ j b 3 l $,default,mountain
+DELLYS-92-1,,DELLYS,92,lil,lil,l i l,,2141,,false,^ l i l $,default,night
+DELLYS-92-2,,DELLYS,92,lila,lila,l i l ɐ,,2141,,false,^ l i l a $,default,night
+DELLYS-95-1,,DELLYS,95,mX3mm3r,mX3mm3r,m χ ə m m ə r,,2141,,false,^ m X 3 m m 3 r $,default,full
+DELLYS-96-1,,DELLYS,96,jdid,jdid,dʒ d i d,,2141,,false,^ j d i d $,default,new
+DELLYS-100-1,,DELLYS,100,as3m,as3m,ɐ s ə m,,2141,,false,^ a s 3 m $,default,name
+IRAQ_MUSLIM_BAGHDAD_ARABIC-1-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,1,7ani,7ani,ʔ ɐ n i,,3667,,false,^ 7 a n i $,default,I
+IRAQ_MUSLIM_BAGHDAD_ARABIC-2-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,2,7inta,7inta,ʔ i n t ɐ,,3667,,false,^ 7 i n t a $,default,you
+IRAQ_MUSLIM_BAGHDAD_ARABIC-3-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,3,7iXna,7iXna,ʔ i χ n ɐ,,3667,,false,^ 7 i X n a $,default,we
+IRAQ_MUSLIM_BAGHDAD_ARABIC-11-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,11,waXid,waXid,w ɐ χ i d,,3667,,false,^ w a X i d $,default,one
+IRAQ_MUSLIM_BAGHDAD_ARABIC-12-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,12,8nen,8nen,θ n e n,,3667,,false,^ 8 n e n $,default,two
+IRAQ_MUSLIM_BAGHDAD_ARABIC-18-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,18,SaxisX~,SaxisX~,ʃ ɐ x i sˠ,,3667,,false,^ S a x i sX~ $,default,person
+IRAQ_MUSLIM_BAGHDAD_ARABIC-19-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,19,simiC,simiC,s i m i tʃ,,3667,,false,^ s i m i C $,default,fish
+IRAQ_MUSLIM_BAGHDAD_ARABIC-21-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,21,Calib,Calib,tʃ ɐ l i b,,3667,,false,^ C a l i b $,default,dog
+IRAQ_MUSLIM_BAGHDAD_ARABIC-22-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,22,gamlX~a,gamlX~a,g ɐ m lˠ ɐ,,3667,,false,^ g a m lX~ a $,default,louse
+IRAQ_MUSLIM_BAGHDAD_ARABIC-23-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,23,Sajara,Sajara,ʃ ɐ dʒ ɐ r ɐ,,3667,,false,^ S a j a r a $,default,tree
+IRAQ_MUSLIM_BAGHDAD_ARABIC-25-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,25,warga,warga,w ɐ r g ɐ,,3667,,false,^ w a r g a $,default,leaf
+IRAQ_MUSLIM_BAGHDAD_ARABIC-28-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,28,jilid,jilid,dʒ i l i d,,3667,,false,^ j i l i d $,default,skin
+IRAQ_MUSLIM_BAGHDAD_ARABIC-30-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,30,damm,damm,d ɐ m m,,3667,,false,^ d a m m $,default,blood
+IRAQ_MUSLIM_BAGHDAD_ARABIC-31-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,31,Xa8X~ma,Xa8X~ma,χ ɐ θˠ m ɐ,,3667,,false,^ X a 8X~ m a $,default,bone
+IRAQ_MUSLIM_BAGHDAD_ARABIC-34-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,34,girin,girin,g i r i n,,3667,,false,^ g i r i n $,default,horn
+IRAQ_MUSLIM_BAGHDAD_ARABIC-39-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,39,7i8in,7i8in,ʔ i θ i n,,3667,,false,^ 7 i 8 i n $,default,ear
+IRAQ_MUSLIM_BAGHDAD_ARABIC-40-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,40,Xen,Xen,χ e n,,3667,,false,^ X e n $,default,eye
+IRAQ_MUSLIM_BAGHDAD_ARABIC-41-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,41,xaSim,xaSim,x ɐ ʃ i m,,3667,,false,^ x a S i m $,default,nose
+IRAQ_MUSLIM_BAGHDAD_ARABIC-43-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,43,sinn,sinn,s i n n,,3667,,false,^ s i n n $,default,tooth
+IRAQ_MUSLIM_BAGHDAD_ARABIC-44-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,44,lisan,lisan,l i s ɐ n,,3667,,false,^ l i s a n $,default,tongue
+IRAQ_MUSLIM_BAGHDAD_ARABIC-47-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,47,rukba,rukba,r u k b ɐ,,3667,,false,^ r u k b a $,default,knee
+IRAQ_MUSLIM_BAGHDAD_ARABIC-48-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,48,7id,7id,ʔ i d,,3667,,false,^ 7 i d $,default,hand
+IRAQ_MUSLIM_BAGHDAD_ARABIC-51-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,51,nahid,nahid,n ɐ h i d,,3667,,false,^ n a h i d $,default,breast
+IRAQ_MUSLIM_BAGHDAD_ARABIC-53-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,53,kabda,kabda,k ɐ b d ɐ,,3667,,false,^ k a b d a $,default,liver
+IRAQ_MUSLIM_BAGHDAD_ARABIC-54-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,54,Sirab,Sirab,ʃ i r ɐ b,,3667,,false,^ S i r a b $,default,drink
+IRAQ_MUSLIM_BAGHDAD_ARABIC-57-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,57,Saf,Saf,ʃ ɐ f,,3667,,false,^ S a f $,default,see
+IRAQ_MUSLIM_BAGHDAD_ARABIC-58-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,58,simaX,simaX,s i m ɐ χ,,3667,,false,^ s i m a X $,default,hear
+IRAQ_MUSLIM_BAGHDAD_ARABIC-61-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,61,mat,mat,m ɐ t,,3667,,false,^ m a t $,default,die
+IRAQ_MUSLIM_BAGHDAD_ARABIC-66-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,66,ja,ja,dʒ ɐ,,3667,,false,^ j a $,default,come
+IRAQ_MUSLIM_BAGHDAD_ARABIC-72-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,72,Samis,Samis,ʃ ɐ m i s,,3667,,false,^ S a m i s $,default,sun
+IRAQ_MUSLIM_BAGHDAD_ARABIC-74-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,74,najma,najma,n ɐ dʒ m ɐ,,3667,,false,^ n a j m a $,default,star
+IRAQ_MUSLIM_BAGHDAD_ARABIC-75-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,75,may,may,m ɐ j,,3667,,false,^ m a y $,default,water
+IRAQ_MUSLIM_BAGHDAD_ARABIC-77-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,77,Xjara,Xjara,χ dʒ ɐ r ɐ,,3667,,false,^ X j a r a $,default,stone
+IRAQ_MUSLIM_BAGHDAD_ARABIC-82-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,82,nar,nar,n ɐ r,,3667,,false,^ n a r $,default,fire
+IRAQ_MUSLIM_BAGHDAD_ARABIC-85-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,85,tX~ariq,tX~ariq,t χ ɐ r i q,,3667,,false,^ tX~ a r i q $,default,path
+IRAQ_MUSLIM_BAGHDAD_ARABIC-86-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,86,jibal,jibal,dʒ i b ɐ l,,3667,,false,^ j i b a l $,default,mountain
+IRAQ_MUSLIM_BAGHDAD_ARABIC-92-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,92,lela,lela,l e l ɐ,,3667,,false,^ l e l a $,default,night
+IRAQ_MUSLIM_BAGHDAD_ARABIC-95-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,95,malyan,malyan,m ɐ l j ɐ n,,3667,,false,^ m a l y a n $,default,full
+IRAQ_MUSLIM_BAGHDAD_ARABIC-95-2,,IRAQ_MUSLIM_BAGHDAD_ARABIC,95,matrus,matrus,m ɐ t r u s,,3667,,false,^ m a t r u s $,default,full
+IRAQ_MUSLIM_BAGHDAD_ARABIC-96-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,96,jidid,jidid,dʒ i d i d,,3667,,false,^ j i d i d $,default,new
+IRAQ_MUSLIM_BAGHDAD_ARABIC-100-1,,IRAQ_MUSLIM_BAGHDAD_ARABIC,100,7isim,7isim,ʔ i s i m,,3667,,false,^ 7 i s i m $,default,name
+KUWAITI_ARABIC-11-1,,KUWAITI_ARABIC,11,waXid,waXid,w ɐ χ i d,,5051,,false,^ w a X i d $,default,one
+KUWAITI_ARABIC-12-1,,KUWAITI_ARABIC,12,i8nen,i8nen,i θ n e n,,5051,,false,^ i 8 n e n $,default,two
+KUWAITI_ARABIC-19-1,,KUWAITI_ARABIC,19,simaT,simaT,s i m ɐ c,,5051,,false,^ s i m a T $,default,fish
+KUWAITI_ARABIC-21-1,,KUWAITI_ARABIC,21,Calb,Calb,tʃ ɐ l b,,5051,,false,^ C a l b $,default,dog
+KUWAITI_ARABIC-23-1,,KUWAITI_ARABIC,23,iSyara,iSyara,i ʃ j ɐ r ɐ,,5051,,false,^ i S y a r a $,default,tree
+KUWAITI_ARABIC-34-1,,KUWAITI_ARABIC,34,garn,garn,g ɐ r n,,5051,,false,^ g a r n $,default,horn
+KUWAITI_ARABIC-39-1,,KUWAITI_ARABIC,39,i8in,i8in,i θ i n,,5051,,false,^ i 8 i n $,default,ear
+KUWAITI_ARABIC-40-1,,KUWAITI_ARABIC,40,Xain,Xain,χ ɐ i n,,5051,,false,^ X a i n $,default,eye
+KUWAITI_ARABIC-43-1,,KUWAITI_ARABIC,43,sin,sin,s i n,,5051,,false,^ s i n $,default,tooth
+KUWAITI_ARABIC-44-1,,KUWAITI_ARABIC,44,lsan,lsan,l s ɐ n,,5051,,false,^ l s a n $,default,tongue
+KUWAITI_ARABIC-48-1,,KUWAITI_ARABIC,48,id,id,i d,,5051,,false,^ i d $,default,hand
+KUWAITI_ARABIC-54-1,,KUWAITI_ARABIC,54,Sarab,Sarab,ʃ ɐ r ɐ b,,5051,,false,^ S a r a b $,default,drink
+KUWAITI_ARABIC-57-1,,KUWAITI_ARABIC,57,Saf,Saf,ʃ ɐ f,,5051,,false,^ S a f $,default,see
+KUWAITI_ARABIC-58-1,,KUWAITI_ARABIC,58,samaX,samaX,s ɐ m ɐ χ,,5051,,false,^ s a m a X $,default,hear
+KUWAITI_ARABIC-61-1,,KUWAITI_ARABIC,61,mat,mat,m ɐ t,,5051,,false,^ m a t $,default,die
+KUWAITI_ARABIC-66-1,,KUWAITI_ARABIC,66,ya,ya,j ɐ,,5051,,false,^ y a $,default,come
+KUWAITI_ARABIC-72-1,,KUWAITI_ARABIC,72,Sams,Sams,ʃ ɐ m s,,5051,,false,^ S a m s $,default,sun
+KUWAITI_ARABIC-75-1,,KUWAITI_ARABIC,75,may,may,m ɐ j,,5051,,false,^ m a y $,default,water
+KUWAITI_ARABIC-82-1,,KUWAITI_ARABIC,82,nar,nar,n ɐ r,,5051,,false,^ n a r $,default,fire
+KUWAITI_ARABIC-85-1,,KUWAITI_ARABIC,85,darb,darb,d ɐ r b,,5051,,false,^ d a r b $,default,path
+KUWAITI_ARABIC-86-1,,KUWAITI_ARABIC,86,Tabal,Tabal,c ɐ b ɐ l,,5051,,false,^ T a b a l $,default,mountain
+KUWAITI_ARABIC-92-1,,KUWAITI_ARABIC,92,lela,lela,l e l ɐ,,5051,,false,^ l e l a $,default,night
+KUWAITI_ARABIC-96-1,,KUWAITI_ARABIC,96,yidid,yidid,j i d i d,,5051,,false,^ y i d i d $,default,new
+MOROCCAN_ARABIC-1-1,,MOROCCAN_ARABIC,1,Ena,Ena,a n ɐ,,6895,,false,^ E n a $,default,I
+MOROCCAN_ARABIC-2-1,,MOROCCAN_ARABIC,2,3nta,3nta,ə n t ɐ,,6895,,false,^ 3 n t a $,default,you
+MOROCCAN_ARABIC-2-2,,MOROCCAN_ARABIC,2,3nti,3nti,ə n t i,,6895,,false,^ 3 n t i $,default,you
+MOROCCAN_ARABIC-3-1,,MOROCCAN_ARABIC,3,X3na,X3na,χ ə n ɐ,,6895,,false,^ X 3 n a $,default,we
+MOROCCAN_ARABIC-11-1,,MOROCCAN_ARABIC,11,woX3d,woX3d,w o χ ə d,,6895,,false,^ w o X 3 d $,default,one
+MOROCCAN_ARABIC-12-1,,MOROCCAN_ARABIC,12,zuZ,zuZ,z u ʒ,,6895,,false,^ z u Z $,default,two
+MOROCCAN_ARABIC-12-2,,MOROCCAN_ARABIC,12,ZuZ,ZuZ,ʒ u ʒ,,6895,,false,^ Z u Z $,default,two
+MOROCCAN_ARABIC-18-1,,MOROCCAN_ARABIC,18,insEn,insEn,i n s a n,,6895,,false,^ i n s E n $,default,person
+MOROCCAN_ARABIC-19-1,,MOROCCAN_ARABIC,19,Xota,Xota,χ o t ɐ,,6895,,false,^ X o t a $,default,fish
+MOROCCAN_ARABIC-21-1,,MOROCCAN_ARABIC,21,k3lb,k3lb,k ə l b,,6895,,false,^ k 3 l b $,default,dog
+MOROCCAN_ARABIC-23-1,,MOROCCAN_ARABIC,23,S3ZrX~a,S3ZrX~a,ʃ ə ʒ rˠ ɐ,,6895,,false,^ S 3 Z rX~ a $,default,tree
+MOROCCAN_ARABIC-25-1,,MOROCCAN_ARABIC,25,w3rX~qa,w3rX~qa,w ə rˠ q ɐ,,6895,,false,^ w 3 rX~ q a $,default,leaf
+MOROCCAN_ARABIC-28-1,,MOROCCAN_ARABIC,28,Z3l3d,Z3l3d,ʒ ə l ə d,,6895,,false,^ Z 3 l 3 d $,default,skin
+MOROCCAN_ARABIC-28-2,,MOROCCAN_ARABIC,28,Z3ld,Z3ld,ʒ ə l d,,6895,,false,^ Z 3 l d $,default,skin
+MOROCCAN_ARABIC-30-1,,MOROCCAN_ARABIC,30,d3m,d3m,d ə m,,6895,,false,^ d 3 m $,default,blood
+MOROCCAN_ARABIC-31-1,,MOROCCAN_ARABIC,31,X3dX~3m,X3dX~3m,χ ə dˠ ə m,,6895,,false,^ X 3 dX~ 3 m $,default,bone
+MOROCCAN_ARABIC-34-1,,MOROCCAN_ARABIC,34,g3rX~3n,g3rX~3n,g ə rˠ ə n,,6895,,false,^ g 3 rX~ 3 n $,default,horn
+MOROCCAN_ARABIC-34-2,,MOROCCAN_ARABIC,34,q3rX~3n,q3rX~3n,q ə rˠ ə n,,6895,,false,^ q 3 rX~ 3 n $,default,horn
+MOROCCAN_ARABIC-39-1,,MOROCCAN_ARABIC,39,w3d3n,w3d3n,w ə d ə n,,6895,,false,^ w 3 d 3 n $,default,ear
+MOROCCAN_ARABIC-40-1,,MOROCCAN_ARABIC,40,3X3n,3X3n,ə χ ə n,,6895,,false,^ 3 X 3 n $,default,eye
+MOROCCAN_ARABIC-41-1,,MOROCCAN_ARABIC,41,m3nx3rX~,m3nx3rX~,m ə n x ə rˠ,,6895,,false,^ m 3 n x 3 rX~ $,default,nose
+MOROCCAN_ARABIC-41-2,,MOROCCAN_ARABIC,41,nif,nif,n i f,,6895,,false,^ n i f $,default,nose
+MOROCCAN_ARABIC-43-1,,MOROCCAN_ARABIC,43,s3na,s3na,s ə n ɐ,,6895,,false,^ s 3 n a $,default,tooth
+MOROCCAN_ARABIC-44-1,,MOROCCAN_ARABIC,44,l3sEn,l3sEn,l ə s a n,,6895,,false,^ l 3 s E n $,default,tongue
+MOROCCAN_ARABIC-47-1,,MOROCCAN_ARABIC,47,rukba,rukba,r u k b ɐ,,6895,,false,^ r u k b a $,default,knee
+MOROCCAN_ARABIC-47-2,,MOROCCAN_ARABIC,47,rX~okba,rX~okba,rˠ o k b ɐ,,6895,,false,^ rX~ o k b a $,default,knee
+MOROCCAN_ARABIC-48-1,,MOROCCAN_ARABIC,48,id,id,i d,,6895,,false,^ i d $,default,hand
+MOROCCAN_ARABIC-48-2,,MOROCCAN_ARABIC,48,y3d,y3d,j ə d,,6895,,false,^ y 3 d $,default,hand
+MOROCCAN_ARABIC-51-1,,MOROCCAN_ARABIC,51,b3zula,b3zula,b ə z u l ɐ,,6895,,false,^ b 3 z u l a $,default,breast
+MOROCCAN_ARABIC-53-1,,MOROCCAN_ARABIC,53,k3bda,k3bda,k ə b d ɐ,,6895,,false,^ k 3 b d a $,default,liver
+MOROCCAN_ARABIC-54-1,,MOROCCAN_ARABIC,54,S3rX~3b,S3rX~3b,ʃ ə rˠ ə b,,6895,,false,^ S 3 rX~ 3 b $,default,drink
+MOROCCAN_ARABIC-57-1,,MOROCCAN_ARABIC,57,n3dX~3rX~,n3dX~3rX~,n ə dˠ ə rˠ,,6895,,false,^ n 3 dX~ 3 rX~ $,default,see
+MOROCCAN_ARABIC-57-2,,MOROCCAN_ARABIC,57,SEf,SEf,ʃ a f,,6895,,false,^ S E f $,default,see
+MOROCCAN_ARABIC-58-1,,MOROCCAN_ARABIC,58,s3m3X,s3m3X,s ə m ə χ,,6895,,false,^ s 3 m 3 X $,default,hear
+MOROCCAN_ARABIC-61-1,,MOROCCAN_ARABIC,61,mEt,mEt,m a t,,6895,,false,^ m E t $,default,die
+MOROCCAN_ARABIC-66-1,,MOROCCAN_ARABIC,66,Za,Za,ʒ ɐ,,6895,,false,^ Z a $,default,come
+MOROCCAN_ARABIC-72-1,,MOROCCAN_ARABIC,72,3s3ms,3s3ms,ə s ə m s,,6895,,false,^ 3 s 3 m s $,default,sun
+MOROCCAN_ARABIC-72-2,,MOROCCAN_ARABIC,72,3s3mS,3s3mS,ə s ə m ʃ,,6895,,false,^ 3 s 3 m S $,default,sun
+MOROCCAN_ARABIC-75-1,,MOROCCAN_ARABIC,75,ma,ma,m ɐ,,6895,,false,^ m a $,default,water
+MOROCCAN_ARABIC-77-1,,MOROCCAN_ARABIC,77,X3Zra,X3Zra,χ ə ʒ r ɐ,,6895,,false,^ X 3 Z r a $,default,stone
+MOROCCAN_ARABIC-82-1,,MOROCCAN_ARABIC,82,Xofy~a,Xofy~a,χ o fʲ ɐ,,6895,,false,^ X o fy~ a $,default,fire
+MOROCCAN_ARABIC-86-1,,MOROCCAN_ARABIC,86,Z3b3l,Z3b3l,ʒ ə b ə l,,6895,,false,^ Z 3 b 3 l $,default,mountain
+MOROCCAN_ARABIC-92-1,,MOROCCAN_ARABIC,92,lil,lil,l i l,,6895,,false,^ l i l $,default,night
+MOROCCAN_ARABIC-95-1,,MOROCCAN_ARABIC,95,Xom3rX~,Xom3rX~,χ o m ə rˠ,,6895,,false,^ X o m 3 rX~ $,default,full
+MOROCCAN_ARABIC-96-1,,MOROCCAN_ARABIC,96,Z3did,Z3did,ʒ ə d i d,,6895,,false,^ Z 3 d i d $,default,new
+MOROCCAN_ARABIC-100-1,,MOROCCAN_ARABIC,100,s3m,s3m,s ə m,,6895,,false,^ s 3 m $,default,name
+MOROCCAN_ARABIC-100-2,,MOROCCAN_ARABIC,100,s3m3ya,s3m3ya,s ə m ə j ɐ,,6895,,false,^ s 3 m 3 y a $,default,name
+NAJDI_ARABIC-1-1,,NAJDI_ARABIC,1,ana,ana,ɐ n ɐ,,7224,,false,^ a n a $,default,I
+NAJDI_ARABIC-2-1,,NAJDI_ARABIC,2,ant,ant,ɐ n t,,7224,,false,^ a n t $,default,you
+NAJDI_ARABIC-2-2,,NAJDI_ARABIC,2,anta,anta,ɐ n t ɐ,,7224,,false,^ a n t a $,default,you
+NAJDI_ARABIC-3-1,,NAJDI_ARABIC,3,hinna,hinna,h i n n ɐ,,7224,,false,^ h i n n a $,default,we
+NAJDI_ARABIC-11-1,,NAJDI_ARABIC,11,wahid,wahid,w ɐ h i d,,7224,,false,^ w a h i d $,default,one
+NAJDI_ARABIC-12-1,,NAJDI_ARABIC,12,itnen,itnen,i t n e n,,7224,,false,^ i t n e n $,default,two
+NAJDI_ARABIC-18-1,,NAJDI_ARABIC,18,insan,insan,i n s ɐ n,,7224,,false,^ i n s a n $,default,person
+NAJDI_ARABIC-21-1,,NAJDI_ARABIC,21,Talb,Talb,c ɐ l b,,7224,,false,^ T a l b $,default,dog
+NAJDI_ARABIC-30-1,,NAJDI_ARABIC,30,damm,damm,d ɐ m m,,7224,,false,^ d a m m $,default,blood
+NAJDI_ARABIC-34-1,,NAJDI_ARABIC,34,buri,buri,b u r i,,7224,,false,^ b u r i $,default,horn
+NAJDI_ARABIC-39-1,,NAJDI_ARABIC,39,idin,idin,i d i n,,7224,,false,^ i d i n $,default,ear
+NAJDI_ARABIC-40-1,,NAJDI_ARABIC,40,7en,7en,ʔ e n,,7224,,false,^ 7 e n $,default,eye
+NAJDI_ARABIC-43-1,,NAJDI_ARABIC,43,sinn,sinn,s i n n,,7224,,false,^ s i n n $,default,tooth
+NAJDI_ARABIC-47-1,,NAJDI_ARABIC,47,rikbah,rikbah,r i k b ɐ h,,7224,,false,^ r i k b a h $,default,knee
+NAJDI_ARABIC-48-1,,NAJDI_ARABIC,48,yad,yad,j ɐ d,,7224,,false,^ y a d $,default,hand
+NAJDI_ARABIC-51-1,,NAJDI_ARABIC,51,sadr,sadr,s ɐ d r,,7224,,false,^ s a d r $,default,breast
+NAJDI_ARABIC-53-1,,NAJDI_ARABIC,53,Tabd,Tabd,c ɐ b d,,7224,,false,^ T a b d $,default,liver
+NAJDI_ARABIC-54-1,,NAJDI_ARABIC,54,Srb,Srb,ʃ r b,,7224,,false,^ S r b $,default,drink
+NAJDI_ARABIC-57-1,,NAJDI_ARABIC,57,Saf,Saf,ʃ ɐ f,,7224,,false,^ S a f $,default,see
+NAJDI_ARABIC-58-1,,NAJDI_ARABIC,58,sam,sam,s ɐ m,,7224,,false,^ s a m $,default,hear
+NAJDI_ARABIC-61-1,,NAJDI_ARABIC,61,mut,mut,m u t,,7224,,false,^ m u t $,default,die
+NAJDI_ARABIC-66-1,,NAJDI_ARABIC,66,Ti,Ti,c i,,7224,,false,^ T i $,default,come
+NAJDI_ARABIC-72-1,,NAJDI_ARABIC,72,Sam,Sam,ʃ ɐ m,,7224,,false,^ S a m $,default,sun
+NAJDI_ARABIC-74-1,,NAJDI_ARABIC,74,naTim,naTim,n ɐ c i m,,7224,,false,^ n a T i m $,default,star
+NAJDI_ARABIC-77-1,,NAJDI_ARABIC,77,rdumah,rdumah,r d u m ɐ h,,7224,,false,^ r d u m a h $,default,stone
+NAJDI_ARABIC-82-1,,NAJDI_ARABIC,82,nar,nar,n ɐ r,,7224,,false,^ n a r $,default,fire
+NAJDI_ARABIC-85-1,,NAJDI_ARABIC,85,turig,turig,t u r i g,,7224,,false,^ t u r i g $,default,path
+NAJDI_ARABIC-86-1,,NAJDI_ARABIC,86,sandah,sandah,s ɐ n d ɐ h,,7224,,false,^ s a n d a h $,default,mountain
+NAJDI_ARABIC-92-1,,NAJDI_ARABIC,92,lel,lel,l e l,,7224,,false,^ l e l $,default,night
+NAJDI_ARABIC-96-1,,NAJDI_ARABIC,96,ydad,ydad,j d ɐ d,,7224,,false,^ y d a d $,default,new
+NAJDI_ARABIC-100-1,,NAJDI_ARABIC,100,ism,ism,i s m,,7224,,false,^ i s m $,default,name
+PALESTINIAN_ARABIC-1-1,,PALESTINIAN_ARABIC,1,ana,ana,ɐ n ɐ,,8191,,false,^ a n a $,default,I
+PALESTINIAN_ARABIC-1-2,,PALESTINIAN_ARABIC,1,En3,En3,a n ə,,8191,,false,^ E n 3 $,default,I
+PALESTINIAN_ARABIC-2-1,,PALESTINIAN_ARABIC,2,int3,int3,i n t ə,,8191,,false,^ i n t 3 $,default,you
+PALESTINIAN_ARABIC-2-2,,PALESTINIAN_ARABIC,2,inti,inti,i n t i,,8191,,false,^ i n t i $,default,you
+PALESTINIAN_ARABIC-3-1,,PALESTINIAN_ARABIC,3,EXn3,EXn3,a χ n ə,,8191,,false,^ E X n 3 $,default,we
+PALESTINIAN_ARABIC-11-1,,PALESTINIAN_ARABIC,11,waXad,waXad,w ɐ χ ɐ d,,8191,,false,^ w a X a d $,default,one
+PALESTINIAN_ARABIC-11-2,,PALESTINIAN_ARABIC,11,Xad,Xad,χ ɐ d,,8191,,false,^ X a d $,default,one
+PALESTINIAN_ARABIC-12-1,,PALESTINIAN_ARABIC,12,8nen,8nen,θ n e n,,8191,,false,^ 8 n e n $,default,two
+PALESTINIAN_ARABIC-18-1,,PALESTINIAN_ARABIC,18,SaXis,SaXis,ʃ ɐ χ i s,,8191,,false,^ S a X i s $,default,person
+PALESTINIAN_ARABIC-21-1,,PALESTINIAN_ARABIC,21,CElb,CElb,tʃ a l b,,8191,,false,^ C E l b $,default,dog
+PALESTINIAN_ARABIC-23-1,,PALESTINIAN_ARABIC,23,Sajar3,Sajar3,ʃ ɐ dʒ ɐ r ə,,8191,,false,^ S a j a r 3 $,default,tree
+PALESTINIAN_ARABIC-25-1,,PALESTINIAN_ARABIC,25,warak3,warak3,w ɐ r ɐ k ə,,8191,,false,^ w a r a k 3 $,default,leaf
+PALESTINIAN_ARABIC-28-1,,PALESTINIAN_ARABIC,28,jild3,jild3,dʒ i l d ə,,8191,,false,^ j i l d 3 $,default,skin
+PALESTINIAN_ARABIC-30-1,,PALESTINIAN_ARABIC,30,dEmm,dEmm,d a m m,,8191,,false,^ d E m m $,default,blood
+PALESTINIAN_ARABIC-31-1,,PALESTINIAN_ARABIC,31,Xa8ma,Xa8ma,χ ɐ θ m ɐ,,8191,,false,^ X a 8 m a $,default,bone
+PALESTINIAN_ARABIC-39-1,,PALESTINIAN_ARABIC,39,widin,widin,w i d i n,,8191,,false,^ w i d i n $,default,ear
+PALESTINIAN_ARABIC-39-2,,PALESTINIAN_ARABIC,39,8En,8En,θ a n,,8191,,false,^ 8 E n $,default,ear
+PALESTINIAN_ARABIC-40-1,,PALESTINIAN_ARABIC,40,Xen,Xen,χ e n,,8191,,false,^ X e n $,default,eye
+PALESTINIAN_ARABIC-41-1,,PALESTINIAN_ARABIC,41,munXar,munXar,m u n χ ɐ r,,8191,,false,^ m u n X a r $,default,nose
+PALESTINIAN_ARABIC-43-1,,PALESTINIAN_ARABIC,43,snan,snan,s n ɐ n,,8191,,false,^ s n a n $,default,tooth
+PALESTINIAN_ARABIC-44-1,,PALESTINIAN_ARABIC,44,ulsEn,ulsEn,u l s a n,,8191,,false,^ u l s E n $,default,tongue
+PALESTINIAN_ARABIC-48-1,,PALESTINIAN_ARABIC,48,id,id,i d,,8191,,false,^ i d $,default,hand
+PALESTINIAN_ARABIC-53-1,,PALESTINIAN_ARABIC,53,kibd3,kibd3,k i b d ə,,8191,,false,^ k i b d 3 $,default,liver
+PALESTINIAN_ARABIC-54-1,,PALESTINIAN_ARABIC,54,Sorab,Sorab,ʃ o r ɐ b,,8191,,false,^ S o r a b $,default,drink
+PALESTINIAN_ARABIC-54-2,,PALESTINIAN_ARABIC,54,iSrEb,iSrEb,i ʃ r a b,,8191,,false,^ i S r E b $,default,drink
+PALESTINIAN_ARABIC-57-1,,PALESTINIAN_ARABIC,57,Suf,Suf,ʃ u f,,8191,,false,^ S u f $,default,see
+PALESTINIAN_ARABIC-61-1,,PALESTINIAN_ARABIC,61,mut,mut,m u t,,8191,,false,^ m u t $,default,die
+PALESTINIAN_ARABIC-66-1,,PALESTINIAN_ARABIC,66,taXal,taXal,t ɐ χ ɐ l,,8191,,false,^ t a X a l $,default,come
+PALESTINIAN_ARABIC-66-2,,PALESTINIAN_ARABIC,66,iji,iji,i dʒ i,,8191,,false,^ i j i $,default,come
+PALESTINIAN_ARABIC-72-1,,PALESTINIAN_ARABIC,72,SEmis,SEmis,ʃ a m i s,,8191,,false,^ S E m i s $,default,sun
+PALESTINIAN_ARABIC-72-2,,PALESTINIAN_ARABIC,72,Simis,Simis,ʃ i m i s,,8191,,false,^ S i m i s $,default,sun
+PALESTINIAN_ARABIC-75-1,,PALESTINIAN_ARABIC,75,mayy,mayy,m ɐ j j,,8191,,false,^ m a y y $,default,water
+PALESTINIAN_ARABIC-77-1,,PALESTINIAN_ARABIC,77,Xajar,Xajar,χ ɐ dʒ ɐ r,,8191,,false,^ X a j a r $,default,stone
+PALESTINIAN_ARABIC-82-1,,PALESTINIAN_ARABIC,82,nar,nar,n ɐ r,,8191,,false,^ n a r $,default,fire
+PALESTINIAN_ARABIC-85-1,,PALESTINIAN_ARABIC,85,tarik,tarik,t ɐ r i k,,8191,,false,^ t a r i k $,default,path
+PALESTINIAN_ARABIC-85-2,,PALESTINIAN_ARABIC,85,sinna,sinna,s i n n ɐ,,8191,,false,^ s i n n a $,default,path
+PALESTINIAN_ARABIC-92-1,,PALESTINIAN_ARABIC,92,lela,lela,l e l ɐ,,8191,,false,^ l e l a $,default,night
+PALESTINIAN_ARABIC-92-2,,PALESTINIAN_ARABIC,92,lel,lel,l e l,,8191,,false,^ l e l $,default,night
+PALESTINIAN_ARABIC-95-1,,PALESTINIAN_ARABIC,95,m3lEn,m3lEn,m ə l a n,,8191,,false,^ m 3 l E n $,default,full
+PALESTINIAN_ARABIC-100-1,,PALESTINIAN_ARABIC,100,isim,isim,i s i m,,8191,,false,^ i s i m $,default,name
+STANDARD_ARABIC-1-1,,STANDARD_ARABIC,1,EnE,EnE,a n a,,9938,,false,^ E n E $,default,I
+STANDARD_ARABIC-2-1,,STANDARD_ARABIC,2,EntE,EntE,a n t a,,9938,,false,^ E n t E $,default,you
+STANDARD_ARABIC-2-2,,STANDARD_ARABIC,2,Enti,Enti,a n t i,,9938,,false,^ E n t i $,default,you
+STANDARD_ARABIC-3-1,,STANDARD_ARABIC,3,nEnu,nEnu,n a n u,,9938,,false,^ n E n u $,default,we
+STANDARD_ARABIC-11-1,,STANDARD_ARABIC,11,wEXid,wEXid,w a χ i d,,9938,,false,^ w E X i d $,default,one
+STANDARD_ARABIC-12-1,,STANDARD_ARABIC,12,i8nEni,i8nEni,i θ n a n i,,9938,,false,^ i 8 n E n i $,default,two
+STANDARD_ARABIC-18-1,,STANDARD_ARABIC,18,SESX~,SESX~,ʃ a ʃˠ,,9938,,false,^ S E SX~ $,default,person
+STANDARD_ARABIC-18-2,,STANDARD_ARABIC,18,insEn,insEn,i n s a n,,9938,,false,^ i n s E n $,default,person
+STANDARD_ARABIC-19-1,,STANDARD_ARABIC,19,sEmEk,sEmEk,s a m a k,,9938,,false,^ s E m E k $,default,fish
+STANDARD_ARABIC-21-1,,STANDARD_ARABIC,21,kElb,kElb,k a l b,,9938,,false,^ k E l b $,default,dog
+STANDARD_ARABIC-23-1,,STANDARD_ARABIC,23,SEjErE,SEjErE,ʃ a dʒ a r a,,9938,,false,^ S E j E r E $,default,tree
+STANDARD_ARABIC-25-1,,STANDARD_ARABIC,25,wErEqo,wErEqo,w a r a q o,,9938,,false,^ w E r E q o $,default,leaf
+STANDARD_ARABIC-28-1,,STANDARD_ARABIC,28,bESErE,bESErE,b a ʃ a r a,,9938,,false,^ b E S E r E $,default,skin
+STANDARD_ARABIC-28-2,,STANDARD_ARABIC,28,jild,jild,dʒ i l d,,9938,,false,^ j i l d $,default,skin
+STANDARD_ARABIC-30-1,,STANDARD_ARABIC,30,dEm,dEm,d a m,,9938,,false,^ d E m $,default,blood
+STANDARD_ARABIC-31-1,,STANDARD_ARABIC,31,XEzX~m,XEzX~m,χ a zˠ m,,9938,,false,^ X E zX~ m $,default,bone
+STANDARD_ARABIC-39-1,,STANDARD_ARABIC,39,u8un,u8un,u θ u n,,9938,,false,^ u 8 u n $,default,ear
+STANDARD_ARABIC-40-1,,STANDARD_ARABIC,40,XEin,XEin,χ a i n,,9938,,false,^ X E i n $,default,eye
+STANDARD_ARABIC-41-1,,STANDARD_ARABIC,41,Emf,Emf,a m f,,9938,,false,^ E m f $,default,nose
+STANDARD_ARABIC-41-2,,STANDARD_ARABIC,41,Enf,Enf,a n f,,9938,,false,^ E n f $,default,nose
+STANDARD_ARABIC-43-1,,STANDARD_ARABIC,43,sin,sin,s i n,,9938,,false,^ s i n $,default,tooth
+STANDARD_ARABIC-44-1,,STANDARD_ARABIC,44,lisEn,lisEn,l i s a n,,9938,,false,^ l i s E n $,default,tongue
+STANDARD_ARABIC-47-1,,STANDARD_ARABIC,47,rukbE,rukbE,r u k b a,,9938,,false,^ r u k b E $,default,knee
+STANDARD_ARABIC-48-1,,STANDARD_ARABIC,48,yEd,yEd,j a d,,9938,,false,^ y E d $,default,hand
+STANDARD_ARABIC-53-1,,STANDARD_ARABIC,53,kEbid,kEbid,k a b i d,,9938,,false,^ k E b i d $,default,liver
+STANDARD_ARABIC-54-1,,STANDARD_ARABIC,54,SEribE,SEribE,ʃ a r i b a,,9938,,false,^ S E r i b E $,default,drink
+STANDARD_ARABIC-57-1,,STANDARD_ARABIC,57,rE7E,rE7E,r a ʔ a,,9938,,false,^ r E 7 E $,default,see
+STANDARD_ARABIC-57-2,,STANDARD_ARABIC,57,yErE,yErE,j a r a,,9938,,false,^ y E r E $,default,see
+STANDARD_ARABIC-58-1,,STANDARD_ARABIC,58,sEmiXE,sEmiXE,s a m i χ a,,9938,,false,^ s E m i X E $,default,hear
+STANDARD_ARABIC-58-2,,STANDARD_ARABIC,58,istEmEXE,istEmEXE,i s t a m a χ a,,9938,,false,^ i s t E m E X E $,default,hear
+STANDARD_ARABIC-61-1,,STANDARD_ARABIC,61,mEtE,mEtE,m a t a,,9938,,false,^ m E t E $,default,die
+STANDARD_ARABIC-66-1,,STANDARD_ARABIC,66,jE7E,jE7E,dʒ a ʔ a,,9938,,false,^ j E 7 E $,default,come
+STANDARD_ARABIC-72-1,,STANDARD_ARABIC,72,SEms,SEms,ʃ a m s,,9938,,false,^ S E m s $,default,sun
+STANDARD_ARABIC-74-1,,STANDARD_ARABIC,74,nEjm,nEjm,n a dʒ m,,9938,,false,^ n E j m $,default,star
+STANDARD_ARABIC-75-1,,STANDARD_ARABIC,75,mE7,mE7,m a ʔ,,9938,,false,^ m E 7 $,default,water
+STANDARD_ARABIC-77-1,,STANDARD_ARABIC,77,XEjEr,XEjEr,χ a dʒ a r,,9938,,false,^ X E j E r $,default,stone
+STANDARD_ARABIC-82-1,,STANDARD_ARABIC,82,nEr,nEr,n a r,,9938,,false,^ n E r $,default,fire
+STANDARD_ARABIC-82-2,,STANDARD_ARABIC,82,XEriq,XEriq,χ a r i q,,9938,,false,^ X E r i q $,default,fire
+STANDARD_ARABIC-85-1,,STANDARD_ARABIC,85,tX~oriq,tX~oriq,t χ o r i q,,9938,,false,^ tX~ o r i q $,default,path
+STANDARD_ARABIC-85-2,,STANDARD_ARABIC,85,dErb,dErb,d a r b,,9938,,false,^ d E r b $,default,path
+STANDARD_ARABIC-86-1,,STANDARD_ARABIC,86,jEbEl,jEbEl,dʒ a b a l,,9938,,false,^ j E b E l $,default,mountain
+STANDARD_ARABIC-92-1,,STANDARD_ARABIC,92,lEilE,lEilE,l a i l a,,9938,,false,^ l E i l E $,default,night
+STANDARD_ARABIC-95-1,,STANDARD_ARABIC,95,mEli7,mEli7,m a l i ʔ,,9938,,false,^ m E l i 7 $,default,full
+STANDARD_ARABIC-96-1,,STANDARD_ARABIC,96,jEdid,jEdid,dʒ a d i d,,9938,,false,^ j E d i d $,default,new
+STANDARD_ARABIC-100-1,,STANDARD_ARABIC,100,ism,ism,i s m,,9938,,false,^ i s m $,default,name
+SUDANESE_ARABIC-18-1,,SUDANESE_ARABIC,18,insan,insan,i n s ɐ n,,9959,,false,^ i n s a n $,default,person
+SUDANESE_ARABIC-21-1,,SUDANESE_ARABIC,21,kalib,kalib,k ɐ l i b,,9959,,false,^ k a l i b $,default,dog
+SUDANESE_ARABIC-23-1,,SUDANESE_ARABIC,23,Sajara,Sajara,ʃ ɐ dʒ ɐ r ɐ,,9959,,false,^ S a j a r a $,default,tree
+SUDANESE_ARABIC-25-1,,SUDANESE_ARABIC,25,sX~afaga,sX~afaga,sˠ ɐ f ɐ g ɐ,,9959,,false,^ sX~ a f a g a $,default,leaf
+SUDANESE_ARABIC-34-1,,SUDANESE_ARABIC,34,garin,garin,g ɐ r i n,,9959,,false,^ g a r i n $,default,horn
+SUDANESE_ARABIC-39-1,,SUDANESE_ARABIC,39,XadX~an,XadX~an,χ ɐ dˠ ɐ n,,9959,,false,^ X a dX~ a n $,default,ear
+SUDANESE_ARABIC-40-1,,SUDANESE_ARABIC,40,Xen,Xen,χ e n,,9959,,false,^ X e n $,default,eye
+SUDANESE_ARABIC-43-1,,SUDANESE_ARABIC,43,sin,sin,s i n,,9959,,false,^ s i n $,default,tooth
+SUDANESE_ARABIC-47-1,,SUDANESE_ARABIC,47,rukba,rukba,r u k b ɐ,,9959,,false,^ r u k b a $,default,knee
+SUDANESE_ARABIC-48-1,,SUDANESE_ARABIC,48,id,id,i d,,9959,,false,^ i d $,default,hand
+SUDANESE_ARABIC-51-1,,SUDANESE_ARABIC,51,sX~adr,sX~adr,sˠ ɐ d r,,9959,,false,^ sX~ a d r $,default,breast
+SUDANESE_ARABIC-74-1,,SUDANESE_ARABIC,74,najma,najma,n ɐ dʒ m ɐ,,9959,,false,^ n a j m a $,default,star
+SUDANESE_ARABIC-77-1,,SUDANESE_ARABIC,77,Xajar,Xajar,χ ɐ dʒ ɐ r,,9959,,false,^ X a j a r $,default,stone
+SUDANESE_ARABIC-86-1,,SUDANESE_ARABIC,86,jabal,jabal,dʒ ɐ b ɐ l,,9959,,false,^ j a b a l $,default,mountain
+TUNISIAN_ARABIC_MAGHRIB-1-1,,TUNISIAN_ARABIC_MAGHRIB,1,EnE,EnE,a n a,,10750,,false,^ E n E $,default,I
+TUNISIAN_ARABIC_MAGHRIB-2-1,,TUNISIAN_ARABIC_MAGHRIB,2,intumE,intumE,i n t u m a,,10750,,false,^ i n t u m E $,default,you
+TUNISIAN_ARABIC_MAGHRIB-3-1,,TUNISIAN_ARABIC_MAGHRIB,3,EXnE,EXnE,a χ n a,,10750,,false,^ E X n E $,default,we
+TUNISIAN_ARABIC_MAGHRIB-11-1,,TUNISIAN_ARABIC_MAGHRIB,11,wEXid,wEXid,w a χ i d,,10750,,false,^ w E X i d $,default,one
+TUNISIAN_ARABIC_MAGHRIB-12-1,,TUNISIAN_ARABIC_MAGHRIB,12,8nin,8nin,θ n i n,,10750,,false,^ 8 n i n $,default,two
+TUNISIAN_ARABIC_MAGHRIB-18-1,,TUNISIAN_ARABIC_MAGHRIB,18,Saxs,Saxs,ʃ ɐ x s,,10750,,false,^ S a x s $,default,person
+TUNISIAN_ARABIC_MAGHRIB-19-1,,TUNISIAN_ARABIC_MAGHRIB,19,Xut,Xut,χ u t,,10750,,false,^ X u t $,default,fish
+TUNISIAN_ARABIC_MAGHRIB-21-1,,TUNISIAN_ARABIC_MAGHRIB,21,kElb,kElb,k a l b,,10750,,false,^ k E l b $,default,dog
+TUNISIAN_ARABIC_MAGHRIB-22-1,,TUNISIAN_ARABIC_MAGHRIB,22,qamlE,qamlE,q ɐ m l a,,10750,,false,^ q a m l E $,default,louse
+TUNISIAN_ARABIC_MAGHRIB-23-1,,TUNISIAN_ARABIC_MAGHRIB,23,SZar,SZar,ʃ ʒ ɐ r,,10750,,false,^ S Z a r $,default,tree
+TUNISIAN_ARABIC_MAGHRIB-25-1,,TUNISIAN_ARABIC_MAGHRIB,25,warqa,warqa,w ɐ r q ɐ,,10750,,false,^ w a r q a $,default,leaf
+TUNISIAN_ARABIC_MAGHRIB-28-1,,TUNISIAN_ARABIC_MAGHRIB,28,Zild,Zild,ʒ i l d,,10750,,false,^ Z i l d $,default,skin
+TUNISIAN_ARABIC_MAGHRIB-30-1,,TUNISIAN_ARABIC_MAGHRIB,30,dEm,dEm,d a m,,10750,,false,^ d E m $,default,blood
+TUNISIAN_ARABIC_MAGHRIB-31-1,,TUNISIAN_ARABIC_MAGHRIB,31,8am,8am,θ ɐ m,,10750,,false,^ 8 a m $,default,bone
+TUNISIAN_ARABIC_MAGHRIB-34-1,,TUNISIAN_ARABIC_MAGHRIB,34,garn,garn,g ɐ r n,,10750,,false,^ g a r n $,default,horn
+TUNISIAN_ARABIC_MAGHRIB-39-1,,TUNISIAN_ARABIC_MAGHRIB,39,w8in,w8in,w θ i n,,10750,,false,^ w 8 i n $,default,ear
+TUNISIAN_ARABIC_MAGHRIB-40-1,,TUNISIAN_ARABIC_MAGHRIB,40,in,in,i n,,10750,,false,^ i n $,default,eye
+TUNISIAN_ARABIC_MAGHRIB-41-1,,TUNISIAN_ARABIC_MAGHRIB,41,xSEm,xSEm,x ʃ a m,,10750,,false,^ x S E m $,default,nose
+TUNISIAN_ARABIC_MAGHRIB-43-1,,TUNISIAN_ARABIC_MAGHRIB,43,sinnE,sinnE,s i n n a,,10750,,false,^ s i n n E $,default,tooth
+TUNISIAN_ARABIC_MAGHRIB-44-1,,TUNISIAN_ARABIC_MAGHRIB,44,lsEn,lsEn,l s a n,,10750,,false,^ l s E n $,default,tongue
+TUNISIAN_ARABIC_MAGHRIB-47-1,,TUNISIAN_ARABIC_MAGHRIB,47,rukbE,rukbE,r u k b a,,10750,,false,^ r u k b E $,default,knee
+TUNISIAN_ARABIC_MAGHRIB-48-1,,TUNISIAN_ARABIC_MAGHRIB,48,yid,yid,j i d,,10750,,false,^ y i d $,default,hand
+TUNISIAN_ARABIC_MAGHRIB-51-1,,TUNISIAN_ARABIC_MAGHRIB,51,bazzulE,bazzulE,b ɐ z z u l a,,10750,,false,^ b a z z u l E $,default,breast
+TUNISIAN_ARABIC_MAGHRIB-53-1,,TUNISIAN_ARABIC_MAGHRIB,53,kibdE,kibdE,k i b d a,,10750,,false,^ k i b d E $,default,liver
+TUNISIAN_ARABIC_MAGHRIB-54-1,,TUNISIAN_ARABIC_MAGHRIB,54,uSrub,uSrub,u ʃ r u b,,10750,,false,^ u S r u b $,default,drink
+TUNISIAN_ARABIC_MAGHRIB-57-1,,TUNISIAN_ARABIC_MAGHRIB,57,Suf,Suf,ʃ u f,,10750,,false,^ S u f $,default,see
+TUNISIAN_ARABIC_MAGHRIB-58-1,,TUNISIAN_ARABIC_MAGHRIB,58,EsmE7,EsmE7,a s m a ʔ,,10750,,false,^ E s m E 7 $,default,hear
+TUNISIAN_ARABIC_MAGHRIB-61-1,,TUNISIAN_ARABIC_MAGHRIB,61,mut,mut,m u t,,10750,,false,^ m u t $,default,die
+TUNISIAN_ARABIC_MAGHRIB-66-1,,TUNISIAN_ARABIC_MAGHRIB,66,iZE,iZE,i ʒ a,,10750,,false,^ i Z E $,default,come
+TUNISIAN_ARABIC_MAGHRIB-72-1,,TUNISIAN_ARABIC_MAGHRIB,72,SEms,SEms,ʃ a m s,,10750,,false,^ S E m s $,default,sun
+TUNISIAN_ARABIC_MAGHRIB-74-1,,TUNISIAN_ARABIC_MAGHRIB,74,niZmE,niZmE,n i ʒ m a,,10750,,false,^ n i Z m E $,default,star
+TUNISIAN_ARABIC_MAGHRIB-75-1,,TUNISIAN_ARABIC_MAGHRIB,75,mE,mE,m a,,10750,,false,^ m E $,default,water
+TUNISIAN_ARABIC_MAGHRIB-77-1,,TUNISIAN_ARABIC_MAGHRIB,77,XaZra,XaZra,χ ɐ ʒ r ɐ,,10750,,false,^ X a Z r a $,default,stone
+TUNISIAN_ARABIC_MAGHRIB-82-1,,TUNISIAN_ARABIC_MAGHRIB,82,nar,nar,n ɐ r,,10750,,false,^ n a r $,default,fire
+TUNISIAN_ARABIC_MAGHRIB-85-1,,TUNISIAN_ARABIC_MAGHRIB,85,mEmSE,mEmSE,m a m ʃ a,,10750,,false,^ m E m S E $,default,path
+TUNISIAN_ARABIC_MAGHRIB-86-1,,TUNISIAN_ARABIC_MAGHRIB,86,ZbEl,ZbEl,ʒ b a l,,10750,,false,^ Z b E l $,default,mountain
+TUNISIAN_ARABIC_MAGHRIB-92-1,,TUNISIAN_ARABIC_MAGHRIB,92,lil,lil,l i l,,10750,,false,^ l i l $,default,night
+TUNISIAN_ARABIC_MAGHRIB-95-1,,TUNISIAN_ARABIC_MAGHRIB,95,mibbi,mibbi,m i b b i,,10750,,false,^ m i b b i $,default,full
+TUNISIAN_ARABIC_MAGHRIB-96-1,,TUNISIAN_ARABIC_MAGHRIB,96,Zdid,Zdid,ʒ d i d,,10750,,false,^ Z d i d $,default,new
+TUNISIAN_ARABIC_MAGHRIB-100-1,,TUNISIAN_ARABIC_MAGHRIB,100,ism,ism,i s m,,10750,,false,^ i s m $,default,name
+YEMEN_SANAANI_ARABIC-1-1,,YEMEN_SANAANI_ARABIC,1,7ana,7ana,ʔ ɐ n ɐ,,11708,,false,^ 7 a n a $,default,I
+YEMEN_SANAANI_ARABIC-2-1,,YEMEN_SANAANI_ARABIC,2,7ant,7ant,ʔ ɐ n t,,11708,,false,^ 7 a n t $,default,you
+YEMEN_SANAANI_ARABIC-3-1,,YEMEN_SANAANI_ARABIC,3,Xna,Xna,χ n ɐ,,11708,,false,^ X n a $,default,we
+YEMEN_SANAANI_ARABIC-11-1,,YEMEN_SANAANI_ARABIC,11,waXid,waXid,w ɐ χ i d,,11708,,false,^ w a X i d $,default,one
+YEMEN_SANAANI_ARABIC-12-1,,YEMEN_SANAANI_ARABIC,12,8intayn,8intayn,θ i n t ɐ j n,,11708,,false,^ 8 i n t a y n $,default,two
+YEMEN_SANAANI_ARABIC-18-1,,YEMEN_SANAANI_ARABIC,18,Saybeh,Saybeh,ʃ ɐ j b e h,,11708,,false,^ S a y b e h $,default,person
+YEMEN_SANAANI_ARABIC-19-1,,YEMEN_SANAANI_ARABIC,19,Xut,Xut,χ u t,,11708,,false,^ X u t $,default,fish
+YEMEN_SANAANI_ARABIC-21-1,,YEMEN_SANAANI_ARABIC,21,kalb,kalb,k ɐ l b,,11708,,false,^ k a l b $,default,dog
+YEMEN_SANAANI_ARABIC-22-1,,YEMEN_SANAANI_ARABIC,22,gamleh,gamleh,g ɐ m l e h,,11708,,false,^ g a m l e h $,default,louse
+YEMEN_SANAANI_ARABIC-23-1,,YEMEN_SANAANI_ARABIC,23,Sijareh,Sijareh,ʃ i dʒ ɐ r e h,,11708,,false,^ S i j a r e h $,default,tree
+YEMEN_SANAANI_ARABIC-25-1,,YEMEN_SANAANI_ARABIC,25,waragih,waragih,w ɐ r ɐ g i h,,11708,,false,^ w a r a g i h $,default,leaf
+YEMEN_SANAANI_ARABIC-28-1,,YEMEN_SANAANI_ARABIC,28,jild,jild,dʒ i l d,,11708,,false,^ j i l d $,default,skin
+YEMEN_SANAANI_ARABIC-30-1,,YEMEN_SANAANI_ARABIC,30,damm,damm,d ɐ m m,,11708,,false,^ d a m m $,default,blood
+YEMEN_SANAANI_ARABIC-31-1,,YEMEN_SANAANI_ARABIC,31,Xa8X~ma,Xa8X~ma,χ ɐ θˠ m ɐ,,11708,,false,^ X a 8X~ m a $,default,bone
+YEMEN_SANAANI_ARABIC-34-1,,YEMEN_SANAANI_ARABIC,34,garn,garn,g ɐ r n,,11708,,false,^ g a r n $,default,horn
+YEMEN_SANAANI_ARABIC-39-1,,YEMEN_SANAANI_ARABIC,39,7i8n,7i8n,ʔ i θ n,,11708,,false,^ 7 i 8 n $,default,ear
+YEMEN_SANAANI_ARABIC-40-1,,YEMEN_SANAANI_ARABIC,40,Xayn,Xayn,χ ɐ j n,,11708,,false,^ X a y n $,default,eye
+YEMEN_SANAANI_ARABIC-41-1,,YEMEN_SANAANI_ARABIC,41,nuxreh,nuxreh,n u x r e h,,11708,,false,^ n u x r e h $,default,nose
+YEMEN_SANAANI_ARABIC-43-1,,YEMEN_SANAANI_ARABIC,43,sinn,sinn,s i n n,,11708,,false,^ s i n n $,default,tooth
+YEMEN_SANAANI_ARABIC-44-1,,YEMEN_SANAANI_ARABIC,44,lisan,lisan,l i s ɐ n,,11708,,false,^ l i s a n $,default,tongue
+YEMEN_SANAANI_ARABIC-47-1,,YEMEN_SANAANI_ARABIC,47,rukbih,rukbih,r u k b i h,,11708,,false,^ r u k b i h $,default,knee
+YEMEN_SANAANI_ARABIC-48-1,,YEMEN_SANAANI_ARABIC,48,iad,iad,i ɐ d,,11708,,false,^ i a d $,default,hand
+YEMEN_SANAANI_ARABIC-51-1,,YEMEN_SANAANI_ARABIC,51,sX~adr,sX~adr,sˠ ɐ d r,,11708,,false,^ sX~ a d r $,default,breast
+YEMEN_SANAANI_ARABIC-53-1,,YEMEN_SANAANI_ARABIC,53,kabdih,kabdih,k ɐ b d i h,,11708,,false,^ k a b d i h $,default,liver
+YEMEN_SANAANI_ARABIC-54-1,,YEMEN_SANAANI_ARABIC,54,Sirib,Sirib,ʃ i r i b,,11708,,false,^ S i r i b $,default,drink
+YEMEN_SANAANI_ARABIC-57-1,,YEMEN_SANAANI_ARABIC,57,ibsX~ar,ibsX~ar,i b sˠ ɐ r,,11708,,false,^ i b sX~ a r $,default,see
+YEMEN_SANAANI_ARABIC-58-1,,YEMEN_SANAANI_ARABIC,58,simiX,simiX,s i m i χ,,11708,,false,^ s i m i X $,default,hear
+YEMEN_SANAANI_ARABIC-61-1,,YEMEN_SANAANI_ARABIC,61,mat,mat,m ɐ t,,11708,,false,^ m a t $,default,die
+YEMEN_SANAANI_ARABIC-66-1,,YEMEN_SANAANI_ARABIC,66,ja7,ja7,dʒ ɐ ʔ,,11708,,false,^ j a 7 $,default,come
+YEMEN_SANAANI_ARABIC-72-1,,YEMEN_SANAANI_ARABIC,72,Sams,Sams,ʃ ɐ m s,,11708,,false,^ S a m s $,default,sun
+YEMEN_SANAANI_ARABIC-74-1,,YEMEN_SANAANI_ARABIC,74,najm,najm,n ɐ dʒ m,,11708,,false,^ n a j m $,default,star
+YEMEN_SANAANI_ARABIC-75-1,,YEMEN_SANAANI_ARABIC,75,maa7,maa7,m ɐ ɐ ʔ,,11708,,false,^ m a a 7 $,default,water
+YEMEN_SANAANI_ARABIC-77-1,,YEMEN_SANAANI_ARABIC,77,Xajar,Xajar,χ ɐ dʒ ɐ r,,11708,,false,^ X a j a r $,default,stone
+YEMEN_SANAANI_ARABIC-82-1,,YEMEN_SANAANI_ARABIC,82,nar,nar,n ɐ r,,11708,,false,^ n a r $,default,fire
+YEMEN_SANAANI_ARABIC-85-1,,YEMEN_SANAANI_ARABIC,85,tX~arig,tX~arig,t χ ɐ r i g,,11708,,false,^ tX~ a r i g $,default,path
+YEMEN_SANAANI_ARABIC-86-1,,YEMEN_SANAANI_ARABIC,86,jabal,jabal,dʒ ɐ b ɐ l,,11708,,false,^ j a b a l $,default,mountain
+YEMEN_SANAANI_ARABIC-92-1,,YEMEN_SANAANI_ARABIC,92,layl,layl,l ɐ j l,,11708,,false,^ l a y l $,default,night
+YEMEN_SANAANI_ARABIC-95-1,,YEMEN_SANAANI_ARABIC,95,matrus,matrus,m ɐ t r u s,,11708,,false,^ m a t r u s $,default,full
+YEMEN_SANAANI_ARABIC-96-1,,YEMEN_SANAANI_ARABIC,96,jadid,jadid,dʒ ɐ d i d,,11708,,false,^ j a d i d $,default,new
+YEMEN_SANAANI_ARABIC-100-1,,YEMEN_SANAANI_ARABIC,100,7ism,7ism,ʔ i s m,,11708,,false,^ 7 i s m $,default,name

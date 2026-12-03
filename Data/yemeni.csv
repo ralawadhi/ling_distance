@@ -1,0 +1,101 @@
+id,concept,arabic,latin,notes
+1,I,أنا,ʔana,
+2,you (2sg m),أنت,ʔant,Sanaani
+3,we,إحنا,ʔiħna,also naħn
+4,this (m),ذيّه,ðayyih,source: Qafisheh 1992 via Ratcliffe 2021 (was hāða)
+5,that (m),ذيّك,ðayyik,source: Qafisheh 1992 via Ratcliffe 2021 (was ðāk)
+6,who,من,man,
+7,what,أيش,ʔayʃ,also māʃ; source: Qafisheh 1992 via Ratcliffe 2021 (was ʔēʃ)
+8,not,ما,mā,also ma...ʃ
+9,all,كل,kull,
+10,many,كثير,kaθīr,
+11,one,واحد,wāħid,
+12,two,ثنتين,θintayn,source: Qafisheh 1992 via Ratcliffe 2021; ASJP (was ʔiθnayn)
+13,big,كبير,kabīr,
+14,long,طويل,ṭawīl,
+15,small,صغير,ṣaɣīr,
+16,woman,مرة,mara,also ħurma
+17,man,رجّال,raʤʤāl,
+18,person,إنسان,ʔinsān,
+19,fish,حوت,ħūt,collective; also ħūt; source: Qafisheh 1992 via Ratcliffe 2021; ASJP (was samak)
+20,bird,طير,ṭayr,
+21,dog,كلب,kalb,
+22,louse,قملة,gamla,
+23,tree,شجرة,ʃaʤara,
+24,seed,حبّة,ħabba,also ħabba; source: Qafisheh 1992 via Ratcliffe 2021 (was biðra)
+25,leaf,ورقة,waraga,
+26,root,عرق,ʕirg,confirmed: Qafisheh 1992 via Ratcliffe 2021
+27,bark,قشر,giʃr,uncertain
+28,skin,جلد,ʤild,
+29,flesh/meat,لحم,laħm,
+30,blood,دم,dam,
+31,bone,عظم,ʕaẓm,
+32,grease/fat,شحم,ʃaħm,uncertain
+33,egg,بيضة,bayḍa,
+34,horn,قرن,garn,
+35,tail,ذيل,ðēl,source: Qafisheh 1992 via Ratcliffe 2021 (was ðayl)
+36,feather,ريشة,rīʃa,
+37,hair,شعر,ʃaʕr,
+38,head,راس,rās,
+39,ear,أذن,ʔiðn,uncertain
+40,eye,عين,ʕayn,
+41,nose,نخرة,nuxra,also xaʃm; source: Qafisheh 1992 via Ratcliffe 2021; ASJP (was ʔanf)
+42,mouth,فم,fumm,uncertain
+43,tooth,سن,sinn,
+44,tongue,لسان,lisān,
+45,claw,ظفر,ẓufr,word for nail
+46,foot,رجل,riʤl,
+47,knee,ركبة,rukba,
+48,hand,يد,yad,
+49,belly,بطن,baṭn,
+50,neck,رقبة,rugba,uncertain
+51,breast,صدر,ṣadr,source: Qafisheh 1992 via Ratcliffe 2021; ASJP (was θady)
+52,heart,قلب,galb,
+53,liver,كبد,kabid,
+54,drink,شرب,ʃirib,
+55,eat,أكل,ʔakal,
+56,bite,لقص,luguṣ,source: Qafisheh 1992 via Ratcliffe 2021 (was ʕaḍḍ)
+57,see,ابصر,ʔibṣar,also raʔa; source: Qafisheh 1992 via Ratcliffe 2021; ASJP (was ʃāf)
+58,hear,سمع,simiʕ,
+59,know,عرف,ʕirif,
+60,sleep,رقد,rigid,
+61,die,مات,māt,
+62,kill,قتل,gatal,
+63,swim,عام,ʕām,source: Qafisheh 1992 via Ratcliffe 2021 (was sibiħ)
+64,fly,طار,ṭār,
+65,walk,خطي,xuṭi,source: Qafisheh 1992 via Ratcliffe 2021 (was maʃa)
+66,come,جاء,ʤāʔ,source: Qafisheh 1992 via Ratcliffe 2021; ASJP (was ʤā)
+67,lie (recline),رقد,ragad,source: Qafisheh 1992 via Ratcliffe 2021 (was ʔinsadaħ)
+68,sit,جلس,ʤalas,source: Qafisheh 1992 via Ratcliffe 2021 (was gaʕad)
+69,stand,سنّب,sannab,source: Qafisheh 1992 via Ratcliffe 2021 (was wugif)
+70,give,أدّى,ʔadda,also ʔadda; source: Qafisheh 1992 via Ratcliffe 2021 (was ʕaṭa)
+71,say,قال,gāl,
+72,sun,شمس,ʃams,
+73,moon,قمر,gamar,
+74,star,نجم,naʤm,uncertain
+75,water,ماء,māʔ,source: Qafisheh 1992 via Ratcliffe 2021; ASJP (was mā)
+76,rain,مطر,maṭar,
+77,stone,حجر,ħaʤar,
+78,sand,رمل,ramal,
+79,earth (soil),تراب,turāb,
+80,cloud,سحابة,saħāba,uncertain
+81,smoke,دخان,duxān,uncertain
+82,fire,نار,nār,
+83,ash,رماد,ramād,
+84,burn (intr.),احترق,ʔiħtarag,uncertain
+85,path,طريق,ṭarīg,
+86,mountain,جبل,ʤabal,
+87,red,أحمر,ʔaħmar,
+88,green,أخضر,ʔaxḍar,
+89,yellow,أصفر,ʔaṣfar,
+90,white,أبيض,ʔabyaḍ,
+91,black,أسود,ʔaswad,
+92,night,ليل,layl,
+93,hot,حامي,ħāmi,uncertain
+94,cold,بارد,bārid,
+95,full,مترس,matrūs,source: Qafisheh 1992 via Ratcliffe 2021; ASJP (was malyān)
+96,new,جديد,ʤadīd,
+97,good,طيّب,ṭayyib,uncertain
+98,round,مدوّر,mudawwar,
+99,dry,يابس,yābis,
+100,name,اسم,ʔism,

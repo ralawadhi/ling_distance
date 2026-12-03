@@ -1,0 +1,137 @@
+a,b,ldn_all,ldn_no_uncertain,change,concepts_used
+Omani,Libyan,0.3383,0.2638,-0.0745,74
+Omani,Tunisian,0.3429,0.2865,-0.0565,76
+Libyan,Moroccan,0.3619,0.3056,-0.0563,84
+Qatari,Omani,0.1709,0.1161,-0.0548,78
+Palestinian,Libyan,0.3952,0.3424,-0.0528,85
+Omani,Yemeni,0.2963,0.2436,-0.0528,75
+Jordanian,Libyan,0.3679,0.3169,-0.051,85
+Lebanese,Libyan,0.4152,0.3669,-0.0483,85
+Emirati,Omani,0.1659,0.118,-0.0479,79
+Omani,Iraqi,0.2014,0.1544,-0.047,82
+Saudi (Najdi),Omani,0.1252,0.0806,-0.0447,81
+Omani,Egyptian,0.3414,0.2987,-0.0427,82
+Omani,Syrian,0.2959,0.2564,-0.0395,82
+Omani,Algerian,0.4897,0.4517,-0.0381,79
+Omani,Jordanian,0.2516,0.2143,-0.0373,82
+Kuwaiti,Omani,0.1636,0.1272,-0.0365,79
+Omani,Sudanese,0.2573,0.2213,-0.0361,78
+Omani,Lebanese,0.3284,0.2926,-0.0358,82
+Libyan,Tunisian,0.1266,0.0908,-0.0358,83
+Kuwaiti,Libyan,0.3418,0.3062,-0.0357,80
+Syrian,Libyan,0.3856,0.351,-0.0346,85
+Omani,Moroccan,0.4957,0.4615,-0.0342,81
+Omani,Palestinian,0.3104,0.2765,-0.0339,82
+Kuwaiti,Jordanian,0.2796,0.2467,-0.033,89
+Libyan,Algerian,0.33,0.2984,-0.0316,83
+Yemeni,Lebanese,0.3912,0.3597,-0.0315,88
+Kuwaiti,Palestinian,0.3501,0.3192,-0.0309,90
+Palestinian,Tunisian,0.4308,0.3999,-0.0309,90
+Palestinian,Sudanese,0.3114,0.2805,-0.0309,89
+Tunisian,Moroccan,0.3376,0.3074,-0.0302,89
+Iraqi,Libyan,0.3382,0.308,-0.0302,85
+Emirati,Iraqi,0.1817,0.1518,-0.0298,91
+Jordanian,Sudanese,0.2814,0.2516,-0.0298,89
+Lebanese,Tunisian,0.4413,0.4116,-0.0297,90
+Egyptian,Libyan,0.3979,0.3682,-0.0297,85
+Qatari,Libyan,0.3111,0.2815,-0.0296,79
+Qatari,Iraqi,0.1747,0.1451,-0.0295,89
+Jordanian,Tunisian,0.4242,0.3952,-0.029,89
+Kuwaiti,Lebanese,0.3698,0.341,-0.0287,90
+Emirati,Palestinian,0.3387,0.3103,-0.0284,91
+Emirati,Libyan,0.3108,0.2826,-0.0282,80
+Lebanese,Sudanese,0.3335,0.3054,-0.0281,89
+Yemeni,Palestinian,0.3955,0.3675,-0.028,88
+Kuwaiti,Iraqi,0.1497,0.1219,-0.0278,90
+Yemeni,Jordanian,0.3408,0.3134,-0.0274,87
+Egyptian,Sudanese,0.2548,0.2275,-0.0272,90
+Qatari,Jordanian,0.2691,0.242,-0.027,88
+Kuwaiti,Saudi (Najdi),0.1085,0.0819,-0.0266,90
+Kuwaiti,Yemeni,0.3605,0.3339,-0.0266,84
+Qatari,Palestinian,0.3437,0.3173,-0.0264,89
+Syrian,Tunisian,0.424,0.3979,-0.0261,90
+Emirati,Jordanian,0.2621,0.2363,-0.0258,90
+Yemeni,Libyan,0.3816,0.357,-0.0246,77
+Algerian,Moroccan,0.121,0.0968,-0.0242,93
+Qatari,Yemeni,0.3494,0.3264,-0.023,83
+Emirati,Lebanese,0.3546,0.3316,-0.023,91
+Kuwaiti,Syrian,0.3226,0.2997,-0.0229,90
+Sudanese,Moroccan,0.5051,0.4825,-0.0226,89
+Syrian,Jordanian,0.1616,0.1391,-0.0224,96
+Egyptian,Tunisian,0.4388,0.4163,-0.0224,90
+Yemeni,Syrian,0.3899,0.3677,-0.0222,88
+Qatari,Lebanese,0.3596,0.3379,-0.0217,89
+Yemeni,Algerian,0.5291,0.5081,-0.0209,85
+Emirati,Syrian,0.3087,0.2889,-0.0198,91
+Jordanian,Algerian,0.5262,0.5063,-0.0198,93
+Qatari,Egyptian,0.3673,0.3476,-0.0197,90
+Qatari,Saudi (Najdi),0.0927,0.0731,-0.0195,90
+Saudi (Najdi),Lebanese,0.3467,0.3274,-0.0194,94
+Saudi (Najdi),Libyan,0.3431,0.324,-0.0192,83
+Syrian,Sudanese,0.2969,0.2777,-0.0192,89
+Saudi (Najdi),Iraqi,0.1613,0.1424,-0.019,94
+Kuwaiti,Tunisian,0.395,0.3763,-0.0187,84
+Kuwaiti,Egyptian,0.3787,0.3601,-0.0186,91
+Qatari,Tunisian,0.3766,0.3581,-0.0185,83
+Emirati,Yemeni,0.3474,0.3289,-0.0185,85
+Emirati,Sudanese,0.2879,0.2697,-0.0182,85
+Saudi (Najdi),Palestinian,0.3282,0.3103,-0.0179,94
+Emirati,Egyptian,0.3673,0.3498,-0.0175,92
+Kuwaiti,Algerian,0.5459,0.5291,-0.0168,87
+Emirati,Saudi (Najdi),0.0932,0.0764,-0.0167,92
+Iraqi,Jordanian,0.2455,0.2291,-0.0163,96
+Qatari,Syrian,0.3137,0.2976,-0.0161,89
+Saudi (Najdi),Jordanian,0.2352,0.2193,-0.0159,93
+Kuwaiti,Sudanese,0.284,0.2682,-0.0158,86
+Sudanese,Tunisian,0.4185,0.4028,-0.0156,85
+Palestinian,Algerian,0.4899,0.4747,-0.0152,94
+Sudanese,Libyan,0.3401,0.325,-0.0151,81
+Emirati,Kuwaiti,0.0594,0.0446,-0.0148,89
+Qatari,Sudanese,0.2809,0.2662,-0.0147,84
+Lebanese,Algerian,0.502,0.4877,-0.0144,94
+Iraqi,Tunisian,0.3978,0.3835,-0.0144,90
+Palestinian,Jordanian,0.1097,0.0956,-0.0142,96
+Yemeni,Tunisian,0.4185,0.4045,-0.014,83
+Emirati,Tunisian,0.3766,0.3628,-0.0138,85
+Qatari,Kuwaiti,0.0524,0.0386,-0.0138,89
+Qatari,Algerian,0.5298,0.5166,-0.0133,86
+Saudi (Najdi),Syrian,0.3122,0.2992,-0.013,94
+Sudanese,Algerian,0.5025,0.4898,-0.0127,87
+Jordanian,Egyptian,0.3013,0.2888,-0.0125,96
+Lebanese,Jordanian,0.1537,0.1414,-0.0123,96
+Kuwaiti,Moroccan,0.536,0.5256,-0.0104,90
+Jordanian,Moroccan,0.5242,0.5138,-0.0104,95
+Saudi (Najdi),Sudanese,0.2526,0.2423,-0.0103,88
+Syrian,Algerian,0.485,0.4749,-0.0101,94
+Yemeni,Egyptian,0.3502,0.3402,-0.0099,89
+Yemeni,Iraqi,0.3626,0.353,-0.0096,88
+Emirati,Algerian,0.5298,0.5207,-0.0091,88
+Saudi (Najdi),Egyptian,0.3522,0.3433,-0.0088,95
+Yemeni,Sudanese,0.2752,0.2664,-0.0088,82
+Saudi (Najdi),Yemeni,0.3138,0.307,-0.0068,87
+Saudi (Najdi),Algerian,0.538,0.5314,-0.0066,91
+Qatari,Moroccan,0.5245,0.5185,-0.006,89
+Saudi (Najdi),Tunisian,0.3998,0.394,-0.0058,88
+Palestinian,Moroccan,0.4962,0.4905,-0.0058,97
+Iraqi,Sudanese,0.2539,0.2481,-0.0058,89
+Yemeni,Moroccan,0.5442,0.5385,-0.0057,88
+Lebanese,Moroccan,0.5092,0.5039,-0.0054,97
+Tunisian,Algerian,0.2844,0.2792,-0.0052,88
+Egyptian,Algerian,0.5057,0.5021,-0.0036,94
+Iraqi,Lebanese,0.3487,0.3522,0.0035,99
+Iraqi,Palestinian,0.3207,0.324,0.0032,99
+Iraqi,Syrian,0.3044,0.3075,0.0031,99
+Iraqi,Algerian,0.5466,0.5445,-0.0021,94
+Egyptian,Moroccan,0.515,0.517,0.002,98
+Emirati,Moroccan,0.5253,0.5234,-0.0019,91
+Iraqi,Moroccan,0.538,0.5397,0.0017,97
+Emirati,Qatari,0.007,0.0056,-0.0014,89
+Syrian,Egyptian,0.2451,0.2443,-0.0009,99
+Syrian,Lebanese,0.0815,0.0823,0.0008,99
+Palestinian,Egyptian,0.2519,0.251,-0.0008,99
+Syrian,Palestinian,0.0673,0.068,0.0007,99
+Lebanese,Egyptian,0.2812,0.2807,-0.0005,99
+Syrian,Moroccan,0.5004,0.4999,-0.0005,97
+Lebanese,Palestinian,0.0445,0.0449,0.0004,99
+Saudi (Najdi),Moroccan,0.5357,0.536,0.0003,94
+Iraqi,Egyptian,0.3599,0.3602,0.0003,99

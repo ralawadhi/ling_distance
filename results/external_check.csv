@@ -1,0 +1,1216 @@
+variety,id,concept,ours,uncertain,source,ext_language,published,published_ours,ref,distance,verdict,fine_distance,approx_concept,caveat
+msa,1,I,ʔana,False,ASJP,STANDARD_ARABIC,EnE,,9938,0.0,agrees,,False,
+msa,2,you (2sg m),ʔanta,False,ASJP,STANDARD_ARABIC,EntE / Enti,,9938,0.0,agrees,,False,
+msa,3,we,naħnu,False,ASJP,STANDARD_ARABIC,nEnu,,9938,0.2,agrees,,False,
+msa,11,one,wāħid,False,ASJP,STANDARD_ARABIC,wEXid,,9938,0.0,agrees,,False,
+msa,12,two,ʔiθnān,False,ASJP,STANDARD_ARABIC,i8nEni,,9938,0.167,agrees,,False,
+msa,18,person,ʔinsān,False,ASJP,STANDARD_ARABIC,SESX~ / insEn,,9938,0.0,agrees,,False,
+msa,19,fish,samak,False,ASJP,STANDARD_ARABIC,sEmEk,,9938,0.0,agrees,,False,
+msa,21,dog,kalb,False,ASJP,STANDARD_ARABIC,kElb,,9938,0.0,agrees,,False,
+msa,23,tree,ʃaʤara,False,ASJP,STANDARD_ARABIC,SEjErE,,9938,0.0,agrees,,False,
+msa,25,leaf,waraqa,False,ASJP,STANDARD_ARABIC,wErEqo,,9938,0.0,agrees,,False,
+msa,28,skin,ʤild,False,ASJP,STANDARD_ARABIC,bESErE / jild,,9938,0.0,agrees,,False,
+msa,30,blood,dam,False,ASJP,STANDARD_ARABIC,dEm,,9938,0.0,agrees,,False,
+msa,31,bone,ʕaẓm,False,ASJP,STANDARD_ARABIC,XEzX~m,,9938,0.25,agrees,,False,
+msa,39,ear,ʔuðun,False,ASJP,STANDARD_ARABIC,u8un,,9938,0.0,agrees,,False,
+msa,40,eye,ʕayn,False,ASJP,STANDARD_ARABIC,XEin,,9938,0.25,agrees,,False,
+msa,41,nose,ʔanf,False,ASJP,STANDARD_ARABIC,Emf / Enf,,9938,0.0,agrees,,False,
+msa,43,tooth,sinn,False,ASJP,STANDARD_ARABIC,sin,,9938,0.0,agrees,,False,
+msa,44,tongue,lisān,False,ASJP,STANDARD_ARABIC,lisEn,,9938,0.0,agrees,,False,
+msa,47,knee,rukba,False,ASJP,STANDARD_ARABIC,rukbE,,9938,0.0,agrees,,False,
+msa,48,hand,yad,False,ASJP,STANDARD_ARABIC,yEd,,9938,0.0,agrees,,False,
+msa,53,liver,kabid,False,ASJP,STANDARD_ARABIC,kEbid,,9938,0.0,agrees,,False,
+msa,54,drink,ʃariba,False,ASJP,STANDARD_ARABIC,SEribE,,9938,0.0,agrees,,False,
+msa,57,see,raʔa,False,ASJP,STANDARD_ARABIC,rE7E / yErE,,9938,0.0,agrees,,False,
+msa,58,hear,samiʕa,False,ASJP,STANDARD_ARABIC,sEmiXE / istEmEXE,,9938,0.0,agrees,,False,
+msa,61,die,māta,False,ASJP,STANDARD_ARABIC,mEtE,,9938,0.0,agrees,,False,
+msa,66,come,ʤāʔa,False,ASJP,STANDARD_ARABIC,jE7E,,9938,0.0,agrees,,False,
+msa,72,sun,ʃams,False,ASJP,STANDARD_ARABIC,SEms,,9938,0.0,agrees,,False,
+msa,74,star,naʤm,False,ASJP,STANDARD_ARABIC,nEjm,,9938,0.0,agrees,,False,
+msa,75,water,māʔ,False,ASJP,STANDARD_ARABIC,mE7,,9938,0.0,agrees,,False,
+msa,77,stone,ħaʤar,False,ASJP,STANDARD_ARABIC,XEjEr,,9938,0.0,agrees,,False,
+msa,82,fire,nār,False,ASJP,STANDARD_ARABIC,nEr / XEriq,,9938,0.0,agrees,,False,
+msa,85,path,ṭarīq,False,ASJP,STANDARD_ARABIC,tX~oriq / dErb,,9938,0.0,agrees,,False,
+msa,86,mountain,ʤabal,False,ASJP,STANDARD_ARABIC,jEbEl,,9938,0.0,agrees,,False,
+msa,92,night,layl,False,ASJP,STANDARD_ARABIC,lEilE,,9938,0.5,"same word, different form",,False,
+msa,95,full,mumtaliʔ,False,ASJP,STANDARD_ARABIC,mEli7,,9938,0.375,"same word, different form",,False,
+msa,96,new,ʤadīd,False,ASJP,STANDARD_ARABIC,jEdid,,9938,0.0,agrees,,False,
+msa,100,name,ʔism,False,ASJP,STANDARD_ARABIC,ism,,9938,0.0,agrees,,False,
+msa,1,I,ʔana,False,Ratcliffe 2021,CentralArabic,ʔan a:,ʔanā,Ratcliffe2021,0.0,agrees,0.25,False,Classical Arabic
+msa,2,you (2sg m),ʔanta,False,Ratcliffe 2021,CentralArabic,ʔan ta,ʔanta,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,3,we,naħnu,False,Ratcliffe 2021,CentralArabic,naħ nu,naħnu,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,4,this (m),hāða,False,Ratcliffe 2021,CentralArabic,ha: ða:,hāðā,Ratcliffe2021,0.0,agrees,0.25,False,Classical Arabic
+msa,5,that (m),ðālik,False,Ratcliffe 2021,CentralArabic,ðalika,ðalika,Ratcliffe2021,0.167,agrees,0.333,False,Classical Arabic
+msa,6,who,man,False,Ratcliffe 2021,CentralArabic,ma  n,man,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,7,what,māða,False,Ratcliffe 2021,CentralArabic,ma:,mā,Ratcliffe2021,0.5,"same word, different form",0.5,False,Classical Arabic
+msa,8,not,lā,False,Ratcliffe 2021,CentralArabic,la:,lā,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,9,all,kull,False,Ratcliffe 2021,CentralArabic,kull,kull,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,10,many,kaθīr,False,Ratcliffe 2021,CentralArabic,kaθ i:r,kaθīr,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,11,one,wāħid,False,Ratcliffe 2021,CentralArabic,ʔaħ ad,ʔaħad,Ratcliffe2021,0.2,agrees,0.6,False,Classical Arabic
+msa,12,two,ʔiθnān,False,Ratcliffe 2021,CentralArabic,iθn a:ni,ʔiθnāni,Ratcliffe2021,0.167,agrees,0.143,False,Classical Arabic
+msa,13,big,kabīr,False,Ratcliffe 2021,CentralArabic,kab i:r,kabīr,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,14,long,ṭawīl,False,Ratcliffe 2021,CentralArabic,tˁa wi:l,ṭawīl,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,15,small,ṣaɣīr,False,Ratcliffe 2021,CentralArabic,sˁa γi:r,ṣaɣīr,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,16,woman,ʔimraʔa,False,Ratcliffe 2021,CentralArabic,imr  aʔa h,ʔimraʔah,Ratcliffe2021,0.143,agrees,0.125,False,Classical Arabic
+msa,17,man,raʤul,False,Ratcliffe 2021,CentralArabic,ra ʤu  l,raʤul,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,18,person,ʔinsān,False,Ratcliffe 2021,CentralArabic,ʔins a:n,ʔinsān,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,19,fish,samak,False,Ratcliffe 2021,CentralArabic,sa ma  k,samak,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,20,bird,ṭāʔir,False,Ratcliffe 2021,CentralArabic,tˁa: ʔir,ṭāʔir,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,21,dog,kalb,False,Ratcliffe 2021,CentralArabic,kal b,kalb,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,22,louse,qamla,False,Ratcliffe 2021,CentralArabic,qa mla  h,qamlah,Ratcliffe2021,0.167,agrees,0.167,False,Classical Arabic
+msa,23,tree,ʃaʤara,False,Ratcliffe 2021,CentralArabic,ʃa ʤa rah,ʃaʤarah,Ratcliffe2021,0.143,agrees,0.143,False,Classical Arabic
+msa,24,seed,biðra,False,Ratcliffe 2021,CentralArabic,biz r,bizr,Ratcliffe2021,0.4,"same word, different form",0.4,False,Classical Arabic
+msa,25,leaf,waraqa,False,Ratcliffe 2021,CentralArabic,war aqa  t,waraqat,Ratcliffe2021,0.143,agrees,0.143,False,Classical Arabic
+msa,26,root,ʤiðr,False,Ratcliffe 2021,CentralArabic,ʤa ðr,ʤaðr,Ratcliffe2021,0.0,agrees,0.25,False,Classical Arabic
+msa,27,bark,liħāʔ,False,Ratcliffe 2021,CentralArabic,qirf at,qirfat,Ratcliffe2021,0.667,different word,0.833,False,Classical Arabic
+msa,28,skin,ʤild,False,Ratcliffe 2021,CentralArabic,ʤil d,ʤild,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,29,flesh/meat,laħm,False,Ratcliffe 2021,CentralArabic,laħ m,laħm,Ratcliffe2021,0.0,agrees,0.0,True,Classical Arabic
+msa,30,blood,dam,False,Ratcliffe 2021,CentralArabic,da m,dam,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,31,bone,ʕaẓm,False,Ratcliffe 2021,CentralArabic,ʕað  ˁm,ʕaðm,Ratcliffe2021,0.0,agrees,0.25,False,Classical Arabic
+msa,32,grease/fat,ʃaħm,False,Ratcliffe 2021,CentralArabic,ʃaħ m,ʃaħm,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,33,egg,bayḍa,False,Ratcliffe 2021,CentralArabic,bai dˁat,bayḍat,Ratcliffe2021,0.167,agrees,0.167,False,Classical Arabic
+msa,34,horn,qarn,False,Ratcliffe 2021,CentralArabic,qar  n,qarn,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,35,tail,ðayl,False,Ratcliffe 2021,CentralArabic,ðan ab,ðanab,Ratcliffe2021,0.6,different word,0.6,False,Classical Arabic
+msa,36,feather,rīʃa,False,Ratcliffe 2021,CentralArabic,ri:ʃ at,rīʃat,Ratcliffe2021,0.2,agrees,0.2,False,Classical Arabic
+msa,37,hair,ʃaʕr,False,Ratcliffe 2021,CentralArabic,ʃaʕr,ʃaʕr,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,38,head,raʔs,False,Ratcliffe 2021,CentralArabic,raʔ s,raʔs,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,39,ear,ʔuðun,False,Ratcliffe 2021,CentralArabic,ʔuð n,ʔuðn,Ratcliffe2021,0.25,agrees,0.2,False,Classical Arabic
+msa,40,eye,ʕayn,False,Ratcliffe 2021,CentralArabic,ʕai n,ʕayn,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,41,nose,ʔanf,False,Ratcliffe 2021,CentralArabic,ʔun f,ʔunf,Ratcliffe2021,0.0,agrees,0.25,False,Classical Arabic
+msa,42,mouth,fam,False,Ratcliffe 2021,CentralArabic,fam,fam,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,43,tooth,sinn,False,Ratcliffe 2021,CentralArabic,sin n,sinn,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,44,tongue,lisān,False,Ratcliffe 2021,CentralArabic,lisa  :n,lisān,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,45,claw,mixlab,False,Ratcliffe 2021,CentralArabic,ðˁu fr,ẓufr,Ratcliffe2021,0.833,different word,1.0,False,Classical Arabic
+msa,46,foot,qadam,False,Ratcliffe 2021,CentralArabic,riʤ l,riʤl,Ratcliffe2021,0.8,different word,1.0,False,Classical Arabic
+msa,47,knee,rukba,False,Ratcliffe 2021,CentralArabic,ruk bat,rukbat,Ratcliffe2021,0.167,agrees,0.167,False,Classical Arabic
+msa,48,hand,yad,False,Ratcliffe 2021,CentralArabic,jad,yad,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,49,belly,baṭn,False,Ratcliffe 2021,CentralArabic,batˁ n,baṭn,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,50,neck,ʕunuq,False,Ratcliffe 2021,CentralArabic,ʕunq,ʕunq,Ratcliffe2021,0.2,agrees,0.2,False,Classical Arabic
+msa,51,breast,θady,False,Ratcliffe 2021,CentralArabic,sˁa dr,ṣadr,Ratcliffe2021,0.5,"same word, different form",0.5,False,Classical Arabic
+msa,52,heart,qalb,False,Ratcliffe 2021,CentralArabic,qal b,qalb,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,53,liver,kabid,False,Ratcliffe 2021,CentralArabic,kab id,kabid,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,54,drink,ʃariba,False,Ratcliffe 2021,CentralArabic,ʃari ba,ʃariba,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,55,eat,ʔakala,False,Ratcliffe 2021,CentralArabic,ʔak ala,ʔakala,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,56,bite,ʕaḍḍa,False,Ratcliffe 2021,CentralArabic,ʕad ˁdˁa,ʕadḍa,Ratcliffe2021,0.0,agrees,0.2,False,Classical Arabic
+msa,57,see,raʔa,False,Ratcliffe 2021,CentralArabic,raʔ a:,raʔā,Ratcliffe2021,0.0,agrees,0.25,False,Classical Arabic
+msa,58,hear,samiʕa,False,Ratcliffe 2021,CentralArabic,sa miʕ  a,samiʕa,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,59,know,ʕarafa,False,Ratcliffe 2021,CentralArabic,ʕar  afa,ʕarafa,Ratcliffe2021,0.0,agrees,0.0,True,Classical Arabic
+msa,60,sleep,nāma,False,Ratcliffe 2021,CentralArabic,na:ma,nāma,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,61,die,māta,False,Ratcliffe 2021,CentralArabic,ma: ta,māta,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,62,kill,qatala,False,Ratcliffe 2021,CentralArabic,qat ala,qatala,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,63,swim,sabaħa,False,Ratcliffe 2021,CentralArabic,sab aħa,sabaħa,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,64,fly,ṭāra,False,Ratcliffe 2021,CentralArabic,tˁa: ra,ṭāra,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,65,walk,maʃa,False,Ratcliffe 2021,CentralArabic,ma ʃa:,maʃā,Ratcliffe2021,0.0,agrees,0.25,False,Classical Arabic
+msa,66,come,ʤāʔa,False,Ratcliffe 2021,CentralArabic,ʤa: ʔa,ʤāʔa,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,67,lie (recline),ʔistalqa,False,Ratcliffe 2021,CentralArabic,raq ada,raqada,Ratcliffe2021,0.714,different word,0.75,False,Classical Arabic
+msa,68,sit,ʤalasa,False,Ratcliffe 2021,CentralArabic,"qaʕ ada  ,ʤa las a",qaʕada,Ratcliffe2021,0.0,agrees,0.5,False,Classical Arabic
+msa,69,stand,waqafa,False,Ratcliffe 2021,CentralArabic,qa: ma,qāma,Ratcliffe2021,0.5,"same word, different form",0.667,False,Classical Arabic
+msa,70,give,ʔaʕṭa,False,Ratcliffe 2021,CentralArabic,ʔaʕt ˁa:,ʔaʕṭā,Ratcliffe2021,0.0,agrees,0.2,False,Classical Arabic
+msa,71,say,qāla,False,Ratcliffe 2021,CentralArabic,qa:l a,qāla,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,72,sun,ʃams,False,Ratcliffe 2021,CentralArabic,ʃa ms,ʃams,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,73,moon,qamar,False,Ratcliffe 2021,CentralArabic,qa ma  r,qamar,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,74,star,naʤm,False,Ratcliffe 2021,CentralArabic,na ʤ ma,naʤma,Ratcliffe2021,0.2,agrees,0.2,False,Classical Arabic
+msa,75,water,māʔ,False,Ratcliffe 2021,CentralArabic,ma: ʔ,māʔ,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,76,rain,maṭar,False,Ratcliffe 2021,CentralArabic,mat ˁar,matʕar,Ratcliffe2021,0.0,agrees,0.333,False,Classical Arabic
+msa,77,stone,ħaʤar,False,Ratcliffe 2021,CentralArabic,ħa ʤa  rah,ħaʤarah,Ratcliffe2021,0.286,"same word, different form",0.286,False,Classical Arabic
+msa,78,sand,raml,False,Ratcliffe 2021,CentralArabic,ra ml,raml,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,79,earth (soil),turāb,False,Ratcliffe 2021,CentralArabic,tur a:b,turāb,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,80,cloud,saħāba,False,Ratcliffe 2021,CentralArabic,γam a:m at,ɣamāmat,Ratcliffe2021,0.571,different word,0.571,False,Classical Arabic
+msa,81,smoke,duxān,False,Ratcliffe 2021,CentralArabic,dux a:n,duxān,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,82,fire,nār,False,Ratcliffe 2021,CentralArabic,na: r,nār,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,83,ash,ramād,False,Ratcliffe 2021,CentralArabic,ra ma: d,ramād,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,84,burn (intr.),ʔiħtaraqa,False,Ratcliffe 2021,CentralArabic,ħar aqa,ħaraqa,Ratcliffe2021,0.25,agrees,0.333,True,Classical Arabic
+msa,85,path,ṭarīq,False,Ratcliffe 2021,CentralArabic,tˁari:q,ṭarīq,Ratcliffe2021,0.0,agrees,0.0,True,Classical Arabic
+msa,86,mountain,ʤabal,False,Ratcliffe 2021,CentralArabic,ʤa bal,ʤabal,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,87,red,ʔaħmar,False,Ratcliffe 2021,CentralArabic,ʔaħ ma r,ʔaħmar,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,88,green,ʔaxḍar,False,Ratcliffe 2021,CentralArabic,ʔax dˁa  r,ʔaxḍar,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,89,yellow,ʔaṣfar,False,Ratcliffe 2021,CentralArabic,ʔasˁ far,ʔaṣfar,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,90,white,ʔabyaḍ,False,Ratcliffe 2021,CentralArabic,ʔab jadˁ,ʔabyaḍ,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,91,black,ʔaswad,False,Ratcliffe 2021,CentralArabic,ʔas  wa d,ʔaswad,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,92,night,layl,False,Ratcliffe 2021,CentralArabic,lail ah,laylah,Ratcliffe2021,0.333,"same word, different form",0.333,False,Classical Arabic
+msa,93,hot,ħārr,False,Ratcliffe 2021,CentralArabic,ħa:mm,ħāmm,Ratcliffe2021,0.333,"same word, different form",0.5,True,Classical Arabic
+msa,94,cold,bārid,False,Ratcliffe 2021,CentralArabic,ba: rid,bārid,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,95,full,mumtaliʔ,False,Ratcliffe 2021,CentralArabic,mal  ʔa:n,malʔān,Ratcliffe2021,0.625,different word,0.75,False,Classical Arabic
+msa,96,new,ʤadīd,False,Ratcliffe 2021,CentralArabic,ʤa di:d,ʤadīd,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+msa,97,good,ʤayyid,False,Ratcliffe 2021,CentralArabic,tˁajj ib,ṭayyib,Ratcliffe2021,0.4,"same word, different form",0.333,False,Classical Arabic
+msa,98,round,mustadīr,False,Ratcliffe 2021,CentralArabic,mud aww ar,mudawwar,Ratcliffe2021,0.375,"same word, different form",0.625,False,Classical Arabic
+msa,99,dry,ʤāff,False,Ratcliffe 2021,CentralArabic,ja:b is,yābis,Ratcliffe2021,0.8,different word,0.8,False,Classical Arabic
+msa,100,name,ʔism,False,Ratcliffe 2021,CentralArabic,ism,ʔism,Ratcliffe2021,0.0,agrees,0.0,False,Classical Arabic
+emirati,1,I,ʔana,False,ASJP,ARABIC_GULF_SPOKEN,ana,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,2,you (2sg m),ʔint,False,ASJP,ARABIC_GULF_SPOKEN,inta / inti,,425,0.25,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,3,we,ʔiħna,False,ASJP,ARABIC_GULF_SPOKEN,ihna,,425,0.25,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,11,one,wāħid,False,ASJP,ARABIC_GULF_SPOKEN,wahid,,425,0.2,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,12,two,θnēn,False,ASJP,ARABIC_GULF_SPOKEN,i8nen,,425,0.2,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,18,person,ʔādmi,True,ASJP,ARABIC_GULF_SPOKEN,nafar,,425,0.8,different word,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,19,fish,simač,False,ASJP,ARABIC_GULF_SPOKEN,simaC,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,21,dog,čalb,False,ASJP,ARABIC_GULF_SPOKEN,Calb,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,22,louse,gamla,False,ASJP,ARABIC_GULF_SPOKEN,gamla,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,23,tree,ʃiʤra,True,ASJP,ARABIC_GULF_SPOKEN,Sijara,,425,0.167,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,25,leaf,waraga,False,ASJP,ARABIC_GULF_SPOKEN,wriga,,425,0.167,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,28,skin,yild,False,ASJP,ARABIC_GULF_SPOKEN,jild,,425,0.25,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,30,blood,damm,False,ASJP,ARABIC_GULF_SPOKEN,dam,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,31,bone,ʕaẓim,False,ASJP,ARABIC_GULF_SPOKEN,xa8im,,425,0.2,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,34,horn,garn,False,ASJP,ARABIC_GULF_SPOKEN,garn,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,39,ear,ʔiðin,False,ASJP,ARABIC_GULF_SPOKEN,idhin,,425,0.4,"same word, different form",,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,40,eye,ʕēn,False,ASJP,ARABIC_GULF_SPOKEN,xen,,425,0.333,"same word, different form",,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,41,nose,xaʃim,False,ASJP,ARABIC_GULF_SPOKEN,xaSim,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,43,tooth,sinn,False,ASJP,ARABIC_GULF_SPOKEN,sin,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,44,tongue,lsān,False,ASJP,ARABIC_GULF_SPOKEN,lisan,,425,0.2,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,47,knee,rukba,False,ASJP,ARABIC_GULF_SPOKEN,rikba,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,48,hand,ʔīd,False,ASJP,ARABIC_GULF_SPOKEN,yad,,425,0.333,"same word, different form",,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,51,breast,dēs,True,ASJP,ARABIC_GULF_SPOKEN,sadir,,425,0.6,different word,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,53,liver,čabd,False,ASJP,ARABIC_GULF_SPOKEN,Cibd,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,54,drink,ʃirib,False,ASJP,ARABIC_GULF_SPOKEN,Sarab,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,57,see,ʃāf,False,ASJP,ARABIC_GULF_SPOKEN,Saf,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,58,hear,simaʕ,False,ASJP,ARABIC_GULF_SPOKEN,simax,,425,0.2,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,61,die,māt,False,ASJP,ARABIC_GULF_SPOKEN,mat,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,66,come,yā,False,ASJP,ARABIC_GULF_SPOKEN,ja,,425,0.5,"same word, different form",,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,72,sun,ʃams,False,ASJP,ARABIC_GULF_SPOKEN,Sams,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,74,star,niyma,True,ASJP,ARABIC_GULF_SPOKEN,najma,,425,0.2,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,75,water,māy,False,ASJP,ARABIC_GULF_SPOKEN,may,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,77,stone,ħaṣa,False,ASJP,ARABIC_GULF_SPOKEN,hajar,,425,0.6,different word,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,82,fire,nār,False,ASJP,ARABIC_GULF_SPOKEN,nar / dav,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,85,path,ṭarīg,False,ASJP,ARABIC_GULF_SPOKEN,tarig,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,86,mountain,yibal,False,ASJP,ARABIC_GULF_SPOKEN,jibal,,425,0.2,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,92,night,lēl,False,ASJP,ARABIC_GULF_SPOKEN,lel,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,95,full,malyān,False,ASJP,ARABIC_GULF_SPOKEN,matrus,,425,0.5,"same word, different form",,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,96,new,yidīd,False,ASJP,ARABIC_GULF_SPOKEN,jadid,,425,0.2,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,100,name,ʔisim,False,ASJP,ARABIC_GULF_SPOKEN,isim,,425,0.0,agrees,,False,"Holes 1990: Gulf in general, partly Bahrain"
+emirati,1,I,ʔana,False,Ratcliffe 2021,GulfArabic,ana,ʔana,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,2,you (2sg m),ʔint,False,Ratcliffe 2021,GulfArabic,inta,ʔinta,Qafisheh1975;Holes1990,0.25,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,3,we,ʔiħna,False,Ratcliffe 2021,GulfArabic,iħna,ʔiħna,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,4,this (m),hāða,False,Ratcliffe 2021,GulfArabic,haað a,hāða,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,5,that (m),hāðāk,False,Ratcliffe 2021,GulfArabic,(ha)ðaak,ðāk,Qafisheh1975;Holes1990,0.0,agrees,0.4,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,6,who,minu,False,Ratcliffe 2021,GulfArabic,min,min,Qafisheh1975;Holes1990,0.25,agrees,0.25,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,7,what,ʃu,False,Ratcliffe 2021,GulfArabic,"ʃinhu  , ʃ-, weeʃ",ʃinu,Qafisheh1975;Holes1990,0.5,"same word, different form",0.5,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,8,not,mā,False,Ratcliffe 2021,GulfArabic,ma/ mu,ma,Qafisheh1975;Holes1990,0.0,agrees,0.5,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,9,all,kill,False,Ratcliffe 2021,GulfArabic,kil,kil,Qafisheh1975;Holes1990,0.0,agrees,0.25,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,10,many,wāyid,False,Ratcliffe 2021,GulfArabic,waa ʤid,wāʤid,Qafisheh1975;Holes1990,0.2,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,11,one,wāħid,False,Ratcliffe 2021,GulfArabic,waaħ id,wāħid,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,12,two,θnēn,False,Ratcliffe 2021,GulfArabic,iθnee n,ʔiθnēn,Qafisheh1975;Holes1990,0.2,agrees,0.333,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,13,big,čibīr,False,Ratcliffe 2021,GulfArabic,ʕood,ʕōd,Qafisheh1975;Holes1990,0.8,different word,1.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,14,long,ṭawīl,False,Ratcliffe 2021,GulfArabic,tˤawii l,ṭawīl,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,15,small,ṣɣayyir,False,Ratcliffe 2021,GulfArabic,sˤaγii r,ṣaɣīr,Qafisheh1975;Holes1990,0.333,"same word, different form",0.571,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,16,woman,ħurma,False,Ratcliffe 2021,GulfArabic,mara,mara,Qafisheh1975;Holes1990,0.4,"same word, different form",0.6,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,17,man,rayyāl,False,Ratcliffe 2021,GulfArabic,rayya al,rayyaal,Qafisheh1975;Holes1990,0.0,agrees,0.286,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,18,person,ʔādmi,True,Ratcliffe 2021,GulfArabic,nafar,nafar,Qafisheh1975;Holes1990,0.8,different word,1.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,19,fish,simač,False,Ratcliffe 2021,GulfArabic,sima ʧ,simač,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,20,bird,ṭēr,False,Ratcliffe 2021,GulfArabic,tˤeer,ṭēr,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,21,dog,čalb,False,Ratcliffe 2021,GulfArabic,ʧalb,čalb,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,22,louse,gamla,False,Ratcliffe 2021,GulfArabic,gaml a,gamla,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,23,tree,ʃiʤra,True,Ratcliffe 2021,GulfArabic,ʃiʤar a,ʃiʤara,Qafisheh1975;Holes1990,0.167,agrees,0.167,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,24,seed,biðra,False,Ratcliffe 2021,GulfArabic,baðr a,baðra,Qafisheh1975;Holes1990,0.0,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,25,leaf,waraga,False,Ratcliffe 2021,GulfArabic,wriga,wriga,Qafisheh1975;Holes1990,0.167,agrees,0.333,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,26,root,ʕirg,False,Ratcliffe 2021,GulfArabic,jiðir,yiðir,Qafisheh1975;Holes1990,0.8,different word,0.8,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,27,bark,giʃr,True,Ratcliffe 2021,GulfArabic,giʃra,giʃra,Qafisheh1975;Holes1990,0.2,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,28,skin,yild,False,Ratcliffe 2021,GulfArabic,ʤild,ʤild,Qafisheh1975;Holes1990,0.25,agrees,0.25,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,29,flesh/meat,laħam,False,Ratcliffe 2021,GulfArabic,laħa m,laħam,Qafisheh1975;Holes1990,0.0,agrees,0.0,True,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,30,blood,damm,False,Ratcliffe 2021,GulfArabic,dam m,damm,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,31,bone,ʕaẓim,False,Ratcliffe 2021,GulfArabic,ʕaðˤ  m,ʕaẓm,Qafisheh1975;Holes1990,0.2,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,32,grease/fat,ʃaħam,True,Ratcliffe 2021,GulfArabic,dihin,dihin,Qafisheh1975;Holes1990,0.6,different word,1.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,33,egg,bēẓa,False,Ratcliffe 2021,GulfArabic,beedˤ a,bēḍa,Qafisheh1975;Holes1990,0.25,agrees,0.25,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,34,horn,garn,False,Ratcliffe 2021,GulfArabic,garn,garn,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,35,tail,ðēl,False,Ratcliffe 2021,GulfArabic,"ðeel, iʧwa",ðēl,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,36,feather,rīʃa,False,Ratcliffe 2021,GulfArabic,riiʃa,rīʃa,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,37,hair,ʃaʕar,False,Ratcliffe 2021,GulfArabic,ʃaʕar,ʃaʕar,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,38,head,rās,False,Ratcliffe 2021,GulfArabic,raas,rās,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,39,ear,ʔiðin,False,Ratcliffe 2021,GulfArabic,iðin,ʔiðin,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,40,eye,ʕēn,False,Ratcliffe 2021,GulfArabic,ʕeen,ʕēn,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,41,nose,xaʃim,False,Ratcliffe 2021,GulfArabic,xaʃi m,xaʃim,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,42,mouth,θimm,True,Ratcliffe 2021,GulfArabic,"ħalʤ , buuz",ħalʤ,Qafisheh1975;Holes1990,0.667,different word,1.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,43,tooth,sinn,False,Ratcliffe 2021,GulfArabic,sinn,sinn,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,44,tongue,lsān,False,Ratcliffe 2021,GulfArabic,lisaa  n,lisān,Qafisheh1975;Holes1990,0.2,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,45,claw,ẓifir,False,Ratcliffe 2021,GulfArabic,"mixla b,  ðˤifr",mixlab,Qafisheh1975;Holes1990,0.2,agrees,0.833,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,46,foot,rīl,False,Ratcliffe 2021,GulfArabic,riil,rīl,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,47,knee,rukba,False,Ratcliffe 2021,GulfArabic,rikba,rikba,Qafisheh1975;Holes1990,0.0,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,48,hand,ʔīd,False,Ratcliffe 2021,GulfArabic,yad,yad,Qafisheh1975;Holes1990,0.333,"same word, different form",0.667,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,49,belly,baṭin,False,Ratcliffe 2021,GulfArabic,batˤn,baṭn,Qafisheh1975;Holes1990,0.2,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,50,neck,rugba,False,Ratcliffe 2021,GulfArabic,rguba,rguba,Qafisheh1975;Holes1990,0.4,"same word, different form",0.4,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,51,breast,dēs,True,Ratcliffe 2021,GulfArabic,deed (f) sˤadr,dēdṣadr,Qafisheh1975;Holes1990,0.571,different word,0.714,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,52,heart,galb,False,Ratcliffe 2021,GulfArabic,galb,galb,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,53,liver,čabd,False,Ratcliffe 2021,GulfArabic,ʧibd,čibd,Qafisheh1975;Holes1990,0.0,agrees,0.25,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,54,drink,ʃirib,False,Ratcliffe 2021,GulfArabic,ʃarab,ʃarab,Qafisheh1975;Holes1990,0.0,agrees,0.4,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,55,eat,kal,False,Ratcliffe 2021,GulfArabic,ʔakal,ʔakal,Qafisheh1975;Holes1990,0.25,agrees,0.4,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,56,bite,ʕaẓẓ,False,Ratcliffe 2021,GulfArabic,ʕadˤdˤ,ʕaḍḍ,Qafisheh1975;Holes1990,0.333,"same word, different form",0.5,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,57,see,ʃāf,False,Ratcliffe 2021,GulfArabic,ʃaaf,ʃāf,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,58,hear,simaʕ,False,Ratcliffe 2021,GulfArabic,sima ʕ,simaʕ,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,59,know,ʕiraf,False,Ratcliffe 2021,GulfArabic,"ʕaraf,  dara",ʕaraf,Qafisheh1975;Holes1990,0.0,agrees,0.2,True,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,60,sleep,rigad,False,Ratcliffe 2021,GulfArabic,"naam, rigad",nām,Qafisheh1975;Holes1990,0.0,agrees,1.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,61,die,māt,False,Ratcliffe 2021,GulfArabic,maat,māt,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,62,kill,gital,True,Ratcliffe 2021,GulfArabic,gital,gital,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,63,swim,sibaħ,False,Ratcliffe 2021,GulfArabic,sibaħ,sibaħ,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,64,fly,ṭār,False,Ratcliffe 2021,GulfArabic,tˤaar,ṭār,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,65,walk,miʃa,False,Ratcliffe 2021,GulfArabic,miʃa,miʃa,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,66,come,yā,False,Ratcliffe 2021,GulfArabic,ʤa,ʤa,Qafisheh1975;Holes1990,0.5,"same word, different form",1.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,67,lie (recline),ʔinsidaħ,False,Ratcliffe 2021,GulfArabic,tamad dad,tamaddad,Qafisheh1975;Holes1990,0.571,different word,0.75,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,68,sit,yilas,False,Ratcliffe 2021,GulfArabic,gaʕa d,gaʕad,Qafisheh1975;Holes1990,0.6,different word,0.8,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,69,stand,wigaf,False,Ratcliffe 2021,GulfArabic,wuga f,wugaf,Qafisheh1975;Holes1990,0.0,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,70,give,ʕaṭa,False,Ratcliffe 2021,GulfArabic,ʕatˤa,ʕaṭa,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,71,say,gāl,False,Ratcliffe 2021,GulfArabic,gaal,gāl,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,72,sun,ʃams,False,Ratcliffe 2021,GulfArabic,ʃams,ʃams,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,73,moon,gamar,False,Ratcliffe 2021,GulfArabic,gama r,gamar,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,74,star,niyma,True,Ratcliffe 2021,GulfArabic,naʤ ma,naʤma,Qafisheh1975;Holes1990,0.2,agrees,0.4,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,75,water,māy,False,Ratcliffe 2021,GulfArabic,maay,māy,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,76,rain,muṭar,False,Ratcliffe 2021,GulfArabic,matˤ ar,maṭar,Qafisheh1975;Holes1990,0.0,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,77,stone,ħaṣa,False,Ratcliffe 2021,GulfArabic,ħaʤa r,ħaʤar,Qafisheh1975;Holes1990,0.4,"same word, different form",0.4,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,78,sand,ramil,False,Ratcliffe 2021,GulfArabic,ramil,ramil,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,79,earth (soil),trāb,False,Ratcliffe 2021,GulfArabic,traab,trāb,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,80,cloud,ɣēma,False,Ratcliffe 2021,GulfArabic,"siħaa b,  γeem",siħāb,Qafisheh1975;Holes1990,0.25,agrees,1.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,81,smoke,dixxān,False,Ratcliffe 2021,GulfArabic,duxa an,duxaan,Qafisheh1975;Holes1990,0.0,agrees,0.5,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,82,fire,nār,False,Ratcliffe 2021,GulfArabic,"dˤaw, naar",ḍaw,Qafisheh1975;Holes1990,0.0,agrees,1.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,83,ash,rmād,False,Ratcliffe 2021,GulfArabic,rama ad,ramaad,Qafisheh1975;Holes1990,0.2,agrees,0.5,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,84,burn (intr.),ħtarag,False,Ratcliffe 2021,GulfArabic,ħara g,ħarag,Qafisheh1975;Holes1990,0.167,agrees,0.167,True,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,85,path,ṭarīg,False,Ratcliffe 2021,GulfArabic,tˤariig,ṭarīg,Qafisheh1975;Holes1990,0.0,agrees,0.0,True,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,86,mountain,yibal,False,Ratcliffe 2021,GulfArabic,ʤiba l,ʤibal,Qafisheh1975;Holes1990,0.2,agrees,0.2,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,87,red,ʔaħmar,False,Ratcliffe 2021,GulfArabic,ʔaħm ar,ʔaħmar,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,88,green,ʔaxẓar,False,Ratcliffe 2021,GulfArabic,ʔaxdˤ  ar,ʔaxḍar,Qafisheh1975;Holes1990,0.2,agrees,0.167,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,89,yellow,ʔaṣfar,False,Ratcliffe 2021,GulfArabic,ʔasˤf ar,ʔaṣfar,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,90,white,ʔabyaẓ,False,Ratcliffe 2021,GulfArabic,ʔabja dˤ,ʔabyaḍ,Qafisheh1975;Holes1990,0.2,agrees,0.167,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,91,black,ʔaswad,False,Ratcliffe 2021,GulfArabic,ʔasw ad,ʔaswad,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,92,night,lēl,False,Ratcliffe 2021,GulfArabic,leel,lēl,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,93,hot,ħārr,False,Ratcliffe 2021,GulfArabic,ħaami,ħāmi,Qafisheh1975;Holes1990,0.5,"same word, different form",0.5,True,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,94,cold,bārid,False,Ratcliffe 2021,GulfArabic,baari d,bārid,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,95,full,malyān,False,Ratcliffe 2021,GulfArabic,matru us,matruus,Qafisheh1975;Holes1990,0.5,"same word, different form",0.714,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,96,new,yidīd,False,Ratcliffe 2021,GulfArabic,ʤadi id,ʤadiid,Qafisheh1975;Holes1990,0.2,agrees,0.667,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,97,good,zēn,False,Ratcliffe 2021,GulfArabic,zeen,zēn,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,98,round,mdawwar,False,Ratcliffe 2021,GulfArabic,muda wwar,mudawwar,Qafisheh1975;Holes1990,0.143,agrees,0.125,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,99,dry,yābis,False,Ratcliffe 2021,GulfArabic,jaabi s/na  aʃif,yābis,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+emirati,100,name,ʔisim,False,Ratcliffe 2021,GulfArabic,isim,ʔisim,Qafisheh1975;Holes1990,0.0,agrees,0.0,False,"Qafisheh 1975 / Holes 1990: Gulf in general, partly Bahrain"
+kuwaiti,11,one,wāħid,False,ASJP,KUWAITI_ARABIC,waXid,,5051,0.0,agrees,,False,
+kuwaiti,12,two,θnēn,False,ASJP,KUWAITI_ARABIC,i8nen,,5051,0.2,agrees,,False,
+kuwaiti,19,fish,simač,False,ASJP,KUWAITI_ARABIC,simaT,,5051,0.2,agrees,,False,
+kuwaiti,21,dog,čalb,False,ASJP,KUWAITI_ARABIC,Calb,,5051,0.0,agrees,,False,
+kuwaiti,23,tree,ʔiʃyara,False,ASJP,KUWAITI_ARABIC,iSyara,,5051,0.0,agrees,,False,
+kuwaiti,34,horn,garn,False,ASJP,KUWAITI_ARABIC,garn,,5051,0.0,agrees,,False,
+kuwaiti,39,ear,ʔiðin,False,ASJP,KUWAITI_ARABIC,i8in,,5051,0.0,agrees,,False,
+kuwaiti,40,eye,ʕēn,False,ASJP,KUWAITI_ARABIC,Xain,,5051,0.0,agrees,,False,
+kuwaiti,43,tooth,sinn,False,ASJP,KUWAITI_ARABIC,sin,,5051,0.0,agrees,,False,
+kuwaiti,44,tongue,lsān,False,ASJP,KUWAITI_ARABIC,lsan,,5051,0.0,agrees,,False,
+kuwaiti,48,hand,ʔīd,False,ASJP,KUWAITI_ARABIC,id,,5051,0.0,agrees,,False,
+kuwaiti,54,drink,ʃirab,False,ASJP,KUWAITI_ARABIC,Sarab,,5051,0.0,agrees,,False,
+kuwaiti,57,see,ʃāf,False,ASJP,KUWAITI_ARABIC,Saf,,5051,0.0,agrees,,False,
+kuwaiti,58,hear,simaʕ,False,ASJP,KUWAITI_ARABIC,samaX,,5051,0.0,agrees,,False,
+kuwaiti,61,die,māt,False,ASJP,KUWAITI_ARABIC,mat,,5051,0.0,agrees,,False,
+kuwaiti,66,come,yā,False,ASJP,KUWAITI_ARABIC,ya,,5051,0.0,agrees,,False,
+kuwaiti,72,sun,ʃams,False,ASJP,KUWAITI_ARABIC,Sams,,5051,0.0,agrees,,False,
+kuwaiti,75,water,māy,False,ASJP,KUWAITI_ARABIC,may,,5051,0.0,agrees,,False,
+kuwaiti,82,fire,nār,False,ASJP,KUWAITI_ARABIC,nar,,5051,0.0,agrees,,False,
+kuwaiti,85,path,darb,False,ASJP,KUWAITI_ARABIC,darb,,5051,0.0,agrees,,False,
+kuwaiti,86,mountain,yibal,True,ASJP,KUWAITI_ARABIC,Tabal,,5051,0.2,agrees,,False,
+kuwaiti,92,night,lēl,False,ASJP,KUWAITI_ARABIC,lela,,5051,0.25,agrees,,False,
+kuwaiti,96,new,yidīd,False,ASJP,KUWAITI_ARABIC,yidid,,5051,0.0,agrees,,False,
+saudi,1,I,ʔana,False,ASJP,NAJDI_ARABIC,ana,,7224,0.0,agrees,,False,
+saudi,2,you (2sg m),ʔint,False,ASJP,NAJDI_ARABIC,ant / anta,,7224,0.0,agrees,,False,
+saudi,3,we,ħinna,False,ASJP,NAJDI_ARABIC,hinna,,7224,0.25,agrees,,False,
+saudi,11,one,wāħid,False,ASJP,NAJDI_ARABIC,wahid,,7224,0.2,agrees,,False,
+saudi,12,two,θnēn,False,ASJP,NAJDI_ARABIC,itnen,,7224,0.4,"same word, different form",,False,
+saudi,18,person,ʔinsān,False,ASJP,NAJDI_ARABIC,insan,,7224,0.0,agrees,,False,
+saudi,21,dog,čalb,False,ASJP,NAJDI_ARABIC,Talb,,7224,0.25,agrees,,False,
+saudi,30,blood,damm,False,ASJP,NAJDI_ARABIC,damm,,7224,0.0,agrees,,False,
+saudi,34,horn,garn,False,ASJP,NAJDI_ARABIC,buri,,7224,0.5,"same word, different form",,False,
+saudi,39,ear,ʔiðin,False,ASJP,NAJDI_ARABIC,idin,,7224,0.25,agrees,,False,
+saudi,40,eye,ʕēn,False,ASJP,NAJDI_ARABIC,7en,,7224,0.333,"same word, different form",,False,
+saudi,43,tooth,sinn,False,ASJP,NAJDI_ARABIC,sinn,,7224,0.0,agrees,,False,
+saudi,47,knee,rukba,False,ASJP,NAJDI_ARABIC,rikbah,,7224,0.167,agrees,,False,
+saudi,48,hand,ʔīd,False,ASJP,NAJDI_ARABIC,yad,,7224,0.333,"same word, different form",,False,
+saudi,51,breast,θadi,True,ASJP,NAJDI_ARABIC,sadr,,7224,0.5,"same word, different form",,False,
+saudi,53,liver,čabd,False,ASJP,NAJDI_ARABIC,Tabd,,7224,0.25,agrees,,False,
+saudi,54,drink,ʃirib,False,ASJP,NAJDI_ARABIC,Srb,,7224,0.4,"same word, different form",,False,
+saudi,57,see,ʃāf,False,ASJP,NAJDI_ARABIC,Saf,,7224,0.0,agrees,,False,
+saudi,58,hear,simaʕ,False,ASJP,NAJDI_ARABIC,sam,,7224,0.4,"same word, different form",,False,
+saudi,61,die,māt,False,ASJP,NAJDI_ARABIC,mut,,7224,0.0,agrees,,False,
+saudi,66,come,ʤā,False,ASJP,NAJDI_ARABIC,Ti,,7224,0.0,agrees,,False,
+saudi,72,sun,ʃams,False,ASJP,NAJDI_ARABIC,Sam,,7224,0.25,agrees,,False,
+saudi,74,star,niʤma,False,ASJP,NAJDI_ARABIC,naTim,,7224,0.4,"same word, different form",,False,
+saudi,77,stone,ħaṣa,False,ASJP,NAJDI_ARABIC,rdumah,,7224,0.667,different word,,False,
+saudi,82,fire,nār,False,ASJP,NAJDI_ARABIC,nar,,7224,0.0,agrees,,False,
+saudi,85,path,ṭarīg,False,ASJP,NAJDI_ARABIC,turig,,7224,0.0,agrees,,False,
+saudi,86,mountain,ʤibal,False,ASJP,NAJDI_ARABIC,sandah,,7224,0.667,different word,,False,
+saudi,92,night,lēl,False,ASJP,NAJDI_ARABIC,lel,,7224,0.0,agrees,,False,
+saudi,96,new,ʤidīd,False,ASJP,NAJDI_ARABIC,ydad,,7224,0.4,"same word, different form",,False,
+saudi,100,name,ʔisim,False,ASJP,NAJDI_ARABIC,ism,,7224,0.25,agrees,,False,
+yemeni,1,I,ʔana,False,ASJP,YEMEN_SANAANI_ARABIC,7ana,,11708,0.0,agrees,,False,
+yemeni,2,you (2sg m),ʔant,False,ASJP,YEMEN_SANAANI_ARABIC,7ant,,11708,0.0,agrees,,False,
+yemeni,3,we,ʔiħna,False,ASJP,YEMEN_SANAANI_ARABIC,Xna,,11708,0.25,agrees,,False,
+yemeni,11,one,wāħid,False,ASJP,YEMEN_SANAANI_ARABIC,waXid,,11708,0.0,agrees,,False,
+yemeni,12,two,θintayn,False,ASJP,YEMEN_SANAANI_ARABIC,8intayn,,11708,0.0,agrees,,False,
+yemeni,18,person,ʔinsān,False,ASJP,YEMEN_SANAANI_ARABIC,Saybeh,,11708,0.667,different word,,False,
+yemeni,19,fish,ħūt,False,ASJP,YEMEN_SANAANI_ARABIC,Xut,,11708,0.0,agrees,,False,
+yemeni,21,dog,kalb,False,ASJP,YEMEN_SANAANI_ARABIC,kalb,,11708,0.0,agrees,,False,
+yemeni,22,louse,gamla,False,ASJP,YEMEN_SANAANI_ARABIC,gamleh,,11708,0.167,agrees,,False,
+yemeni,23,tree,ʃaʤara,False,ASJP,YEMEN_SANAANI_ARABIC,Sijareh,,11708,0.143,agrees,,False,
+yemeni,25,leaf,waraga,False,ASJP,YEMEN_SANAANI_ARABIC,waragih,,11708,0.143,agrees,,False,
+yemeni,28,skin,ʤild,False,ASJP,YEMEN_SANAANI_ARABIC,jild,,11708,0.0,agrees,,False,
+yemeni,30,blood,dam,False,ASJP,YEMEN_SANAANI_ARABIC,damm,,11708,0.0,agrees,,False,
+yemeni,31,bone,ʕaẓm,False,ASJP,YEMEN_SANAANI_ARABIC,Xa8X~ma,,11708,0.2,agrees,,False,
+yemeni,34,horn,garn,False,ASJP,YEMEN_SANAANI_ARABIC,garn,,11708,0.0,agrees,,False,
+yemeni,39,ear,ʔiðn,True,ASJP,YEMEN_SANAANI_ARABIC,7i8n,,11708,0.0,agrees,,False,
+yemeni,40,eye,ʕayn,False,ASJP,YEMEN_SANAANI_ARABIC,Xayn,,11708,0.0,agrees,,False,
+yemeni,41,nose,nuxra,False,ASJP,YEMEN_SANAANI_ARABIC,nuxreh,,11708,0.167,agrees,,False,
+yemeni,43,tooth,sinn,False,ASJP,YEMEN_SANAANI_ARABIC,sinn,,11708,0.0,agrees,,False,
+yemeni,44,tongue,lisān,False,ASJP,YEMEN_SANAANI_ARABIC,lisan,,11708,0.0,agrees,,False,
+yemeni,47,knee,rukba,False,ASJP,YEMEN_SANAANI_ARABIC,rukbih,,11708,0.167,agrees,,False,
+yemeni,48,hand,yad,False,ASJP,YEMEN_SANAANI_ARABIC,iad,,11708,0.333,"same word, different form",,False,
+yemeni,51,breast,ṣadr,False,ASJP,YEMEN_SANAANI_ARABIC,sX~adr,,11708,0.0,agrees,,False,
+yemeni,53,liver,kabid,False,ASJP,YEMEN_SANAANI_ARABIC,kabdih,,11708,0.333,"same word, different form",,False,
+yemeni,54,drink,ʃirib,False,ASJP,YEMEN_SANAANI_ARABIC,Sirib,,11708,0.0,agrees,,False,
+yemeni,57,see,ʔibṣar,False,ASJP,YEMEN_SANAANI_ARABIC,ibsX~ar,,11708,0.0,agrees,,False,
+yemeni,58,hear,simiʕ,False,ASJP,YEMEN_SANAANI_ARABIC,simiX,,11708,0.0,agrees,,False,
+yemeni,61,die,māt,False,ASJP,YEMEN_SANAANI_ARABIC,mat,,11708,0.0,agrees,,False,
+yemeni,66,come,ʤāʔ,False,ASJP,YEMEN_SANAANI_ARABIC,ja7,,11708,0.0,agrees,,False,
+yemeni,72,sun,ʃams,False,ASJP,YEMEN_SANAANI_ARABIC,Sams,,11708,0.0,agrees,,False,
+yemeni,74,star,naʤm,True,ASJP,YEMEN_SANAANI_ARABIC,najm,,11708,0.0,agrees,,False,
+yemeni,75,water,māʔ,False,ASJP,YEMEN_SANAANI_ARABIC,maa7,,11708,0.0,agrees,,False,
+yemeni,77,stone,ħaʤar,False,ASJP,YEMEN_SANAANI_ARABIC,Xajar,,11708,0.0,agrees,,False,
+yemeni,82,fire,nār,False,ASJP,YEMEN_SANAANI_ARABIC,nar,,11708,0.0,agrees,,False,
+yemeni,85,path,ṭarīg,False,ASJP,YEMEN_SANAANI_ARABIC,tX~arig,,11708,0.0,agrees,,False,
+yemeni,86,mountain,ʤabal,False,ASJP,YEMEN_SANAANI_ARABIC,jabal,,11708,0.0,agrees,,False,
+yemeni,92,night,layl,False,ASJP,YEMEN_SANAANI_ARABIC,layl,,11708,0.0,agrees,,False,
+yemeni,95,full,matrūs,False,ASJP,YEMEN_SANAANI_ARABIC,matrus,,11708,0.0,agrees,,False,
+yemeni,96,new,ʤadīd,False,ASJP,YEMEN_SANAANI_ARABIC,jadid,,11708,0.0,agrees,,False,
+yemeni,100,name,ʔism,False,ASJP,YEMEN_SANAANI_ARABIC,7ism,,11708,0.0,agrees,,False,
+yemeni,1,I,ʔana,False,Ratcliffe 2021,YemeniticArabic,ʔana,ʔana,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,2,you (2sg m),ʔant,False,Ratcliffe 2021,YemeniticArabic,ʔant,ʔant,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,3,we,ʔiħna,False,Ratcliffe 2021,YemeniticArabic,ħna,ħna,Qafisheh1992,0.25,agrees,0.4,False,Qafisheh 1992 (Sana'a)
+yemeni,4,this (m),ðayyih,False,Ratcliffe 2021,YemeniticArabic,"ðajjih , tajjeh",ðayyih,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,5,that (m),ðayyik,False,Ratcliffe 2021,YemeniticArabic,"ðajjik, tajjik",ðayyik,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,6,who,man,False,Ratcliffe 2021,YemeniticArabic,man,man,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,7,what,ʔayʃ,False,Ratcliffe 2021,YemeniticArabic,ma:  ʔajʃ,māʔayʃ,Qafisheh1992,0.5,"same word, different form",0.333,False,Qafisheh 1992 (Sana'a)
+yemeni,8,not,mā,False,Ratcliffe 2021,YemeniticArabic,ma:,mā,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,9,all,kull,False,Ratcliffe 2021,YemeniticArabic,kull,kull,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,10,many,kaθīr,False,Ratcliffe 2021,YemeniticArabic,kaθi: r,kaθīr,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,11,one,wāħid,False,Ratcliffe 2021,YemeniticArabic,wa:ħi d,wāħid,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,12,two,θintayn,False,Ratcliffe 2021,YemeniticArabic,θinta jn,θintayn,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,13,big,kabīr,False,Ratcliffe 2021,YemeniticArabic,Kabii r,kabīr,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,14,long,ṭawīl,False,Ratcliffe 2021,YemeniticArabic,tˁawi: l,ṭawīl,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,15,small,ṣaɣīr,False,Ratcliffe 2021,YemeniticArabic,sˁaγi: r,ṣaɣīr,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,16,woman,mara,False,Ratcliffe 2021,YemeniticArabic,mare h,mareh,Qafisheh1992,0.2,agrees,0.4,False,Qafisheh 1992 (Sana'a)
+yemeni,17,man,raʤʤāl,False,Ratcliffe 2021,YemeniticArabic,raʤʤ a:l,raʤʤāl,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,18,person,ʔinsān,False,Ratcliffe 2021,YemeniticArabic,ʃaybe h?,ʃaybeh,Qafisheh1992,0.667,different word,1.0,False,Qafisheh 1992 (Sana'a)
+yemeni,19,fish,ħūt,False,Ratcliffe 2021,YemeniticArabic,ħuut,ħūt,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,20,bird,ṭayr,False,Ratcliffe 2021,YemeniticArabic,tˁajr,ṭayr,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,21,dog,kalb,False,Ratcliffe 2021,YemeniticArabic,kalb,kalb,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,22,louse,gamla,False,Ratcliffe 2021,YemeniticArabic,gaml eh,gamleh,Qafisheh1992,0.167,agrees,0.333,False,Qafisheh 1992 (Sana'a)
+yemeni,23,tree,ʃaʤara,False,Ratcliffe 2021,YemeniticArabic,ʃiʤar eh,ʃiʤareh,Qafisheh1992,0.143,agrees,0.429,False,Qafisheh 1992 (Sana'a)
+yemeni,24,seed,ħabba,False,Ratcliffe 2021,YemeniticArabic,habb eh,habbeh,Qafisheh1992,0.4,"same word, different form",0.5,False,Qafisheh 1992 (Sana'a)
+yemeni,25,leaf,waraga,False,Ratcliffe 2021,YemeniticArabic,wara gih*,waragih,Qafisheh1992,0.143,agrees,0.286,False,Qafisheh 1992 (Sana'a)
+yemeni,26,root,ʕirg,False,Ratcliffe 2021,YemeniticArabic,ʕirgin **,ʕirgin,Qafisheh1992,0.333,"same word, different form",0.333,False,Qafisheh 1992 (Sana'a)
+yemeni,27,bark,giʃr,True,Ratcliffe 2021,YemeniticArabic,giʃr,giʃr,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,28,skin,ʤild,False,Ratcliffe 2021,YemeniticArabic,ʤild,ʤild,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,29,flesh/meat,laħm,False,Ratcliffe 2021,YemeniticArabic,laħm,laħm,Qafisheh1992,0.0,agrees,0.0,True,Qafisheh 1992 (Sana'a)
+yemeni,30,blood,dam,False,Ratcliffe 2021,YemeniticArabic,Dam,dam,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,31,bone,ʕaẓm,False,Ratcliffe 2021,YemeniticArabic,ʕaðˁ  ma,ʕaẓma,Qafisheh1992,0.2,agrees,0.2,False,Qafisheh 1992 (Sana'a)
+yemeni,33,egg,bayḍa,False,Ratcliffe 2021,YemeniticArabic,bajðˁ ah,bayẓah,Qafisheh1992,0.333,"same word, different form",0.333,False,Qafisheh 1992 (Sana'a)
+yemeni,34,horn,garn,False,Ratcliffe 2021,YemeniticArabic,garn*,garn,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,35,tail,ðēl,False,Ratcliffe 2021,YemeniticArabic,ðeeli n**,ðēlin,Qafisheh1992,0.4,"same word, different form",0.4,False,Qafisheh 1992 (Sana'a)
+yemeni,36,feather,rīʃa,False,Ratcliffe 2021,YemeniticArabic,ri:ʃeh,rīʃeh,Qafisheh1992,0.2,agrees,0.4,False,Qafisheh 1992 (Sana'a)
+yemeni,37,hair,ʃaʕr,False,Ratcliffe 2021,YemeniticArabic,ʃaʕra,ʃaʕra,Qafisheh1992,0.2,agrees,0.2,False,Qafisheh 1992 (Sana'a)
+yemeni,38,head,rās,False,Ratcliffe 2021,YemeniticArabic,raʔs,raʔs,Qafisheh1992,0.25,agrees,0.5,False,Qafisheh 1992 (Sana'a)
+yemeni,39,ear,ʔiðn,True,Ratcliffe 2021,YemeniticArabic,ʔiðn,ʔiðn,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,40,eye,ʕayn,False,Ratcliffe 2021,YemeniticArabic,ʕajn,ʕayn,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,41,nose,nuxra,False,Ratcliffe 2021,YemeniticArabic,nuxr eh,nuxreh,Qafisheh1992,0.167,agrees,0.333,False,Qafisheh 1992 (Sana'a)
+yemeni,42,mouth,fumm,True,Ratcliffe 2021,YemeniticArabic,fum m*,fumm,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,43,tooth,sinn,False,Ratcliffe 2021,YemeniticArabic,sinn,sinn,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,44,tongue,lisān,False,Ratcliffe 2021,YemeniticArabic,lisaa  n,lisān,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,45,claw,ẓufr,False,Ratcliffe 2021,YemeniticArabic,θˁufri n**,θufrin,Qafisheh1992,0.333,"same word, different form",0.5,False,Qafisheh 1992 (Sana'a)
+yemeni,46,foot,riʤl,False,Ratcliffe 2021,YemeniticArabic,riʤl,riʤl,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,47,knee,rukba,False,Ratcliffe 2021,YemeniticArabic,rukbi h*,rukbih,Qafisheh1992,0.167,agrees,0.333,False,Qafisheh 1992 (Sana'a)
+yemeni,48,hand,yad,False,Ratcliffe 2021,YemeniticArabic,yad,yad,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,49,belly,baṭn,False,Ratcliffe 2021,YemeniticArabic,"batˁn , karʃ",baṭn,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,50,neck,rugba,True,Ratcliffe 2021,YemeniticArabic,rugbeh,rugbeh,Qafisheh1992,0.167,agrees,0.333,False,Qafisheh 1992 (Sana'a)
+yemeni,51,breast,ṣadr,False,Ratcliffe 2021,YemeniticArabic,sˁadr,ṣadr,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,52,heart,galb,False,Ratcliffe 2021,YemeniticArabic,galb,galb,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,53,liver,kabid,False,Ratcliffe 2021,YemeniticArabic,kabdih*,kabdih,Qafisheh1992,0.333,"same word, different form",0.333,False,Qafisheh 1992 (Sana'a)
+yemeni,54,drink,ʃirib,False,Ratcliffe 2021,YemeniticArabic,ʃirib,ʃirib,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,55,eat,ʔakal,False,Ratcliffe 2021,YemeniticArabic,ʔakal,ʔakal,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,56,bite,luguṣ,False,Ratcliffe 2021,YemeniticArabic,lugusˁ,luguṣ,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,57,see,ʔibṣar,False,Ratcliffe 2021,YemeniticArabic,ibsˁar,ʔibṣar,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,58,hear,simiʕ,False,Ratcliffe 2021,YemeniticArabic,simiʕ *,simiʕ,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,59,know,ʕirif,False,Ratcliffe 2021,YemeniticArabic,diri  ʕaraf,diriʕaraf,Qafisheh1992,0.444,"same word, different form",0.556,True,Qafisheh 1992 (Sana'a)
+yemeni,60,sleep,rigid,False,Ratcliffe 2021,YemeniticArabic,ragad,ragad,Qafisheh1992,0.0,agrees,0.4,False,Qafisheh 1992 (Sana'a)
+yemeni,61,die,māt,False,Ratcliffe 2021,YemeniticArabic,maat,māt,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,62,kill,gatal,False,Ratcliffe 2021,YemeniticArabic,gatal,gatal,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,63,swim,ʕām,False,Ratcliffe 2021,YemeniticArabic,ʕa:m,ʕām,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,64,fly,ṭār,False,Ratcliffe 2021,YemeniticArabic,tˁa:r,ṭār,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,65,walk,xuṭi,False,Ratcliffe 2021,YemeniticArabic,xutˁi,xuṭi,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,66,come,ʤāʔ,False,Ratcliffe 2021,YemeniticArabic,ʤaaʔ,ʤāʔ,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,67,lie (recline),ragad,False,Ratcliffe 2021,YemeniticArabic,ragad*,ragad,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,68,sit,ʤalas,False,Ratcliffe 2021,YemeniticArabic,ʤala s,ʤalas,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,69,stand,sannab,False,Ratcliffe 2021,YemeniticArabic,sann ab,sannab,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,70,give,ʔadda,False,Ratcliffe 2021,YemeniticArabic,ʔadd a,ʔadda,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,71,say,gāl,False,Ratcliffe 2021,YemeniticArabic,ga:l,gāl,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,72,sun,ʃams,False,Ratcliffe 2021,YemeniticArabic,ʃams,ʃams,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,73,moon,gamar,False,Ratcliffe 2021,YemeniticArabic,gama r,gamar,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,74,star,naʤm,True,Ratcliffe 2021,YemeniticArabic,naʤ m,naʤm,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,75,water,māʔ,False,Ratcliffe 2021,YemeniticArabic,maaʔ,māʔ,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,76,rain,maṭar,False,Ratcliffe 2021,YemeniticArabic,matˁ ar,maṭar,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,77,stone,ħaʤar,False,Ratcliffe 2021,YemeniticArabic,ħaʤa r,ħaʤar,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,79,earth (soil),turāb,False,Ratcliffe 2021,YemeniticArabic,arðˁ,ʔarẓ,Qafisheh1992,0.6,different word,0.8,False,Qafisheh 1992 (Sana'a)
+yemeni,81,smoke,duxān,True,Ratcliffe 2021,YemeniticArabic,duxx a:n,duxxān,Qafisheh1992,0.0,agrees,0.167,False,Qafisheh 1992 (Sana'a)
+yemeni,82,fire,nār,False,Ratcliffe 2021,YemeniticArabic,naar,nār,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,84,burn (intr.),ʔiħtarag,True,Ratcliffe 2021,YemeniticArabic,ħara g,ħarag,Qafisheh1992,0.286,"same word, different form",0.375,True,Qafisheh 1992 (Sana'a)
+yemeni,85,path,ṭarīg,False,Ratcliffe 2021,YemeniticArabic,tˁari:g,ṭarīg,Qafisheh1992,0.0,agrees,0.0,True,Qafisheh 1992 (Sana'a)
+yemeni,86,mountain,ʤabal,False,Ratcliffe 2021,YemeniticArabic,ʤab al*,ʤabal,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,87,red,ʔaħmar,False,Ratcliffe 2021,YemeniticArabic,ʔaħm ar,ʔaħmar,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,88,green,ʔaxḍar,False,Ratcliffe 2021,YemeniticArabic,ʔaxðˁ  ar,ʔaxẓar,Qafisheh1992,0.2,agrees,0.167,False,Qafisheh 1992 (Sana'a)
+yemeni,89,yellow,ʔaṣfar,False,Ratcliffe 2021,YemeniticArabic,ʔasˁf ar,ʔaṣfar,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,90,white,ʔabyaḍ,False,Ratcliffe 2021,YemeniticArabic,ʔabja ðˁ,ʔabyaẓ,Qafisheh1992,0.2,agrees,0.167,False,Qafisheh 1992 (Sana'a)
+yemeni,91,black,ʔaswad,False,Ratcliffe 2021,YemeniticArabic,ʔasw ad,ʔaswad,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,92,night,layl,False,Ratcliffe 2021,YemeniticArabic,lajl,layl,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,93,hot,ħāmi,True,Ratcliffe 2021,YemeniticArabic,da:fi*,dāfi,Qafisheh1992,0.5,"same word, different form",0.5,True,Qafisheh 1992 (Sana'a)
+yemeni,94,cold,bārid,False,Ratcliffe 2021,YemeniticArabic,baari d,bārid,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,95,full,matrūs,False,Ratcliffe 2021,YemeniticArabic,matru: s,matrūs,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,96,new,ʤadīd,False,Ratcliffe 2021,YemeniticArabic,ʤadi :d,ʤadīd,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,97,good,ṭayyib,True,Ratcliffe 2021,YemeniticArabic,"tˁajji b, naaħiy",ṭayyib,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,98,round,mudawwar,False,Ratcliffe 2021,YemeniticArabic,muda wwar*,mudawwar,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,99,dry,yābis,False,Ratcliffe 2021,YemeniticArabic,jaabi s,yābis,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+yemeni,100,name,ʔism,False,Ratcliffe 2021,YemeniticArabic,ʔism,ʔism,Qafisheh1992,0.0,agrees,0.0,False,Qafisheh 1992 (Sana'a)
+iraqi,1,I,ʔāni,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,7ani,,3667,0.0,agrees,,False,
+iraqi,2,you (2sg m),ʔinta,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,7inta,,3667,0.0,agrees,,False,
+iraqi,3,we,ʔiħna,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,7iXna,,3667,0.0,agrees,,False,
+iraqi,11,one,wāħid,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,waXid,,3667,0.0,agrees,,False,
+iraqi,12,two,θnēn,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,8nen,,3667,0.0,agrees,,False,
+iraqi,18,person,ʃaxiṣ,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,SaxisX~,,3667,0.0,agrees,,False,
+iraqi,19,fish,simač,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,simiC,,3667,0.0,agrees,,False,
+iraqi,21,dog,čalib,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,Calib,,3667,0.0,agrees,,False,
+iraqi,22,louse,gamla,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,gamlX~a,,3667,0.0,agrees,,False,
+iraqi,23,tree,ʃiʤra,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,Sajara,,3667,0.167,agrees,,False,
+iraqi,25,leaf,warga,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,warga,,3667,0.0,agrees,,False,
+iraqi,28,skin,ʤild,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,jilid,,3667,0.2,agrees,,False,
+iraqi,30,blood,damm,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,damm,,3667,0.0,agrees,,False,
+iraqi,31,bone,ʕaẓim,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,Xa8X~ma,,3667,0.4,"same word, different form",,False,
+iraqi,34,horn,garn,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,girin,,3667,0.2,agrees,,False,
+iraqi,39,ear,ʔiðin,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,7i8in,,3667,0.0,agrees,,False,
+iraqi,40,eye,ʕēn,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,Xen,,3667,0.0,agrees,,False,
+iraqi,41,nose,xaʃim,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,xaSim,,3667,0.0,agrees,,False,
+iraqi,43,tooth,sinn,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,sinn,,3667,0.0,agrees,,False,
+iraqi,44,tongue,lsān,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,lisan,,3667,0.2,agrees,,False,
+iraqi,47,knee,rukba,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,rukba,,3667,0.0,agrees,,False,
+iraqi,48,hand,ʔīd,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,7id,,3667,0.0,agrees,,False,
+iraqi,51,breast,nahid,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,nahid,,3667,0.0,agrees,,False,
+iraqi,53,liver,kabda,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,kabda,,3667,0.0,agrees,,False,
+iraqi,54,drink,ʃirab,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,Sirab,,3667,0.0,agrees,,False,
+iraqi,57,see,ʃāf,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,Saf,,3667,0.0,agrees,,False,
+iraqi,58,hear,simaʕ,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,simaX,,3667,0.0,agrees,,False,
+iraqi,61,die,māt,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,mat,,3667,0.0,agrees,,False,
+iraqi,66,come,ʔiʤa,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,ja,,3667,0.333,"same word, different form",,False,
+iraqi,72,sun,ʃamis,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,Samis,,3667,0.0,agrees,,False,
+iraqi,74,star,niʤma,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,najma,,3667,0.0,agrees,,False,
+iraqi,75,water,māy,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,may,,3667,0.0,agrees,,False,
+iraqi,77,stone,ħʤāra,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,Xjara,,3667,0.0,agrees,,False,
+iraqi,82,fire,nār,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,nar,,3667,0.0,agrees,,False,
+iraqi,85,path,ṭarīg,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,tX~ariq,,3667,0.2,agrees,,False,
+iraqi,86,mountain,ʤibal,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,jibal,,3667,0.0,agrees,,False,
+iraqi,92,night,lēl,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,lela,,3667,0.25,agrees,,False,
+iraqi,95,full,matrūs,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,malyan / matrus,,3667,0.0,agrees,,False,
+iraqi,96,new,ʤidīd,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,jidid,,3667,0.0,agrees,,False,
+iraqi,100,name,ʔisim,False,ASJP,IRAQ_MUSLIM_BAGHDAD_ARABIC,7isim,,3667,0.0,agrees,,False,
+iraqi,1,I,ʔāni,False,Ratcliffe 2021,Iraqi,ʔa:ni,ʔāni,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,2,you (2sg m),ʔinta,False,Ratcliffe 2021,Iraqi,ʔinta,ʔinta,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,3,we,ʔiħna,False,Ratcliffe 2021,Iraqi,ʔiħna,ʔiħna,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,4,this (m),hāða,False,Ratcliffe 2021,Iraqi,ha:ða,hāða,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,5,that (m),haðāk,False,Ratcliffe 2021,Iraqi,(ha:)ða:k,ðāk,Erwin1963,0.0,agrees,0.4,False,Erwin 1963 (Baghdad)
+iraqi,6,who,minu,False,Ratcliffe 2021,Iraqi,minu,minu,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,7,what,ʃinu,False,Ratcliffe 2021,Iraqi,ʃ(nu),ʃ,Erwin1963,0.25,agrees,0.75,False,Erwin 1963 (Baghdad)
+iraqi,8,not,mā,False,Ratcliffe 2021,Iraqi,mu:,mū,Erwin1963,0.0,agrees,0.5,False,Erwin 1963 (Baghdad)
+iraqi,9,all,kull,False,Ratcliffe 2021,Iraqi,kull,kull,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,10,many,hwāya,False,Ratcliffe 2021,Iraqi,hwa:j a,hwāya,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,11,one,wāħid,False,Ratcliffe 2021,Iraqi,wa:ħi d,wāħid,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,12,two,θnēn,False,Ratcliffe 2021,Iraqi,θnee n,θnēn,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,13,big,čbīr,False,Ratcliffe 2021,Iraqi,ʧbi:r,čbīr,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,14,long,ṭwīl,False,Ratcliffe 2021,Iraqi,tˁuwi: l,ṭuwīl,Erwin1963,0.2,agrees,0.2,False,Erwin 1963 (Baghdad)
+iraqi,15,small,zɣayyir,False,Ratcliffe 2021,Iraqi,sˁγajj ir,ṣɣayyir,Erwin1963,0.167,agrees,0.143,False,Erwin 1963 (Baghdad)
+iraqi,16,woman,mara,False,Ratcliffe 2021,Iraqi,mara,mara,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,17,man,riʤʤāl,False,Ratcliffe 2021,Iraqi,riʤʤ a:l,riʤʤāl,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,18,person,ʃaxiṣ,False,Ratcliffe 2021,Iraqi,ʃaxisˁ,ʃaxiṣ,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,20,bird,ṭēr,False,Ratcliffe 2021,Iraqi,tˁeer,ṭēr,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,21,dog,čalib,False,Ratcliffe 2021,Iraqi,ʧalib,čalib,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,22,louse,gamla,False,Ratcliffe 2021,Iraqi,gamlˁ a,gamla,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,23,tree,ʃiʤra,False,Ratcliffe 2021,Iraqi,ʃaʤa ra,ʃaʤara,Erwin1963,0.167,agrees,0.333,False,Erwin 1963 (Baghdad)
+iraqi,24,seed,bizra,False,Ratcliffe 2021,Iraqi,bazra,bazra,Erwin1963,0.0,agrees,0.2,False,Erwin 1963 (Baghdad)
+iraqi,25,leaf,warga,False,Ratcliffe 2021,Iraqi,warg a,warga,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,26,root,ʕirig,False,Ratcliffe 2021,Iraqi,ʕirig,ʕirig,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,27,bark,giʃra,False,Ratcliffe 2021,Iraqi,giʃra,giʃra,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,28,skin,ʤild,False,Ratcliffe 2021,Iraqi,ʤilid,ʤilid,Erwin1963,0.2,agrees,0.2,False,Erwin 1963 (Baghdad)
+iraqi,29,flesh/meat,laħam,False,Ratcliffe 2021,Iraqi,laħa m,laħam,Erwin1963,0.0,agrees,0.0,True,Erwin 1963 (Baghdad)
+iraqi,30,blood,damm,False,Ratcliffe 2021,Iraqi,dam m,damm,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,31,bone,ʕaẓim,False,Ratcliffe 2021,Iraqi,ʕaðˁ  ma,ʕaẓma,Erwin1963,0.4,"same word, different form",0.4,False,Erwin 1963 (Baghdad)
+iraqi,32,grease/fat,ʃaħam,False,Ratcliffe 2021,Iraqi,ʃaħa m,ʃaħam,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,33,egg,bēẓa,False,Ratcliffe 2021,Iraqi,beeðˁ a,bēẓa,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,34,horn,garn,False,Ratcliffe 2021,Iraqi,girin,girin,Erwin1963,0.2,agrees,0.4,False,Erwin 1963 (Baghdad)
+iraqi,35,tail,ðēl,False,Ratcliffe 2021,Iraqi,ðeel,ðēl,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,36,feather,rīʃa,False,Ratcliffe 2021,Iraqi,ri:ʃa,rīʃa,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,37,hair,ʃaʕar,False,Ratcliffe 2021,Iraqi,ʃaʕra,ʃaʕra,Erwin1963,0.4,"same word, different form",0.4,False,Erwin 1963 (Baghdad)
+iraqi,38,head,rās,False,Ratcliffe 2021,Iraqi,ra:s,rās,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,39,ear,ʔiðin,False,Ratcliffe 2021,Iraqi,ʔiðin,ʔiðin,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,40,eye,ʕēn,False,Ratcliffe 2021,Iraqi,ʕeen,ʕēn,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,41,nose,xaʃim,False,Ratcliffe 2021,Iraqi,xaʃi m,xaʃim,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,42,mouth,ħalig,False,Ratcliffe 2021,Iraqi,ħaliq,ħaliq,Erwin1963,0.2,agrees,0.2,False,Erwin 1963 (Baghdad)
+iraqi,43,tooth,sinn,False,Ratcliffe 2021,Iraqi,sinn,sinn,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,44,tongue,lsān,False,Ratcliffe 2021,Iraqi,lisa:n,lisān,Erwin1963,0.2,agrees,0.2,False,Erwin 1963 (Baghdad)
+iraqi,45,claw,ẓifir,False,Ratcliffe 2021,Iraqi,ðˁifir,ẓifir,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,46,foot,riʤil,False,Ratcliffe 2021,Iraqi,riʤil,riʤil,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,47,knee,rukba,False,Ratcliffe 2021,Iraqi,rukb a,rukba,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,48,hand,ʔīd,False,Ratcliffe 2021,Iraqi,ʔi:d,ʔīd,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,49,belly,baṭin,False,Ratcliffe 2021,Iraqi,batˁi n,baṭin,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,50,neck,rugba,False,Ratcliffe 2021,Iraqi,rugba,rugba,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,51,breast,nahid,False,Ratcliffe 2021,Iraqi,nahid,nahid,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,52,heart,galub,False,Ratcliffe 2021,Iraqi,qalb,qalb,Erwin1963,0.4,"same word, different form",0.4,False,Erwin 1963 (Baghdad)
+iraqi,53,liver,kabda,False,Ratcliffe 2021,Iraqi,kabda,kabda,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,54,drink,ʃirab,False,Ratcliffe 2021,Iraqi,ʃirab,ʃirab,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,55,eat,ʔakal,False,Ratcliffe 2021,Iraqi,ʔakal,ʔakal,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,56,bite,ʕaẓẓ,False,Ratcliffe 2021,Iraqi,ʕaðˁðˁ,ʕaẓẓ,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,57,see,ʃāf,False,Ratcliffe 2021,Iraqi,ʃa:f,ʃāf,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,58,hear,simaʕ,False,Ratcliffe 2021,Iraqi,sima ʕ,simaʕ,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,59,know,ʕiraf,False,Ratcliffe 2021,Iraqi,ʕiraf,ʕiraf,Erwin1963,0.0,agrees,0.0,True,Erwin 1963 (Baghdad)
+iraqi,60,sleep,nām,False,Ratcliffe 2021,Iraqi,na:m,nām,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,61,die,māt,False,Ratcliffe 2021,Iraqi,ma:t,māt,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,62,kill,kital,False,Ratcliffe 2021,Iraqi,kital,kital,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,63,swim,sibaħ,False,Ratcliffe 2021,Iraqi,sibaħ,sibaħ,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,64,fly,ṭār,False,Ratcliffe 2021,Iraqi,tˁa:r,ṭār,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,65,walk,miʃa,False,Ratcliffe 2021,Iraqi,miʃa,miʃa,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,66,come,ʔiʤa,False,Ratcliffe 2021,Iraqi,ʤa:,ʤā,Erwin1963,0.333,"same word, different form",0.75,False,Erwin 1963 (Baghdad)
+iraqi,67,lie (recline),tmaddad,True,Ratcliffe 2021,Iraqi,tmadd ad,tmaddad,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,68,sit,giʕad,False,Ratcliffe 2021,Iraqi,giʕad,giʕad,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,69,stand,wugaf,False,Ratcliffe 2021,Iraqi,wuga f,wugaf,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,70,give,nṭa,False,Ratcliffe 2021,Iraqi,nitˁa,niṭa,Erwin1963,0.25,agrees,0.25,False,Erwin 1963 (Baghdad)
+iraqi,71,say,gāl,False,Ratcliffe 2021,Iraqi,ga:l,gāl,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,72,sun,ʃamis,False,Ratcliffe 2021,Iraqi,ʃamis,ʃamis,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,73,moon,gumar,False,Ratcliffe 2021,Iraqi,gum ar,gumar,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,74,star,niʤma,False,Ratcliffe 2021,Iraqi,naʤ ma,naʤma,Erwin1963,0.0,agrees,0.2,False,Erwin 1963 (Baghdad)
+iraqi,75,water,māy,False,Ratcliffe 2021,Iraqi,ma:j,māy,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,76,rain,muṭar,False,Ratcliffe 2021,Iraqi,mutˁ ar,muṭar,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,77,stone,ħʤāra,False,Ratcliffe 2021,Iraqi,ħʤa: ra,ħʤāra,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,78,sand,ramul,False,Ratcliffe 2021,Iraqi,ramu lˁ,ramul,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,79,earth (soil),turāb,False,Ratcliffe 2021,Iraqi,tra:b,trāb,Erwin1963,0.2,agrees,0.2,False,Erwin 1963 (Baghdad)
+iraqi,80,cloud,ɣēma,False,Ratcliffe 2021,Iraqi,γeem a,ɣēma,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,81,smoke,duxxān,False,Ratcliffe 2021,Iraqi,duxx a:n,duxxān,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,82,fire,nār,False,Ratcliffe 2021,Iraqi,na:r,nār,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,83,ash,rumād,False,Ratcliffe 2021,Iraqi,ruma :d,rumād,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,84,burn (intr.),ʔiħtirag,False,Ratcliffe 2021,Iraqi,ħirag,ħirag,Erwin1963,0.286,"same word, different form",0.375,True,Erwin 1963 (Baghdad)
+iraqi,85,path,ṭarīg,False,Ratcliffe 2021,Iraqi,tˁari:q,ṭarīq,Erwin1963,0.2,agrees,0.2,True,Erwin 1963 (Baghdad)
+iraqi,86,mountain,ʤibal,False,Ratcliffe 2021,Iraqi,ʤiba l,ʤibal,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,87,red,ʔaħmar,False,Ratcliffe 2021,Iraqi,ʔaħm ar,ʔaħmar,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,88,green,ʔaxẓar,False,Ratcliffe 2021,Iraqi,ʔaxðˁ  ar,ʔaxẓar,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,89,yellow,ʔaṣfar,False,Ratcliffe 2021,Iraqi,ʔasˁf ar,ʔaṣfar,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,90,white,ʔabyaẓ,False,Ratcliffe 2021,Iraqi,ʔabja ðˁ,ʔabyaẓ,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,91,black,ʔaswad,False,Ratcliffe 2021,Iraqi,ʔasw ad,ʔaswad,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,92,night,lēl,False,Ratcliffe 2021,Iraqi,leela,lēla,Erwin1963,0.25,agrees,0.25,False,Erwin 1963 (Baghdad)
+iraqi,93,hot,ħārr,False,Ratcliffe 2021,Iraqi,da:fi,dāfi,Erwin1963,0.75,different word,0.75,True,Erwin 1963 (Baghdad)
+iraqi,94,cold,bārid,False,Ratcliffe 2021,Iraqi,bard a:n,bardān,Erwin1963,0.333,"same word, different form",0.667,False,Erwin 1963 (Baghdad)
+iraqi,95,full,matrūs,False,Ratcliffe 2021,Iraqi,"malja: n, matru:  s",malyān,Erwin1963,0.0,agrees,0.667,False,Erwin 1963 (Baghdad)
+iraqi,96,new,ʤidīd,False,Ratcliffe 2021,Iraqi,ʤidi: d,ʤidīd,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,97,good,zēn,False,Ratcliffe 2021,Iraqi,"zeen, xoos",zēn,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,98,round,mdawwar,False,Ratcliffe 2021,Iraqi,mdaw war,mdawwar,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,99,dry,nāʃif,False,Ratcliffe 2021,Iraqi,na:ʃif,nāʃif,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+iraqi,100,name,ʔisim,False,Ratcliffe 2021,Iraqi,ʔisim,ʔisim,Erwin1963,0.0,agrees,0.0,False,Erwin 1963 (Baghdad)
+syrian,1,I,ʔana,False,ASJP,DAMASCUS_ARABIC,7ana,,2051,0.0,agrees,,False,
+syrian,2,you (2sg m),ʔinta,False,ASJP,DAMASCUS_ARABIC,73nte,,2051,0.0,agrees,,False,
+syrian,3,we,niħna,False,ASJP,DAMASCUS_ARABIC,n3Xna,,2051,0.0,agrees,,False,
+syrian,11,one,wāħad,False,ASJP,DAMASCUS_ARABIC,waXed,,2051,0.0,agrees,,False,
+syrian,12,two,tnēn,False,ASJP,DAMASCUS_ARABIC,tnen / tinten,,2051,0.0,agrees,,False,
+syrian,18,person,zalame,False,ASJP,DAMASCUS_ARABIC,zalame,,2051,0.0,agrees,,False,
+syrian,19,fish,samak,False,ASJP,DAMASCUS_ARABIC,samak,,2051,0.0,agrees,,False,
+syrian,21,dog,kalb,False,ASJP,DAMASCUS_ARABIC,kalb,,2051,0.0,agrees,,False,
+syrian,22,louse,ʔamle,False,ASJP,DAMASCUS_ARABIC,7amle,,2051,0.0,agrees,,False,
+syrian,23,tree,ʃaʒara,False,ASJP,DAMASCUS_ARABIC,Sajara,,2051,0.167,agrees,,False,
+syrian,25,leaf,warʔa,False,ASJP,DAMASCUS_ARABIC,wara7a,,2051,0.167,agrees,,False,
+syrian,28,skin,ʒild,False,ASJP,DAMASCUS_ARABIC,j3l3d,,2051,0.4,"same word, different form",,False,
+syrian,30,blood,damm,False,ASJP,DAMASCUS_ARABIC,damm,,2051,0.0,agrees,,False,
+syrian,31,bone,ʕaḍme,False,ASJP,DAMASCUS_ARABIC,XadX~me,,2051,0.0,agrees,,False,
+syrian,34,horn,ʔarn,False,ASJP,DAMASCUS_ARABIC,7ar3n,,2051,0.25,agrees,,False,
+syrian,39,ear,ʔidin,False,ASJP,DAMASCUS_ARABIC,73d3n,,2051,0.0,agrees,,False,
+syrian,40,eye,ʕēn,False,ASJP,DAMASCUS_ARABIC,Xen,,2051,0.0,agrees,,False,
+syrian,41,nose,ʔanf,False,ASJP,DAMASCUS_ARABIC,73nf,,2051,0.0,agrees,,False,
+syrian,43,tooth,sinn,False,ASJP,DAMASCUS_ARABIC,s3nn,,2051,0.0,agrees,,False,
+syrian,44,tongue,lsān,False,ASJP,DAMASCUS_ARABIC,lsan,,2051,0.0,agrees,,False,
+syrian,47,knee,rikbe,False,ASJP,DAMASCUS_ARABIC,r3kbe,,2051,0.0,agrees,,False,
+syrian,48,hand,ʔīd,False,ASJP,DAMASCUS_ARABIC,7id,,2051,0.0,agrees,,False,
+syrian,51,breast,bizz,False,ASJP,DAMASCUS_ARABIC,b3zz,,2051,0.0,agrees,,False,
+syrian,53,liver,kibde,False,ASJP,DAMASCUS_ARABIC,k3b3d,,2051,0.4,"same word, different form",,False,
+syrian,54,drink,ʃirib,False,ASJP,DAMASCUS_ARABIC,S3reb,,2051,0.0,agrees,,False,
+syrian,57,see,ʃāf,False,ASJP,DAMASCUS_ARABIC,Saf,,2051,0.0,agrees,,False,
+syrian,58,hear,simiʕ,False,ASJP,DAMASCUS_ARABIC,s3meX,,2051,0.0,agrees,,False,
+syrian,61,die,māt,False,ASJP,DAMASCUS_ARABIC,mat,,2051,0.0,agrees,,False,
+syrian,66,come,ʔiʒa,False,ASJP,DAMASCUS_ARABIC,73ja,,2051,0.333,"same word, different form",,False,
+syrian,72,sun,ʃams,False,ASJP,DAMASCUS_ARABIC,Sam3s,,2051,0.2,agrees,,False,
+syrian,74,star,niʒme,False,ASJP,DAMASCUS_ARABIC,najme,,2051,0.2,agrees,,False,
+syrian,75,water,mayy,False,ASJP,DAMASCUS_ARABIC,mX~ayy / mX~ayye,,2051,0.0,agrees,,False,
+syrian,77,stone,ħaʒar,False,ASJP,DAMASCUS_ARABIC,Xajara,,2051,0.333,"same word, different form",,False,
+syrian,82,fire,nār,False,ASJP,DAMASCUS_ARABIC,nX~arX~,,2051,0.0,agrees,,False,
+syrian,85,path,ṭarīʔ,False,ASJP,DAMASCUS_ARABIC,tX~ari7,,2051,0.0,agrees,,False,
+syrian,86,mountain,ʒabal,False,ASJP,DAMASCUS_ARABIC,jabal,,2051,0.2,agrees,,False,
+syrian,92,night,lēl,False,ASJP,DAMASCUS_ARABIC,lele,,2051,0.25,agrees,,False,
+syrian,95,full,malyān,False,ASJP,DAMASCUS_ARABIC,malan / malyan,,2051,0.0,agrees,,False,
+syrian,96,new,ʒdīd,False,ASJP,DAMASCUS_ARABIC,jdid,,2051,0.25,agrees,,False,
+syrian,100,name,ʔism,False,ASJP,DAMASCUS_ARABIC,73s3m,,2051,0.25,agrees,,False,
+syrian,1,I,ʔana,False,Ratcliffe 2021,Damascene,ʔana,ʔana,Cowell2005,0.0,agrees,0.0,False,
+syrian,2,you (2sg m),ʔinta,False,Ratcliffe 2021,Damascene,ʔənte,ʔənte,Cowell2005,0.0,agrees,0.4,False,
+syrian,3,we,niħna,False,Ratcliffe 2021,Damascene,nəħn a,nəħna,Cowell2005,0.0,agrees,0.2,False,
+syrian,4,this (m),hād,False,Ratcliffe 2021,Damascene,ha:da,hāda,Cowell2005,0.25,agrees,0.25,False,
+syrian,5,that (m),hadāk,False,Ratcliffe 2021,Damascene,hada:k,hadāk,Cowell2005,0.0,agrees,0.0,False,
+syrian,6,who,mīn,False,Ratcliffe 2021,Damascene,mi:n,mīn,Cowell2005,0.0,agrees,0.0,False,
+syrian,7,what,ʃu,False,Ratcliffe 2021,Damascene,ʃu:,ʃū,Cowell2005,0.0,agrees,0.5,False,
+syrian,8,not,mā,False,Ratcliffe 2021,Damascene,ma:,mā,Cowell2005,0.0,agrees,0.0,False,
+syrian,9,all,kill,False,Ratcliffe 2021,Damascene,kəll,kəll,Cowell2005,0.0,agrees,0.25,False,
+syrian,10,many,ktīr,False,Ratcliffe 2021,Damascene,kti:r,ktīr,Cowell2005,0.0,agrees,0.0,False,
+syrian,11,one,wāħad,False,Ratcliffe 2021,Damascene,wa:ħ ed,wāħed,Cowell2005,0.0,agrees,0.2,False,
+syrian,12,two,tnēn,False,Ratcliffe 2021,Damascene,"tnee n,  ?tinte en",tnēn,Cowell2005,0.0,agrees,0.0,False,
+syrian,13,big,kbīr,False,Ratcliffe 2021,Damascene,kbi:r,kbīr,Cowell2005,0.0,agrees,0.0,False,
+syrian,14,long,ṭawīl,False,Ratcliffe 2021,Damascene,tˁawi: l,ṭawīl,Cowell2005,0.0,agrees,0.0,False,
+syrian,15,small,zɣīr,False,Ratcliffe 2021,Damascene,zˁγi:r,ẓɣīr,Cowell2005,0.0,agrees,0.25,False,
+syrian,16,woman,mara,False,Ratcliffe 2021,Damascene,mara,mara,Cowell2005,0.0,agrees,0.0,False,
+syrian,17,man,riʒʒāl,False,Ratcliffe 2021,Damascene,rəʤʤ a:l,rəʤʤāl,Cowell2005,0.2,agrees,0.5,False,
+syrian,18,person,zalame,False,Ratcliffe 2021,Damascene,zala me,zalame,Cowell2005,0.0,agrees,0.0,False,
+syrian,20,bird,ṭēr,False,Ratcliffe 2021,Damascene,tˁeer,ṭēr,Cowell2005,0.0,agrees,0.0,False,
+syrian,21,dog,kalb,False,Ratcliffe 2021,Damascene,kalb,kalb,Cowell2005,0.0,agrees,0.0,False,
+syrian,22,louse,ʔamle,False,Ratcliffe 2021,Damascene,ʔaml e,ʔamle,Cowell2005,0.0,agrees,0.0,False,
+syrian,23,tree,ʃaʒara,False,Ratcliffe 2021,Damascene,ʃaʤa ra,ʃaʤara,Cowell2005,0.167,agrees,0.167,False,
+syrian,24,seed,bizra,False,Ratcliffe 2021,Damascene,bəzr e,bəzre,Cowell2005,0.0,agrees,0.4,False,
+syrian,25,leaf,warʔa,False,Ratcliffe 2021,Damascene,wara ʔa,waraʔa,Cowell2005,0.167,agrees,0.167,False,
+syrian,26,root,ʃirʃ,False,Ratcliffe 2021,Damascene,ʃərəʃ,ʃərəʃ,Cowell2005,0.2,agrees,0.4,False,
+syrian,27,bark,ʔiʃr,False,Ratcliffe 2021,Damascene,ʔəʃər,ʔəʃər,Cowell2005,0.25,agrees,0.4,False,
+syrian,28,skin,ʒild,False,Ratcliffe 2021,Damascene,ʤələ d,ʤələd,Cowell2005,0.4,"same word, different form",0.6,False,
+syrian,30,blood,damm,False,Ratcliffe 2021,Damascene,dam m,damm,Cowell2005,0.0,agrees,0.0,False,
+syrian,31,bone,ʕaḍme,False,Ratcliffe 2021,Damascene,ʕadˁ  me,ʕaḍme,Cowell2005,0.0,agrees,0.0,False,
+syrian,32,grease/fat,ʃaħm,False,Ratcliffe 2021,Damascene,ʃaħə m,ʃaħəm,Cowell2005,0.2,agrees,0.2,False,
+syrian,33,egg,bēḍa,False,Ratcliffe 2021,Damascene,beedˁ a,bēḍa,Cowell2005,0.0,agrees,0.0,False,
+syrian,34,horn,ʔarn,False,Ratcliffe 2021,Damascene,ʔarən,ʔarən,Cowell2005,0.25,agrees,0.2,False,
+syrian,35,tail,danab,False,Ratcliffe 2021,Damascene,dana b,danab,Cowell2005,0.0,agrees,0.0,False,
+syrian,36,feather,rīʃe,False,Ratcliffe 2021,Damascene,ri:ʃe,rīʃe,Cowell2005,0.0,agrees,0.0,False,
+syrian,37,hair,ʃaʕr,False,Ratcliffe 2021,Damascene,ʃaʕər,ʃaʕər,Cowell2005,0.2,agrees,0.2,False,
+syrian,38,head,rās,False,Ratcliffe 2021,Damascene,ra:s,rās,Cowell2005,0.0,agrees,0.0,False,
+syrian,39,ear,ʔidin,False,Ratcliffe 2021,Damascene,ʔədən,ʔədən,Cowell2005,0.0,agrees,0.4,False,
+syrian,40,eye,ʕēn,False,Ratcliffe 2021,Damascene,ʕeen,ʕēn,Cowell2005,0.0,agrees,0.0,False,
+syrian,41,nose,ʔanf,False,Ratcliffe 2021,Damascene,ʔənf,ʔənf,Cowell2005,0.0,agrees,0.25,False,
+syrian,42,mouth,timm,False,Ratcliffe 2021,Damascene,təm m,təmm,Cowell2005,0.0,agrees,0.25,False,
+syrian,43,tooth,sinn,False,Ratcliffe 2021,Damascene,sənn,sənn,Cowell2005,0.0,agrees,0.25,False,
+syrian,44,tongue,lsān,False,Ratcliffe 2021,Damascene,lsa:n,lsān,Cowell2005,0.0,agrees,0.0,False,
+syrian,45,claw,ḍifir,False,Ratcliffe 2021,Damascene,dˁəfə r,ḍəfər,Cowell2005,0.0,agrees,0.4,False,
+syrian,46,foot,riʒl,False,Ratcliffe 2021,Damascene,rəʤəl,rəʤəl,Cowell2005,0.4,"same word, different form",0.6,False,
+syrian,47,knee,rikbe,False,Ratcliffe 2021,Damascene,rəkb e,rəkbe,Cowell2005,0.0,agrees,0.2,False,
+syrian,48,hand,ʔīd,False,Ratcliffe 2021,Damascene,ʔi:d,ʔīd,Cowell2005,0.0,agrees,0.0,False,
+syrian,49,belly,baṭn,False,Ratcliffe 2021,Damascene,batˁə n,baṭən,Cowell2005,0.2,agrees,0.2,False,
+syrian,50,neck,raʔbe,False,Ratcliffe 2021,Damascene,raʔbe,raʔbe,Cowell2005,0.0,agrees,0.0,False,
+syrian,51,breast,bizz,False,Ratcliffe 2021,Damascene,sˁədˁ ər,ṣəḍər,Cowell2005,0.8,different word,1.0,False,
+syrian,52,heart,ʔalb,False,Ratcliffe 2021,Damascene,ʔalb,ʔalb,Cowell2005,0.0,agrees,0.0,False,
+syrian,53,liver,kibde,False,Ratcliffe 2021,Damascene,kəbəd,kəbəd,Cowell2005,0.4,"same word, different form",0.6,False,
+syrian,54,drink,ʃirib,False,Ratcliffe 2021,Damascene,ʃəreb,ʃəreb,Cowell2005,0.0,agrees,0.4,False,
+syrian,55,eat,ʔakal,False,Ratcliffe 2021,Damascene,ʔakal,ʔakal,Cowell2005,0.0,agrees,0.0,False,
+syrian,56,bite,ʕaḍḍ,False,Ratcliffe 2021,Damascene,ʕadˁdˁ,ʕaḍḍ,Cowell2005,0.0,agrees,0.0,False,
+syrian,57,see,ʃāf,False,Ratcliffe 2021,Damascene,ʃa:f,ʃāf,Cowell2005,0.0,agrees,0.0,False,
+syrian,58,hear,simiʕ,False,Ratcliffe 2021,Damascene,səme ʕ,səmeʕ,Cowell2005,0.0,agrees,0.4,False,
+syrian,59,know,ʕirif,False,Ratcliffe 2021,Damascene,ʕəref,ʕəref,Cowell2005,0.0,agrees,0.4,True,
+syrian,60,sleep,nām,False,Ratcliffe 2021,Damascene,na:m,nām,Cowell2005,0.0,agrees,0.0,False,
+syrian,61,die,māt,False,Ratcliffe 2021,Damascene,ma:t,māt,Cowell2005,0.0,agrees,0.0,False,
+syrian,62,kill,ʔatal,False,Ratcliffe 2021,Damascene,ʔatal,ʔatal,Cowell2005,0.0,agrees,0.0,False,
+syrian,63,swim,sibiħ,False,Ratcliffe 2021,Damascene,saba ħ,sabaħ,Cowell2005,0.0,agrees,0.4,False,
+syrian,64,fly,ṭār,False,Ratcliffe 2021,Damascene,tˁa:r,ṭār,Cowell2005,0.0,agrees,0.0,False,
+syrian,65,walk,miʃi,False,Ratcliffe 2021,Damascene,məʃi,məʃi,Cowell2005,0.0,agrees,0.25,False,
+syrian,66,come,ʔiʒa,False,Ratcliffe 2021,Damascene,ʔəʤa,ʔəʤa,Cowell2005,0.333,"same word, different form",0.5,False,
+syrian,67,lie (recline),tmaddad,True,Ratcliffe 2021,Damascene,tlaʔʔa h,tlaʔʔah,Cowell2005,0.5,"same word, different form",0.571,False,
+syrian,68,sit,ʔaʕad,False,Ratcliffe 2021,Damascene,ʔaʕad,ʔaʕad,Cowell2005,0.0,agrees,0.0,False,
+syrian,69,stand,wiʔif,False,Ratcliffe 2021,Damascene,waʔʔ af,waʔʔaf,Cowell2005,0.0,agrees,0.5,False,
+syrian,70,give,ʕaṭa,False,Ratcliffe 2021,Damascene,ʕatˁa,ʕaṭa,Cowell2005,0.0,agrees,0.0,False,
+syrian,71,say,ʔāl,False,Ratcliffe 2021,Damascene,ʔa:l,ʔāl,Cowell2005,0.0,agrees,0.0,False,
+syrian,72,sun,ʃams,False,Ratcliffe 2021,Damascene,ʃamə s,ʃaməs,Cowell2005,0.2,agrees,0.2,False,
+syrian,73,moon,ʔamar,False,Ratcliffe 2021,Damascene,ʔama rˁ,ʔamar,Cowell2005,0.0,agrees,0.0,False,
+syrian,74,star,niʒme,False,Ratcliffe 2021,Damascene,naʤ me,naʤme,Cowell2005,0.2,agrees,0.4,False,
+syrian,75,water,mayy,False,Ratcliffe 2021,Damascene,mˁajj (e),mayy,Cowell2005,0.0,agrees,0.0,False,
+syrian,76,rain,maṭar,False,Ratcliffe 2021,Damascene,mˁatˁ arˁ,maṭar,Cowell2005,0.0,agrees,0.0,False,
+syrian,77,stone,ħaʒar,False,Ratcliffe 2021,Damascene,ħaʤa ra,ħaʤara,Cowell2005,0.333,"same word, different form",0.333,False,
+syrian,78,sand,raml,False,Ratcliffe 2021,Damascene,raməl,raməl,Cowell2005,0.2,agrees,0.2,False,
+syrian,79,earth (soil),trāb,False,Ratcliffe 2021,Damascene,tˁrˁa: b,ṭrāb,Cowell2005,0.0,agrees,0.25,False,
+syrian,80,cloud,ɣēme,False,Ratcliffe 2021,Damascene,γeem e,ɣēme,Cowell2005,0.0,agrees,0.0,False,
+syrian,81,smoke,dixxān,False,Ratcliffe 2021,Damascene,dəxxa  :n,dəxxān,Cowell2005,0.0,agrees,0.167,False,
+syrian,82,fire,nār,False,Ratcliffe 2021,Damascene,nˁa:rˁ,nār,Cowell2005,0.0,agrees,0.0,False,
+syrian,83,ash,rmād,False,Ratcliffe 2021,Damascene,rama :d,ramād,Cowell2005,0.2,agrees,0.2,False,
+syrian,84,burn (intr.),ʔinħaraʔ,False,Ratcliffe 2021,Damascene,ħaraʔ,ħaraʔ,Cowell2005,0.286,"same word, different form",0.375,True,
+syrian,85,path,ṭarīʔ,False,Ratcliffe 2021,Damascene,tˁari:ʔ,ṭarīʔ,Cowell2005,0.0,agrees,0.0,True,
+syrian,86,mountain,ʒabal,False,Ratcliffe 2021,Damascene,ʤab al,ʤabal,Cowell2005,0.2,agrees,0.2,False,
+syrian,87,red,ʔaħmar,False,Ratcliffe 2021,Damascene,ʔaħm ar,ʔaħmar,Cowell2005,0.0,agrees,0.0,False,
+syrian,88,green,ʔaxḍar,False,Ratcliffe 2021,Damascene,ʔaxdˁ  ar,ʔaxḍar,Cowell2005,0.0,agrees,0.0,False,
+syrian,89,yellow,ʔaṣfar,False,Ratcliffe 2021,Damascene,ʔasˁf ar,ʔaṣfar,Cowell2005,0.0,agrees,0.0,False,
+syrian,90,white,ʔabyaḍ,False,Ratcliffe 2021,Damascene,ʔabja dˁ,ʔabyaḍ,Cowell2005,0.0,agrees,0.0,False,
+syrian,91,black,ʔaswad,False,Ratcliffe 2021,Damascene,ʔasw ad,ʔaswad,Cowell2005,0.0,agrees,0.0,False,
+syrian,92,night,lēl,False,Ratcliffe 2021,Damascene,leele,lēle,Cowell2005,0.25,agrees,0.25,False,
+syrian,93,hot,sxin,False,Ratcliffe 2021,Damascene,ʃoob,ʃōb,Cowell2005,0.75,different word,1.0,True,
+syrian,94,cold,bārid,False,Ratcliffe 2021,Damascene,barəd,barəd,Cowell2005,0.0,agrees,0.4,False,
+syrian,95,full,malyān,False,Ratcliffe 2021,Damascene,mal(j) a:n,malān,Cowell2005,0.0,agrees,0.167,False,
+syrian,96,new,ʒdīd,False,Ratcliffe 2021,Damascene,ʤdi: d,ʤdīd,Cowell2005,0.25,agrees,0.25,False,
+syrian,97,good,mnīħ,False,Ratcliffe 2021,Damascene,mni: ħ,mnīħ,Cowell2005,0.0,agrees,0.0,False,
+syrian,98,round,mdawwar,False,Ratcliffe 2021,Damascene,mdaw war,mdawwar,Cowell2005,0.0,agrees,0.0,False,
+syrian,99,dry,nāʃif,False,Ratcliffe 2021,Damascene,na:ʃe f,nāʃef,Cowell2005,0.0,agrees,0.2,False,
+syrian,100,name,ʔism,False,Ratcliffe 2021,Damascene,ʔəsə  m,ʔəsəm,Cowell2005,0.25,agrees,0.4,False,
+lebanese,1,I,ʔana,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,ani,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,2,you (2sg m),ʔinta,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,int / int3,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,3,we,naħna,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,neXni,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,11,one,wāħad,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,w3Xad,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,12,two,tnēn,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,tneyn,,431,0.2,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,18,person,ʔinsān,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,insen,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,19,fish,samak,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,nun,,431,0.8,different word,,False,"North Levantine in general, not Beirut"
+lebanese,21,dog,kalb,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,kal3b,,431,0.2,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,22,louse,ʔamle,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,amol,,431,0.5,"same word, different form",,False,"North Levantine in general, not Beirut"
+lebanese,23,tree,ʃaʒra,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,SaZar,,431,0.4,"same word, different form",,False,"North Levantine in general, not Beirut"
+lebanese,25,leaf,warʔa,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,wara7a,,431,0.167,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,28,skin,ʒild,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,Zild,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,30,blood,damm,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,dam,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,31,bone,ʕaḍme,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,XazX~am,,431,0.6,different word,,False,"North Levantine in general, not Beirut"
+lebanese,34,horn,ʔarn,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,aran,,431,0.25,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,39,ear,ʔidin,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,3d3n,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,40,eye,ʕayn,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,Xayn,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,41,nose,manxār,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,m3nXar,,431,0.167,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,43,tooth,sinn,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,s3n,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,44,tongue,lsān,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,lsen,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,47,knee,rikbe,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,rikbi,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,48,hand,ʔīd,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,3d,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,51,breast,bizz,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,sidr,,431,0.75,different word,,False,"North Levantine in general, not Beirut"
+lebanese,53,liver,kibde,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,k3bdi,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,54,drink,ʃirib,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,S3r3b,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,57,see,ʃāf,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,Sef,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,58,hear,simiʕ,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,s3m3Xa,,431,0.167,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,61,die,māt,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,m3t,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,66,come,ʔiʒa,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,3Za,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,72,sun,ʃams,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,Sam3s,,431,0.2,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,74,star,niʒme,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,niZmi,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,75,water,mayy,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,may,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,77,stone,ħaʒar,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,XaZar,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,82,fire,nār,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,nar,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,85,path,ṭarīʔ,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,darab,,431,0.4,"same word, different form",,False,"North Levantine in general, not Beirut"
+lebanese,86,mountain,ʒabal,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,Zabel,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,92,night,layl,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,layl,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,95,full,malyān,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,m3lin,,431,0.167,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,96,new,ʒdīd,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,Zdid,,431,0.0,agrees,,False,"North Levantine in general, not Beirut"
+lebanese,100,name,ʔism,False,ASJP,ARABIC_NORTH_LEVANTINE_SPOKEN,3s3m,,431,0.25,agrees,,False,"North Levantine in general, not Beirut"
+palestinian,1,I,ʔana,False,ASJP,PALESTINIAN_ARABIC,ana / En3,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,2,you (2sg m),ʔinte,False,ASJP,PALESTINIAN_ARABIC,int3 / inti,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,3,we,ʔiħna,False,ASJP,PALESTINIAN_ARABIC,EXn3,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,11,one,wāħad,False,ASJP,PALESTINIAN_ARABIC,waXad / Xad,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,12,two,tnēn,False,ASJP,PALESTINIAN_ARABIC,8nen,,8191,0.25,agrees,,False,not specifically Jerusalem
+palestinian,18,person,ʔinsān,False,ASJP,PALESTINIAN_ARABIC,SaXis,,8191,0.8,different word,,False,not specifically Jerusalem
+palestinian,21,dog,kalb,False,ASJP,PALESTINIAN_ARABIC,CElb,,8191,0.25,agrees,,False,not specifically Jerusalem
+palestinian,23,tree,ʃaʒara,False,ASJP,PALESTINIAN_ARABIC,Sajar3,,8191,0.167,agrees,,False,not specifically Jerusalem
+palestinian,25,leaf,warʔa,False,ASJP,PALESTINIAN_ARABIC,warak3,,8191,0.333,"same word, different form",,False,not specifically Jerusalem
+palestinian,28,skin,ʒild,False,ASJP,PALESTINIAN_ARABIC,jild3,,8191,0.4,"same word, different form",,False,not specifically Jerusalem
+palestinian,30,blood,damm,False,ASJP,PALESTINIAN_ARABIC,dEmm,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,31,bone,ʕaḍme,False,ASJP,PALESTINIAN_ARABIC,Xa8ma,,8191,0.2,agrees,,False,not specifically Jerusalem
+palestinian,39,ear,ʔidin,False,ASJP,PALESTINIAN_ARABIC,widin / 8En,,8191,0.2,agrees,,False,not specifically Jerusalem
+palestinian,40,eye,ʕēn,False,ASJP,PALESTINIAN_ARABIC,Xen,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,41,nose,manxār,False,ASJP,PALESTINIAN_ARABIC,munXar,,8191,0.167,agrees,,False,not specifically Jerusalem
+palestinian,43,tooth,sinn,False,ASJP,PALESTINIAN_ARABIC,snan,,8191,0.25,agrees,,False,not specifically Jerusalem
+palestinian,44,tongue,lsān,False,ASJP,PALESTINIAN_ARABIC,ulsEn,,8191,0.2,agrees,,False,not specifically Jerusalem
+palestinian,48,hand,ʔīd,False,ASJP,PALESTINIAN_ARABIC,id,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,53,liver,kibde,False,ASJP,PALESTINIAN_ARABIC,kibd3,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,54,drink,ʃirib,False,ASJP,PALESTINIAN_ARABIC,Sorab / iSrEb,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,57,see,ʃāf,False,ASJP,PALESTINIAN_ARABIC,Suf,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,61,die,māt,False,ASJP,PALESTINIAN_ARABIC,mut,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,66,come,ʔiʒa,False,ASJP,PALESTINIAN_ARABIC,taXal / iji,,8191,0.333,"same word, different form",,False,not specifically Jerusalem
+palestinian,72,sun,ʃams,False,ASJP,PALESTINIAN_ARABIC,SEmis / Simis,,8191,0.2,agrees,,False,not specifically Jerusalem
+palestinian,75,water,mayy,False,ASJP,PALESTINIAN_ARABIC,mayy,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,77,stone,ħaʒar,False,ASJP,PALESTINIAN_ARABIC,Xajar,,8191,0.2,agrees,,False,not specifically Jerusalem
+palestinian,82,fire,nār,False,ASJP,PALESTINIAN_ARABIC,nar,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,85,path,ṭarīʔ,False,ASJP,PALESTINIAN_ARABIC,tarik / sinna,,8191,0.2,agrees,,False,not specifically Jerusalem
+palestinian,92,night,lēl,False,ASJP,PALESTINIAN_ARABIC,lela / lel,,8191,0.0,agrees,,False,not specifically Jerusalem
+palestinian,95,full,malyān,False,ASJP,PALESTINIAN_ARABIC,m3lEn,,8191,0.167,agrees,,False,not specifically Jerusalem
+palestinian,100,name,ʔism,False,ASJP,PALESTINIAN_ARABIC,isim,,8191,0.25,agrees,,False,not specifically Jerusalem
+egyptian,1,I,ʔana,False,ASJP,CAIRO_ARABIC,ana,,1640,0.0,agrees,,False,
+egyptian,2,you (2sg m),ʔinta,False,ASJP,CAIRO_ARABIC,inta,,1640,0.0,agrees,,False,
+egyptian,3,we,ʔiħna,False,ASJP,CAIRO_ARABIC,iXna,,1640,0.0,agrees,,False,
+egyptian,11,one,wāħid,False,ASJP,CAIRO_ARABIC,waXid,,1640,0.0,agrees,,False,
+egyptian,12,two,ʔitnēn,False,ASJP,CAIRO_ARABIC,itneen,,1640,0.0,agrees,,False,
+egyptian,18,person,ʃaxṣ,False,ASJP,CAIRO_ARABIC,SaxsX~,,1640,0.0,agrees,,False,
+egyptian,19,fish,samak,False,ASJP,CAIRO_ARABIC,samak,,1640,0.0,agrees,,False,
+egyptian,21,dog,kalb,False,ASJP,CAIRO_ARABIC,kalb,,1640,0.0,agrees,,False,
+egyptian,22,louse,ʔamla,False,ASJP,CAIRO_ARABIC,7amla,,1640,0.0,agrees,,False,
+egyptian,23,tree,ʃagara,False,ASJP,CAIRO_ARABIC,Sagara,,1640,0.0,agrees,,False,
+egyptian,25,leaf,waraʔa,False,ASJP,CAIRO_ARABIC,war7a,,1640,0.167,agrees,,False,
+egyptian,28,skin,gild,False,ASJP,CAIRO_ARABIC,gild,,1640,0.0,agrees,,False,
+egyptian,30,blood,damm,False,ASJP,CAIRO_ARABIC,damm,,1640,0.0,agrees,,False,
+egyptian,31,bone,ʕaḍm,False,ASJP,CAIRO_ARABIC,Xadma,,1640,0.2,agrees,,False,
+egyptian,34,horn,ʔarn,False,ASJP,CAIRO_ARABIC,7arn,,1640,0.0,agrees,,False,
+egyptian,39,ear,widn,False,ASJP,CAIRO_ARABIC,widn,,1640,0.0,agrees,,False,
+egyptian,40,eye,ʕēn,False,ASJP,CAIRO_ARABIC,Xen,,1640,0.0,agrees,,False,
+egyptian,41,nose,manaxīr,False,ASJP,CAIRO_ARABIC,manaxiir,,1640,0.0,agrees,,False,
+egyptian,43,tooth,sinna,False,ASJP,CAIRO_ARABIC,sinn,,1640,0.25,agrees,,False,
+egyptian,44,tongue,lisān,False,ASJP,CAIRO_ARABIC,lisan,,1640,0.0,agrees,,False,
+egyptian,47,knee,rukba,False,ASJP,CAIRO_ARABIC,rukba,,1640,0.0,agrees,,False,
+egyptian,48,hand,ʔīd,False,ASJP,CAIRO_ARABIC,id,,1640,0.0,agrees,,False,
+egyptian,51,breast,bizz,False,ASJP,CAIRO_ARABIC,nahd,,1640,0.75,different word,,False,
+egyptian,53,liver,kibda,False,ASJP,CAIRO_ARABIC,kibda,,1640,0.0,agrees,,False,
+egyptian,54,drink,ʃirib,False,ASJP,CAIRO_ARABIC,Sirib,,1640,0.0,agrees,,False,
+egyptian,57,see,ʃāf,False,ASJP,CAIRO_ARABIC,Saf,,1640,0.0,agrees,,False,
+egyptian,58,hear,simiʕ,False,ASJP,CAIRO_ARABIC,simiX,,1640,0.0,agrees,,False,
+egyptian,61,die,māt,False,ASJP,CAIRO_ARABIC,mat,,1640,0.0,agrees,,False,
+egyptian,66,come,gih,False,ASJP,CAIRO_ARABIC,ga,,1640,0.333,"same word, different form",,False,
+egyptian,72,sun,ʃams,False,ASJP,CAIRO_ARABIC,Sams,,1640,0.0,agrees,,False,
+egyptian,74,star,nigma,False,ASJP,CAIRO_ARABIC,nigma,,1640,0.0,agrees,,False,
+egyptian,75,water,mayya,False,ASJP,CAIRO_ARABIC,mayya,,1640,0.0,agrees,,False,
+egyptian,77,stone,ħagar,False,ASJP,CAIRO_ARABIC,XagarX~a,,1640,0.167,agrees,,False,
+egyptian,82,fire,nār,False,ASJP,CAIRO_ARABIC,nar,,1640,0.0,agrees,,False,
+egyptian,85,path,ṭarīʔ,False,ASJP,CAIRO_ARABIC,tX~ari7,,1640,0.0,agrees,,False,
+egyptian,86,mountain,gabal,False,ASJP,CAIRO_ARABIC,gabal,,1640,0.0,agrees,,False,
+egyptian,92,night,lēl,False,ASJP,CAIRO_ARABIC,lela,,1640,0.25,agrees,,False,
+egyptian,95,full,malyān,False,ASJP,CAIRO_ARABIC,malyan,,1640,0.0,agrees,,False,
+egyptian,96,new,gidīd,False,ASJP,CAIRO_ARABIC,gidid,,1640,0.0,agrees,,False,
+egyptian,100,name,ʔism,False,ASJP,CAIRO_ARABIC,ism,,1640,0.0,agrees,,False,
+egyptian,1,I,ʔana,False,Ratcliffe 2021,Cairene,ana,ʔana,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,2,you (2sg m),ʔinta,False,Ratcliffe 2021,Cairene,inta,ʔinta,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,3,we,ʔiħna,False,Ratcliffe 2021,Cairene,iħna,ʔiħna,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,4,this (m),da,False,Ratcliffe 2021,Cairene,da,da,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,5,that (m),dukha,False,Ratcliffe 2021,Cairene,da,da,AbdelMassih2009,0.6,different word,0.6,False,
+egyptian,6,who,mīn,False,Ratcliffe 2021,Cairene,mi:  n,mīn,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,7,what,ʔēh,False,Ratcliffe 2021,Cairene,eeh,ʔēh,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,8,not,miʃ,False,Ratcliffe 2021,Cairene,mi ʃ,miʃ,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,9,all,kull,False,Ratcliffe 2021,Cairene,kull,kull,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,10,many,kitīr,False,Ratcliffe 2021,Cairene,kitii r,kitīr,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,11,one,wāħid,False,Ratcliffe 2021,Cairene,wa: ħid,wāħid,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,12,two,ʔitnēn,False,Ratcliffe 2021,Cairene,itne en,ʔitneen,AbdelMassih2009,0.0,agrees,0.286,False,
+egyptian,13,big,kibīr,False,Ratcliffe 2021,Cairene,kibii r,kibīr,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,14,long,ṭawīl,False,Ratcliffe 2021,Cairene,tˁaw i:l,ṭawīl,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,15,small,ṣuɣayyar,False,Ratcliffe 2021,Cairene,sˁuγ ajjar,ṣuɣayyar,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,16,woman,sitt,False,Ratcliffe 2021,Cairene,sitt,sitt,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,17,man,rāgil,False,Ratcliffe 2021,Cairene,rˁa: gil,rāgil,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,18,person,ʃaxṣ,False,Ratcliffe 2021,Cairene,ʃaxs ˁ*,ʃaxṣ,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,19,fish,samak,False,Ratcliffe 2021,Cairene,sam ak,samak,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,20,bird,ṭēr,False,Ratcliffe 2021,Cairene,tˁee r*,ṭēr,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,21,dog,kalb,False,Ratcliffe 2021,Cairene,kalb,kalb,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,22,louse,ʔamla,False,Ratcliffe 2021,Cairene,ʔam la*,ʔamla,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,23,tree,ʃagara,False,Ratcliffe 2021,Cairene,ʃag ara,ʃagara,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,24,seed,ħabba,False,Ratcliffe 2021,Cairene,ħab ba,ħabba,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,25,leaf,waraʔa,False,Ratcliffe 2021,Cairene,war ʔa*,warʔa,AbdelMassih2009,0.167,agrees,0.167,False,
+egyptian,27,bark,ʔiʃr,False,Ratcliffe 2021,Cairene,ʔiʃr*,ʔiʃr,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,28,skin,gild,False,Ratcliffe 2021,Cairene,gild *,gild,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,29,flesh/meat,laħma,False,Ratcliffe 2021,Cairene,laħ ma,laħma,AbdelMassih2009,0.0,agrees,0.0,True,
+egyptian,30,blood,damm,False,Ratcliffe 2021,Cairene,dam m,damm,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,31,bone,ʕaḍm,False,Ratcliffe 2021,Cairene,ʕad  ma,ʕadma,AbdelMassih2009,0.2,agrees,0.4,False,
+egyptian,32,grease/fat,ʃaħm,False,Ratcliffe 2021,Cairene,ʃaħ m,ʃaħm,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,33,egg,bēḍa,False,Ratcliffe 2021,Cairene,bee dˁa,bēḍa,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,34,horn,ʔarn,False,Ratcliffe 2021,Cairene,ʔarn,ʔarn,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,35,tail,dēl,False,Ratcliffe 2021,Cairene,dan ab,danab,AbdelMassih2009,0.6,different word,0.8,False,
+egyptian,36,feather,rīʃa,False,Ratcliffe 2021,Cairene,ri:ʃa *,rīʃa,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,37,hair,ʃaʕr,False,Ratcliffe 2021,Cairene,ʃaʕr,ʃaʕr,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,38,head,rās,False,Ratcliffe 2021,Cairene,rˁaa s,rās,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,39,ear,widn,False,Ratcliffe 2021,Cairene,wid n,widn,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,40,eye,ʕēn,False,Ratcliffe 2021,Cairene,ʕee n,ʕēn,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,41,nose,manaxīr,False,Ratcliffe 2021,Cairene,man axii  r*,manaxīr,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,42,mouth,buʔʔ,False,Ratcliffe 2021,Cairene,buʔ ʔ,buʔʔ,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,43,tooth,sinna,False,Ratcliffe 2021,Cairene,sinn,sinn,AbdelMassih2009,0.25,agrees,0.2,False,
+egyptian,44,tongue,lisān,False,Ratcliffe 2021,Cairene,lisa  an*,lisaan,AbdelMassih2009,0.0,agrees,0.333,False,
+egyptian,45,claw,ḍufr,False,Ratcliffe 2021,Cairene,dˁifr  ˁ*,ḍifr,AbdelMassih2009,0.0,agrees,0.25,False,
+egyptian,46,foot,rigl,False,Ratcliffe 2021,Cairene,rigl,rigl,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,47,knee,rukba,False,Ratcliffe 2021,Cairene,ruk ba*,rukba,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,48,hand,ʔīd,False,Ratcliffe 2021,Cairene,i:d,ʔīd,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,49,belly,baṭn,False,Ratcliffe 2021,Cairene,batˁ n*,baṭn,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,50,neck,raʔaba,False,Ratcliffe 2021,Cairene,raʔaba*,raʔaba,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,51,breast,bizz,False,Ratcliffe 2021,Cairene,sidir *,sidir,AbdelMassih2009,0.8,different word,0.8,False,
+egyptian,52,heart,ʔalb,False,Ratcliffe 2021,Cairene,ʔalb,ʔalb,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,53,liver,kibda,False,Ratcliffe 2021,Cairene,kibda*,kibda,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,54,drink,ʃirib,False,Ratcliffe 2021,Cairene,ʃirib,ʃirib,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,55,eat,kal,False,Ratcliffe 2021,Cairene,akal,ʔakal,AbdelMassih2009,0.25,agrees,0.4,False,
+egyptian,56,bite,ʕaḍḍ,False,Ratcliffe 2021,Cairene,ʕadˁdˁ,ʕaḍḍ,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,57,see,ʃāf,False,Ratcliffe 2021,Cairene,ʃa:f,ʃāf,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,58,hear,simiʕ,False,Ratcliffe 2021,Cairene,simi ʕ,simiʕ,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,59,know,ʕirif,False,Ratcliffe 2021,Cairene,ʕirif,ʕirif,AbdelMassih2009,0.0,agrees,0.0,True,
+egyptian,60,sleep,nām,False,Ratcliffe 2021,Cairene,naam,nām,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,61,die,māt,False,Ratcliffe 2021,Cairene,maa t,māt,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,62,kill,ʔatal,False,Ratcliffe 2021,Cairene,ma  wwi t,mawwit,AbdelMassih2009,0.6,different word,0.833,False,
+egyptian,63,swim,ʕām,False,Ratcliffe 2021,Cairene,ʕa: m,ʕām,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,64,fly,ṭār,False,Ratcliffe 2021,Cairene,tˁa:r ˁ,ṭār,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,65,walk,miʃi,False,Ratcliffe 2021,Cairene,miʃi,miʃi,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,66,come,gih,False,Ratcliffe 2021,Cairene,ga,ga,AbdelMassih2009,0.333,"same word, different form",0.667,False,
+egyptian,67,lie (recline),ʔitmaddid,False,Ratcliffe 2021,Cairene,itma ddad  *,ʔitmaddad,AbdelMassih2009,0.0,agrees,0.111,False,
+egyptian,68,sit,ʔaʕad,False,Ratcliffe 2021,Cairene,ʔaʕa d,ʔaʕad,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,69,stand,wiʔif,False,Ratcliffe 2021,Cairene,wiʔi f,wiʔif,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,70,give,ʔidda,False,Ratcliffe 2021,Cairene,idda,ʔidda,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,71,say,ʔāl,False,Ratcliffe 2021,Cairene,ʔa:l*,ʔāl,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,72,sun,ʃams,False,Ratcliffe 2021,Cairene,ʃam s,ʃams,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,73,moon,ʔamar,False,Ratcliffe 2021,Cairene,ʔam ar,ʔamar,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,74,star,nigma,False,Ratcliffe 2021,Cairene,nig ma*,nigma,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,75,water,mayya,False,Ratcliffe 2021,Cairene,may ya*,mayya,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,76,rain,maṭar,False,Ratcliffe 2021,Cairene,mat ˁar,matʕar,AbdelMassih2009,0.0,agrees,0.333,False,
+egyptian,77,stone,ħagar,False,Ratcliffe 2021,Cairene,ħag arˁa  *,ħagara,AbdelMassih2009,0.167,agrees,0.167,False,
+egyptian,78,sand,raml,False,Ratcliffe 2021,Cairene,ram l*,raml,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,79,earth (soil),turāb,False,Ratcliffe 2021,Cairene,ardˁ,ʔarḍ,AbdelMassih2009,0.6,different word,0.8,False,
+egyptian,80,cloud,siħāba,False,Ratcliffe 2021,Cairene,saħ aab,saħāb,AbdelMassih2009,0.167,agrees,0.333,False,
+egyptian,81,smoke,duxxān,False,Ratcliffe 2021,Cairene,dux xa:n,duxxān,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,82,fire,nār,False,Ratcliffe 2021,Cairene,na:r,nār,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,83,ash,ramād,False,Ratcliffe 2021,Cairene,ram a:dˁ  *,ramāḍ,AbdelMassih2009,0.0,agrees,0.2,False,
+egyptian,84,burn (intr.),ʔitħaraʔ,False,Ratcliffe 2021,Cairene,ħar aʔ,ħaraʔ,AbdelMassih2009,0.286,"same word, different form",0.375,True,
+egyptian,85,path,ṭarīʔ,False,Ratcliffe 2021,Cairene,tˁari:ʔ,ṭarīʔ,AbdelMassih2009,0.0,agrees,0.0,True,
+egyptian,86,mountain,gabal,False,Ratcliffe 2021,Cairene,gab al*,gabal,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,87,red,ʔaħmar,False,Ratcliffe 2021,Cairene,aħm ar,ʔaħmar,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,88,green,ʔaxḍar,False,Ratcliffe 2021,Cairene,ʔax dˁar,ʔaxḍar,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,89,yellow,ʔaṣfar,False,Ratcliffe 2021,Cairene,asˁf ar,ʔaṣfar,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,90,white,ʔabyaḍ,False,Ratcliffe 2021,Cairene,abja dˁ,ʔabyaḍ,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,91,black,ʔiswid,False,Ratcliffe 2021,Cairene,iswi d,ʔiswid,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,92,night,lēl,False,Ratcliffe 2021,Cairene,leel a,lēla,AbdelMassih2009,0.25,agrees,0.25,False,
+egyptian,93,hot,suxn,False,Ratcliffe 2021,Cairene,da:fi:*,dāfī,AbdelMassih2009,0.75,different word,1.0,True,
+egyptian,94,cold,bārid,False,Ratcliffe 2021,Cairene,bar d,bard,AbdelMassih2009,0.2,agrees,0.4,False,
+egyptian,95,full,malyān,False,Ratcliffe 2021,Cairene,malj aan,malyān,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,96,new,gidīd,False,Ratcliffe 2021,Cairene,gidii d,gidīd,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,97,good,kwayyis,False,Ratcliffe 2021,Cairene,kwa jjis,kayyis,AbdelMassih2009,0.0,agrees,0.143,False,
+egyptian,98,round,midawwar,False,Ratcliffe 2021,Cairene,mid aww  ar*,midawwar,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,99,dry,nāʃif,False,Ratcliffe 2021,Cairene,na:ʃ if*,nāʃif,AbdelMassih2009,0.0,agrees,0.0,False,
+egyptian,100,name,ʔism,False,Ratcliffe 2021,Cairene,ism,ʔism,AbdelMassih2009,0.0,agrees,0.0,False,
+sudanese,18,person,zōl,False,ASJP,SUDANESE_ARABIC,insan,,9959,0.8,different word,,False,
+sudanese,21,dog,kalib,False,ASJP,SUDANESE_ARABIC,kalib,,9959,0.0,agrees,,False,
+sudanese,23,tree,ʃaʤara,False,ASJP,SUDANESE_ARABIC,Sajara,,9959,0.0,agrees,,False,
+sudanese,25,leaf,waraga,False,ASJP,SUDANESE_ARABIC,sX~afaga,,9959,0.333,"same word, different form",,False,
+sudanese,34,horn,garn,False,ASJP,SUDANESE_ARABIC,garin,,9959,0.2,agrees,,False,
+sudanese,39,ear,ʔiḍin,True,ASJP,SUDANESE_ARABIC,XadX~an,,9959,0.2,agrees,,False,
+sudanese,40,eye,ʕēn,False,ASJP,SUDANESE_ARABIC,Xen,,9959,0.0,agrees,,False,
+sudanese,43,tooth,sinn,False,ASJP,SUDANESE_ARABIC,sin,,9959,0.0,agrees,,False,
+sudanese,47,knee,rukba,False,ASJP,SUDANESE_ARABIC,rukba,,9959,0.0,agrees,,False,
+sudanese,48,hand,ʔīd,False,ASJP,SUDANESE_ARABIC,id,,9959,0.0,agrees,,False,
+sudanese,51,breast,ṣadur,True,ASJP,SUDANESE_ARABIC,sX~adr,,9959,0.2,agrees,,False,
+sudanese,74,star,niʤma,False,ASJP,SUDANESE_ARABIC,najma,,9959,0.0,agrees,,False,
+sudanese,77,stone,ħaʤar,False,ASJP,SUDANESE_ARABIC,Xajar,,9959,0.0,agrees,,False,
+sudanese,86,mountain,ʤabal,False,ASJP,SUDANESE_ARABIC,jabal,,9959,0.0,agrees,,False,
+libyan,1,I,ʔana,False,ASJP,ARABIC_LIBYAN_SPOKEN,ana / na / no,,427,0.0,agrees,,False,not specifically Tripoli
+libyan,2,you (2sg m),ʔinta,False,ASJP,ARABIC_LIBYAN_SPOKEN,inta / inti,,427,0.0,agrees,,False,not specifically Tripoli
+libyan,3,we,ʔiħna,False,ASJP,ARABIC_LIBYAN_SPOKEN,nihna,,427,0.4,"same word, different form",,False,not specifically Tripoli
+libyan,11,one,wāħid,False,ASJP,ARABIC_LIBYAN_SPOKEN,wohxad,,427,0.333,"same word, different form",,False,not specifically Tripoli
+libyan,12,two,zūz,False,ASJP,ARABIC_LIBYAN_SPOKEN,i8nen,,427,0.8,different word,,False,not specifically Tripoli
+libyan,19,fish,ħūt,False,ASJP,ARABIC_LIBYAN_SPOKEN,hxut,,427,0.5,"same word, different form",,False,not specifically Tripoli
+libyan,21,dog,kalb,False,ASJP,ARABIC_LIBYAN_SPOKEN,kalib,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,23,tree,ʃaʒra,False,ASJP,ARABIC_LIBYAN_SPOKEN,SuZor,,427,0.4,"same word, different form",,False,not specifically Tripoli
+libyan,25,leaf,warga,False,ASJP,ARABIC_LIBYAN_SPOKEN,urugo,,427,0.4,"same word, different form",,False,not specifically Tripoli
+libyan,28,skin,ʒild,False,ASJP,ARABIC_LIBYAN_SPOKEN,Zilid,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,30,blood,damm,False,ASJP,ARABIC_LIBYAN_SPOKEN,dam,,427,0.0,agrees,,False,not specifically Tripoli
+libyan,31,bone,ʕaẓm,False,ASJP,ARABIC_LIBYAN_SPOKEN,Xodxum,,427,0.5,"same word, different form",,False,not specifically Tripoli
+libyan,34,horn,garn,False,ASJP,ARABIC_LIBYAN_SPOKEN,gorun,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,39,ear,wiðn,False,ASJP,ARABIC_LIBYAN_SPOKEN,wi8in,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,40,eye,ʕēn,False,ASJP,ARABIC_LIBYAN_SPOKEN,Xayn,,427,0.25,agrees,,False,not specifically Tripoli
+libyan,41,nose,xaʃm,False,ASJP,ARABIC_LIBYAN_SPOKEN,xoSim,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,43,tooth,sinna,True,ASJP,ARABIC_LIBYAN_SPOKEN,sinn,,427,0.25,agrees,,False,not specifically Tripoli
+libyan,44,tongue,lsān,False,ASJP,ARABIC_LIBYAN_SPOKEN,ilsan,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,47,knee,rukba,False,ASJP,ARABIC_LIBYAN_SPOKEN,rukbo,,427,0.0,agrees,,False,not specifically Tripoli
+libyan,48,hand,yidd,False,ASJP,ARABIC_LIBYAN_SPOKEN,yad,,427,0.0,agrees,,False,not specifically Tripoli
+libyan,53,liver,kibda,False,ASJP,ARABIC_LIBYAN_SPOKEN,kabda,,427,0.0,agrees,,False,not specifically Tripoli
+libyan,54,drink,ʃrib,False,ASJP,ARABIC_LIBYAN_SPOKEN,iSrib,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,57,see,ʃāf,False,ASJP,ARABIC_LIBYAN_SPOKEN,Sap,,427,0.333,"same word, different form",,False,not specifically Tripoli
+libyan,58,hear,smaʕ,False,ASJP,ARABIC_LIBYAN_SPOKEN,ismiX,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,61,die,māt,False,ASJP,ARABIC_LIBYAN_SPOKEN,mat,,427,0.0,agrees,,False,not specifically Tripoli
+libyan,66,come,ʒā,False,ASJP,ARABIC_LIBYAN_SPOKEN,Za,,427,0.0,agrees,,False,not specifically Tripoli
+libyan,72,sun,ʃams,False,ASJP,ARABIC_LIBYAN_SPOKEN,Samis,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,74,star,niʒma,False,ASJP,ARABIC_LIBYAN_SPOKEN,najma,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,82,fire,nār,False,ASJP,ARABIC_LIBYAN_SPOKEN,nor,,427,0.0,agrees,,False,not specifically Tripoli
+libyan,85,path,ṭrīg,False,ASJP,ARABIC_LIBYAN_SPOKEN,zanga,,427,0.8,different word,,False,not specifically Tripoli
+libyan,86,mountain,ʒbal,False,ASJP,ARABIC_LIBYAN_SPOKEN,Zibal,,427,0.2,agrees,,False,not specifically Tripoli
+libyan,96,new,ʒdīd,False,ASJP,ARABIC_LIBYAN_SPOKEN,jidid,,427,0.4,"same word, different form",,False,not specifically Tripoli
+libyan,100,name,ʔism,False,ASJP,ARABIC_LIBYAN_SPOKEN,isim,,427,0.25,agrees,,False,not specifically Tripoli
+tunisian,1,I,ʔana,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,EnE,,10750,0.0,agrees,,False,
+tunisian,2,you (2sg m),ʔinti,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,intumE,,10750,0.333,"same word, different form",,False,
+tunisian,3,we,ʔaħna,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,EXnE,,10750,0.0,agrees,,False,
+tunisian,11,one,wāħəd,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,wEXid,,10750,0.0,agrees,,False,
+tunisian,12,two,zūz,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,8nin,,10750,0.75,different word,,False,
+tunisian,18,person,bnādəm,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,Saxs,,10750,0.833,different word,,False,
+tunisian,19,fish,ħūt,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,Xut,,10750,0.0,agrees,,False,
+tunisian,21,dog,kalb,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,kElb,,10750,0.0,agrees,,False,
+tunisian,22,louse,qamla,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,qamlE,,10750,0.0,agrees,,False,
+tunisian,23,tree,ʃaʒra,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,SZar,,10750,0.6,different word,,False,
+tunisian,25,leaf,warqa,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,warqa,,10750,0.0,agrees,,False,
+tunisian,28,skin,ʒild,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,Zild,,10750,0.0,agrees,,False,
+tunisian,30,blood,damm,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,dEm,,10750,0.0,agrees,,False,
+tunisian,31,bone,ʕaẓm,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,8am,,10750,0.5,"same word, different form",,False,
+tunisian,34,horn,qarn,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,garn,,10750,0.25,agrees,,False,
+tunisian,39,ear,wuðn,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,w8in,,10750,0.5,"same word, different form",,False,
+tunisian,40,eye,ʕīn,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,in,,10750,0.333,"same word, different form",,False,
+tunisian,41,nose,xʃəm,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,xSEm,,10750,0.0,agrees,,False,
+tunisian,43,tooth,sinn,True,ASJP,TUNISIAN_ARABIC_MAGHRIB,sinnE,,10750,0.25,agrees,,False,
+tunisian,44,tongue,lsān,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,lsEn,,10750,0.0,agrees,,False,
+tunisian,47,knee,rukba,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,rukbE,,10750,0.0,agrees,,False,
+tunisian,48,hand,yidd,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,yid,,10750,0.0,agrees,,False,
+tunisian,51,breast,bzūla,True,ASJP,TUNISIAN_ARABIC_MAGHRIB,bazzulE,,10750,0.167,agrees,,False,
+tunisian,53,liver,kibda,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,kibdE,,10750,0.0,agrees,,False,
+tunisian,54,drink,ʃrab,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,uSrub,,10750,0.2,agrees,,False,
+tunisian,57,see,ʃāf,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,Suf,,10750,0.0,agrees,,False,
+tunisian,58,hear,smaʕ,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,EsmE7,,10750,0.4,"same word, different form",,False,
+tunisian,61,die,māt,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,mut,,10750,0.0,agrees,,False,
+tunisian,66,come,ʒā,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,iZE,,10750,0.333,"same word, different form",,False,
+tunisian,72,sun,ʃams,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,SEms,,10750,0.0,agrees,,False,
+tunisian,74,star,niʒma,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,niZmE,,10750,0.0,agrees,,False,
+tunisian,75,water,mā,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,mE,,10750,0.0,agrees,,False,
+tunisian,77,stone,ħaʒra,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,XaZra,,10750,0.0,agrees,,False,
+tunisian,82,fire,nār,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,nar,,10750,0.0,agrees,,False,
+tunisian,85,path,ṭrīq,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,mEmSE,,10750,1.0,different word,,False,
+tunisian,86,mountain,ʒbal,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,ZbEl,,10750,0.0,agrees,,False,
+tunisian,92,night,līl,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,lil,,10750,0.0,agrees,,False,
+tunisian,95,full,mʕabbi,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,mibbi,,10750,0.2,agrees,,False,
+tunisian,96,new,ʒdīd,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,Zdid,,10750,0.0,agrees,,False,
+tunisian,100,name,ʔism,False,ASJP,TUNISIAN_ARABIC_MAGHRIB,ism,,10750,0.0,agrees,,False,
+algerian,1,I,ʔana,False,ASJP,DELLYS,ana,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,2,you (2sg m),nta,False,ASJP,DELLYS,nta / nti,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,3,we,ħna,False,ASJP,DELLYS,Xna,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,11,one,wāħəd,False,ASJP,DELLYS,waX3d,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,12,two,zūʒ,False,ASJP,DELLYS,zuj,,2141,0.333,"same word, different form",,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,18,person,bnādəm,False,ASJP,DELLYS,bnad3m,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,19,fish,ħūt,False,ASJP,DELLYS,Xuta,,2141,0.25,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,21,dog,kəlb,False,ASJP,DELLYS,k3lb,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,22,louse,qəmla,True,ASJP,DELLYS,q3mla,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,23,tree,ʃəʒra,False,ASJP,DELLYS,S3jra,,2141,0.2,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,25,leaf,wərqa,False,ASJP,DELLYS,w3rqa,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,28,skin,ʒəld,False,ASJP,DELLYS,j3ld,,2141,0.25,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,30,blood,dəmm,False,ASJP,DELLYS,d3mm,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,31,bone,ʕḍəm,False,ASJP,DELLYS,X38ma,,2141,0.6,different word,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,34,horn,qərn,False,ASJP,DELLYS,g3rn,,2141,0.25,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,39,ear,wədn,False,ASJP,DELLYS,w83n,,2141,0.5,"same word, different form",,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,40,eye,ʕīn,False,ASJP,DELLYS,Xin,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,41,nose,nīf,False,ASJP,DELLYS,nif,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,43,tooth,sənna,False,ASJP,DELLYS,s3nn,,2141,0.25,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,44,tongue,lsān,False,ASJP,DELLYS,lsan,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,48,hand,yədd,False,ASJP,DELLYS,y3dd,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,53,liver,kəbda,False,ASJP,DELLYS,k3bda,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,54,drink,ʃrəb,False,ASJP,DELLYS,Sr3b,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,57,see,ʃāf,False,ASJP,DELLYS,Suf,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,58,hear,sməʕ,False,ASJP,DELLYS,sm3X,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,61,die,māt,False,ASJP,DELLYS,mut,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,66,come,ʒā,False,ASJP,DELLYS,yi,,2141,0.5,"same word, different form",,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,72,sun,ʃəms,False,ASJP,DELLYS,S3ms,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,74,star,nəʒma,False,ASJP,DELLYS,n3jma,,2141,0.2,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,75,water,mā,False,ASJP,DELLYS,ma,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,77,stone,ħəʒra,False,ASJP,DELLYS,X3jra,,2141,0.2,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,82,fire,nār,False,ASJP,DELLYS,nar,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,85,path,ṭrīq,False,ASJP,DELLYS,triq,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,86,mountain,ʒbəl,False,ASJP,DELLYS,jb3l,,2141,0.25,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,92,night,līl,False,ASJP,DELLYS,lil / lila,,2141,0.0,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,95,full,ʕāmər,False,ASJP,DELLYS,mX3mm3r,,2141,0.167,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,96,new,ʒdīd,False,ASJP,DELLYS,jdid,,2141,0.25,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+algerian,100,name,ʔism,False,ASJP,DELLYS,as3m,,2141,0.25,agrees,,False,"Dellys (old pre-Hilali town dialect), not Algiers"
+moroccan,1,I,ʔana,False,ASJP,MOROCCAN_ARABIC,Ena,,6895,0.0,agrees,,False,
+moroccan,2,you (2sg m),nta,False,ASJP,MOROCCAN_ARABIC,3nta / 3nti,,6895,0.25,agrees,,False,
+moroccan,3,we,ħna,False,ASJP,MOROCCAN_ARABIC,X3na,,6895,0.25,agrees,,False,
+moroccan,11,one,wāħəd,False,ASJP,MOROCCAN_ARABIC,woX3d,,6895,0.0,agrees,,False,
+moroccan,12,two,ʒūʒ,False,ASJP,MOROCCAN_ARABIC,zuZ / ZuZ,,6895,0.0,agrees,,False,
+moroccan,18,person,bnādəm,False,ASJP,MOROCCAN_ARABIC,insEn,,6895,0.667,different word,,False,
+moroccan,19,fish,ħūt,False,ASJP,MOROCCAN_ARABIC,Xota,,6895,0.25,agrees,,False,
+moroccan,21,dog,kəlb,False,ASJP,MOROCCAN_ARABIC,k3lb,,6895,0.0,agrees,,False,
+moroccan,23,tree,ʃəʒra,False,ASJP,MOROCCAN_ARABIC,S3ZrX~a,,6895,0.0,agrees,,False,
+moroccan,25,leaf,wərqa,False,ASJP,MOROCCAN_ARABIC,w3rX~qa,,6895,0.0,agrees,,False,
+moroccan,28,skin,ʒəld,False,ASJP,MOROCCAN_ARABIC,Z3l3d / Z3ld,,6895,0.0,agrees,,False,
+moroccan,30,blood,dəmm,False,ASJP,MOROCCAN_ARABIC,d3m,,6895,0.0,agrees,,False,
+moroccan,31,bone,ʕḍəm,False,ASJP,MOROCCAN_ARABIC,X3dX~3m,,6895,0.2,agrees,,False,
+moroccan,34,horn,qərn,False,ASJP,MOROCCAN_ARABIC,g3rX~3n / q3rX~3n,,6895,0.2,agrees,,False,
+moroccan,39,ear,wədn,False,ASJP,MOROCCAN_ARABIC,w3d3n,,6895,0.2,agrees,,False,
+moroccan,40,eye,ʕīn,False,ASJP,MOROCCAN_ARABIC,3X3n,,6895,0.25,agrees,,False,
+moroccan,41,nose,nīf,False,ASJP,MOROCCAN_ARABIC,m3nx3rX~ / nif,,6895,0.0,agrees,,False,
+moroccan,43,tooth,sənna,False,ASJP,MOROCCAN_ARABIC,s3na,,6895,0.0,agrees,,False,
+moroccan,44,tongue,lsān,False,ASJP,MOROCCAN_ARABIC,l3sEn,,6895,0.2,agrees,,False,
+moroccan,47,knee,rəkba,False,ASJP,MOROCCAN_ARABIC,rukba / rX~okba,,6895,0.0,agrees,,False,
+moroccan,48,hand,yədd,False,ASJP,MOROCCAN_ARABIC,id / y3d,,6895,0.0,agrees,,False,
+moroccan,51,breast,bəzzūla,False,ASJP,MOROCCAN_ARABIC,b3zula,,6895,0.0,agrees,,False,
+moroccan,53,liver,kəbda,False,ASJP,MOROCCAN_ARABIC,k3bda,,6895,0.0,agrees,,False,
+moroccan,54,drink,ʃrəb,False,ASJP,MOROCCAN_ARABIC,S3rX~3b,,6895,0.2,agrees,,False,
+moroccan,57,see,ʃāf,False,ASJP,MOROCCAN_ARABIC,n3dX~3rX~ / SEf,,6895,0.0,agrees,,False,
+moroccan,58,hear,sməʕ,False,ASJP,MOROCCAN_ARABIC,s3m3X,,6895,0.2,agrees,,False,
+moroccan,61,die,māt,False,ASJP,MOROCCAN_ARABIC,mEt,,6895,0.0,agrees,,False,
+moroccan,66,come,ʒā,False,ASJP,MOROCCAN_ARABIC,Za,,6895,0.0,agrees,,False,
+moroccan,72,sun,ʃəmʃ,False,ASJP,MOROCCAN_ARABIC,3s3ms / 3s3mS,,6895,0.4,"same word, different form",,False,
+moroccan,75,water,mā,False,ASJP,MOROCCAN_ARABIC,ma,,6895,0.0,agrees,,False,
+moroccan,77,stone,ħəʒra,False,ASJP,MOROCCAN_ARABIC,X3Zra,,6895,0.0,agrees,,False,
+moroccan,82,fire,ʕāfya,False,ASJP,MOROCCAN_ARABIC,Xofy~a,,6895,0.2,agrees,,False,
+moroccan,86,mountain,ʒbəl,False,ASJP,MOROCCAN_ARABIC,Z3b3l,,6895,0.2,agrees,,False,
+moroccan,92,night,līl,False,ASJP,MOROCCAN_ARABIC,lil,,6895,0.0,agrees,,False,
+moroccan,95,full,ʕāmər,False,ASJP,MOROCCAN_ARABIC,Xom3rX~,,6895,0.0,agrees,,False,
+moroccan,96,new,ʒdīd,False,ASJP,MOROCCAN_ARABIC,Z3did,,6895,0.2,agrees,,False,
+moroccan,100,name,smiyya,False,ASJP,MOROCCAN_ARABIC,s3m / s3m3ya,,6895,0.167,agrees,,False,
+moroccan,1,I,ʔana,False,Ratcliffe 2021,MoroccanArabic,ana,ʔana,Harrell1962;Caubet1993,0.0,agrees,0.0,False,
+moroccan,2,you (2sg m),nta,False,Ratcliffe 2021,MoroccanArabic,nta,nta,Harrell1962;Caubet1993,0.0,agrees,0.0,False,
+moroccan,3,we,ħna,False,Ratcliffe 2021,MoroccanArabic,ħna,ħna,Harrell1962;Caubet1993,0.0,agrees,0.0,False,
+moroccan,4,this (m),hāda,False,Ratcliffe 2021,MoroccanArabic,had,had,Harrell1962;Caubet1993,0.25,agrees,0.5,False,
+moroccan,5,that (m),dāk,False,Ratcliffe 2021,MoroccanArabic,dak,dak,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,6,who,ʃkūn,False,Ratcliffe 2021,MoroccanArabic,ʃku  n,ʃkun,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,7,what,ʃnu,False,Ratcliffe 2021,MoroccanArabic,aʃ(  nu),ʔaʃ,Harrell1962;Caubet1993,0.25,agrees,1.0,False,
+moroccan,8,not,māʃi,False,Ratcliffe 2021,MoroccanArabic,ma -ʃ,maʃ,Harrell1962;Caubet1993,0.25,agrees,0.5,False,
+moroccan,9,all,kull,False,Ratcliffe 2021,MoroccanArabic,koll,koll,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,10,many,bəzzāf,False,Ratcliffe 2021,MoroccanArabic,bez zaf,bezzaf,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,11,one,wāħəd,False,Ratcliffe 2021,MoroccanArabic,wa ħed,waħed,Harrell1962;Caubet1993,0.0,agrees,0.4,False,
+moroccan,12,two,ʒūʒ,False,Ratcliffe 2021,MoroccanArabic,ʒuʒ,ʒuʒ,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,13,big,kbīr,False,Ratcliffe 2021,MoroccanArabic,kbi r,kbir,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,14,long,ṭwīl,False,Ratcliffe 2021,MoroccanArabic,tˁwi l,ṭwil,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,15,small,ṣɣīr,False,Ratcliffe 2021,MoroccanArabic,sˁγi rˁ,ṣɣir,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,16,woman,mra,False,Ratcliffe 2021,MoroccanArabic,mr a,mra,Harrell1962;Caubet1993,0.0,agrees,0.0,False,
+moroccan,17,man,rāʒəl,False,Ratcliffe 2021,MoroccanArabic,rˁaʒ el,raʒel,Harrell1962;Caubet1993,0.0,agrees,0.4,False,
+moroccan,18,person,bnādəm,False,Ratcliffe 2021,MoroccanArabic,sije d,siyed,Harrell1962;Caubet1993,0.667,different word,1.0,False,
+moroccan,19,fish,ħūt,False,Ratcliffe 2021,MoroccanArabic,ħut,ħut,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,20,bird,ṭīr,True,Ratcliffe 2021,MoroccanArabic,tˁir,ṭir,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,21,dog,kəlb,False,Ratcliffe 2021,MoroccanArabic,kel b,kelb,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,22,louse,gəmla,False,Ratcliffe 2021,MoroccanArabic,qe mla,qemla,Harrell1962;Caubet1993,0.2,agrees,0.4,False,
+moroccan,23,tree,ʃəʒra,False,Ratcliffe 2021,MoroccanArabic,ʃeʒ ra,ʃeʒra,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,24,seed,zrīʕa,False,Ratcliffe 2021,MoroccanArabic,ʒerr iʕa,ʒerriʕa,Harrell1962;Caubet1993,0.333,"same word, different form",0.571,False,
+moroccan,25,leaf,wərqa,False,Ratcliffe 2021,MoroccanArabic,wer qa,werqa,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,26,root,ʒdər,False,Ratcliffe 2021,MoroccanArabic,ʒde r,ʒder,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,27,bark,qəʃra,False,Ratcliffe 2021,MoroccanArabic,qeʃ rˁa,qeʃra,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,28,skin,ʒəld,False,Ratcliffe 2021,MoroccanArabic,ʒel d,ʒeld,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,29,flesh/meat,lħəm,False,Ratcliffe 2021,MoroccanArabic,lħa m,lħam,Harrell1962;Caubet1993,0.0,agrees,0.25,True,
+moroccan,30,blood,dəmm,False,Ratcliffe 2021,MoroccanArabic,de mm,demm,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,31,bone,ʕḍəm,False,Ratcliffe 2021,MoroccanArabic,ʕdˁ  em,ʕḍem,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,32,grease/fat,ʃħəm,True,Ratcliffe 2021,MoroccanArabic,ʃħe m,ʃħem,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,33,egg,bīḍa,False,Ratcliffe 2021,MoroccanArabic,bidˁ a,biḍa,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,34,horn,qərn,False,Ratcliffe 2021,MoroccanArabic,qer  ˁn,qern,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,35,tail,ʃuwwāl,False,Ratcliffe 2021,MoroccanArabic,ʃuw wal,ʃuwwal,Harrell1962;Caubet1993,0.0,agrees,0.167,False,
+moroccan,36,feather,rīʃa,False,Ratcliffe 2021,MoroccanArabic,riʃa,riʃa,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,37,hair,ʃʕər,False,Ratcliffe 2021,MoroccanArabic,ʃʕer,ʃʕer,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,38,head,rās,False,Ratcliffe 2021,MoroccanArabic,rˁas ˁ,raṣ,Harrell1962;Caubet1993,0.0,agrees,0.667,False,
+moroccan,39,ear,wədn,False,Ratcliffe 2021,MoroccanArabic,wd en,wden,Harrell1962;Caubet1993,0.5,"same word, different form",0.5,False,
+moroccan,40,eye,ʕīn,False,Ratcliffe 2021,MoroccanArabic,ʕej n,ʕeyn,Harrell1962;Caubet1993,0.25,agrees,0.5,False,
+moroccan,41,nose,nīf,False,Ratcliffe 2021,MoroccanArabic,nif,nif,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,42,mouth,fumm,False,Ratcliffe 2021,MoroccanArabic,fo mm,fomm,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,43,tooth,sənna,False,Ratcliffe 2021,MoroccanArabic,sen n,senn,Harrell1962;Caubet1993,0.25,agrees,0.4,False,
+moroccan,44,tongue,lsān,False,Ratcliffe 2021,MoroccanArabic,lsa  n,lsan,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,45,claw,ḍfər,False,Ratcliffe 2021,MoroccanArabic,dˁfe rˁ,ḍfer,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,46,foot,rʒəl,False,Ratcliffe 2021,MoroccanArabic,rʒel,rʒel,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,47,knee,rəkba,False,Ratcliffe 2021,MoroccanArabic,rok ba,rokba,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,48,hand,yədd,False,Ratcliffe 2021,MoroccanArabic,idd,ʔidd,Harrell1962;Caubet1993,0.333,"same word, different form",0.5,False,
+moroccan,49,belly,kərʃ,False,Ratcliffe 2021,MoroccanArabic,ker ʃ,kerʃ,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,50,neck,ʕnəq,False,Ratcliffe 2021,MoroccanArabic,ʕenq,ʕenq,Harrell1962;Caubet1993,0.5,"same word, different form",0.5,False,
+moroccan,51,breast,bəzzūla,False,Ratcliffe 2021,MoroccanArabic,bez zul a,bezzula,Harrell1962;Caubet1993,0.0,agrees,0.286,False,
+moroccan,52,heart,qəlb,False,Ratcliffe 2021,MoroccanArabic,qel b,qelb,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,53,liver,kəbda,False,Ratcliffe 2021,MoroccanArabic,keb da,kebda,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,54,drink,ʃrəb,False,Ratcliffe 2021,MoroccanArabic,ʃre b,ʃreb,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,55,eat,klā,False,Ratcliffe 2021,MoroccanArabic,kla,kla,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,56,bite,ʕəḍḍ,False,Ratcliffe 2021,MoroccanArabic,ʕed ˁdˁ,ʕedḍ,Harrell1962;Caubet1993,0.0,agrees,0.5,False,
+moroccan,57,see,ʃāf,False,Ratcliffe 2021,MoroccanArabic,ʃaf,ʃaf,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,58,hear,sməʕ,False,Ratcliffe 2021,MoroccanArabic,sm eʕ,smeʕ,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,59,know,ʕrəf,False,Ratcliffe 2021,MoroccanArabic,ʕrˁe  f,ʕref,Harrell1962;Caubet1993,0.0,agrees,0.25,True,
+moroccan,60,sleep,nʕəs,False,Ratcliffe 2021,MoroccanArabic,nʕes,nʕes,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,61,die,māt,False,Ratcliffe 2021,MoroccanArabic,mat,mat,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,62,kill,qtəl,False,Ratcliffe 2021,MoroccanArabic,qtel,qtel,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,63,swim,ʕām,False,Ratcliffe 2021,MoroccanArabic,ʕa m,ʕam,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,64,fly,ṭār,False,Ratcliffe 2021,MoroccanArabic,tˁar,ṭar,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,65,walk,tməʃʃa,False,Ratcliffe 2021,MoroccanArabic,mʃ a,mʃa,Harrell1962;Caubet1993,0.4,"same word, different form",0.5,False,
+moroccan,66,come,ʒā,False,Ratcliffe 2021,MoroccanArabic,ʒa,ʒa,Harrell1962;Caubet1993,0.0,agrees,0.5,False,
+moroccan,67,lie (recline),ttməd,False,Ratcliffe 2021,MoroccanArabic,ttm ed,ttmed,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,68,sit,gləs,False,Ratcliffe 2021,MoroccanArabic,gle s,gles,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,69,stand,wqəf,False,Ratcliffe 2021,MoroccanArabic,wq ef,wqef,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,70,give,ʕṭā,False,Ratcliffe 2021,MoroccanArabic,ʕtˁa,ʕṭa,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,71,say,gāl,False,Ratcliffe 2021,MoroccanArabic,q(g )al,qal,Harrell1962;Caubet1993,0.25,agrees,0.667,False,
+moroccan,72,sun,ʃəmʃ,False,Ratcliffe 2021,MoroccanArabic,ʃe mʃ,ʃemʃ,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,73,moon,qmər,False,Ratcliffe 2021,MoroccanArabic,ga mrˁ  a,gamra,Harrell1962;Caubet1993,0.8,different word,0.8,False,
+moroccan,74,star,nəʒma,False,Ratcliffe 2021,MoroccanArabic,neʒ ma,neʒma,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,75,water,mā,False,Ratcliffe 2021,MoroccanArabic,ma,ma,Harrell1962;Caubet1993,0.0,agrees,0.5,False,
+moroccan,76,rain,ʃta,False,Ratcliffe 2021,MoroccanArabic,ʃta,ʃta,Harrell1962;Caubet1993,0.0,agrees,0.0,False,
+moroccan,77,stone,ħəʒra,False,Ratcliffe 2021,MoroccanArabic,ħeʒ ra,ħeʒra,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,78,sand,rəmla,False,Ratcliffe 2021,MoroccanArabic,rˁe mla,remla,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,79,earth (soil),trāb,False,Ratcliffe 2021,MoroccanArabic,trˁa b,trab,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,80,cloud,sħāba,False,Ratcliffe 2021,MoroccanArabic,γm am  a,ɣmama,Harrell1962;Caubet1993,0.6,different word,0.8,False,
+moroccan,81,smoke,dəxxān,False,Ratcliffe 2021,MoroccanArabic,dox xan,doxxan,Harrell1962;Caubet1993,0.0,agrees,0.333,False,
+moroccan,82,fire,ʕāfya,False,Ratcliffe 2021,MoroccanArabic,ʕafj a,ʕafya,Harrell1962;Caubet1993,0.0,agrees,0.2,False,
+moroccan,83,ash,rmād,False,Ratcliffe 2021,MoroccanArabic,rˁm adˁ,rmaḍ,Harrell1962;Caubet1993,0.0,agrees,0.5,False,
+moroccan,84,burn (intr.),tħrəq,False,Ratcliffe 2021,MoroccanArabic,ħre q,ħreq,Harrell1962;Caubet1993,0.2,agrees,0.4,True,
+moroccan,85,path,ṭrīq,False,Ratcliffe 2021,MoroccanArabic,tˁrˁiq,ṭriq,Harrell1962;Caubet1993,0.0,agrees,0.25,True,
+moroccan,86,mountain,ʒbəl,False,Ratcliffe 2021,MoroccanArabic,ʒbe l,ʒbel,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,87,red,ħmər,False,Ratcliffe 2021,MoroccanArabic,ħm erˁ,ħmer,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,88,green,xḍər,False,Ratcliffe 2021,MoroccanArabic,xdˁ er,xḍer,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,89,yellow,ṣfər,False,Ratcliffe 2021,MoroccanArabic,sˁfe r,ṣfer,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,90,white,byəḍ,False,Ratcliffe 2021,MoroccanArabic,bje dˁ,byeḍ,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,91,black,kħəl,False,Ratcliffe 2021,MoroccanArabic,kħe l,kħel,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,92,night,līl,False,Ratcliffe 2021,MoroccanArabic,lila,lila,Harrell1962;Caubet1993,0.25,agrees,0.5,False,
+moroccan,93,hot,sxūn,False,Ratcliffe 2021,MoroccanArabic,"dafi,  sxu n",dafi,Harrell1962;Caubet1993,0.0,agrees,1.0,True,
+moroccan,94,cold,bārəd,False,Ratcliffe 2021,MoroccanArabic,bar ed,bared,Harrell1962;Caubet1993,0.0,agrees,0.4,False,
+moroccan,95,full,ʕāmər,False,Ratcliffe 2021,MoroccanArabic,ʕa me r,ʕamer,Harrell1962;Caubet1993,0.0,agrees,0.4,False,
+moroccan,96,new,ʒdīd,False,Ratcliffe 2021,MoroccanArabic,ʒdi d,ʒdid,Harrell1962;Caubet1993,0.0,agrees,0.25,False,
+moroccan,97,good,mzyān,False,Ratcliffe 2021,MoroccanArabic,me  zja n,mezyan,Harrell1962;Caubet1993,0.167,agrees,0.333,False,
+moroccan,98,round,mdəwwər,False,Ratcliffe 2021,MoroccanArabic,mdˁ uww er,mḍuwwer,Harrell1962;Caubet1993,0.0,agrees,0.429,False,
+moroccan,99,dry,yābəs,False,Ratcliffe 2021,MoroccanArabic,jab es,yabes,Harrell1962;Caubet1993,0.0,agrees,0.4,False,
+moroccan,100,name,smiyya,False,Ratcliffe 2021,MoroccanArabic,smi  ja,smiya,Harrell1962;Caubet1993,0.0,agrees,0.167,False,

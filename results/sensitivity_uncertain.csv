@@ -1,0 +1,16 @@
+clade,members,support_all,support_no_uncertain,in_tree_no_uncertain
+Algerian + Moroccan,Algerian + Moroccan,1.0,1.0,True
+Emirati + Qatari,Emirati + Qatari,1.0,0.988,True
+Lebanese + Palestinian,Lebanese + Palestinian,0.856,0.855,True
+Libyan + Tunisian,Libyan + Tunisian,1.0,1.0,True
+Nile,Egyptian + Sudanese,0.433,0.624,True
+Emirati + Qatari + Kuwaiti,Emirati + Kuwaiti + Qatari,0.944,0.963,True
+Syrian + Lebanese + Palestinian,Lebanese + Palestinian + Syrian,0.983,0.958,True
+Emirati + Qatari + Kuwaiti + Saudi (Najdi),Emirati + Kuwaiti + Qatari + Saudi (Najdi),0.855,0.559,True
+Levant,Jordanian + Lebanese + Palestinian + Syrian,0.999,1.0,True
+Maghreb,Algerian + Libyan + Moroccan + Tunisian,0.938,0.917,True
+Gulf,Emirati + Kuwaiti + Omani + Qatari + Saudi (Najdi),0.706,0.911,True
+Gulf + Iraqi,Emirati + Iraqi + Kuwaiti + Omani + Qatari + Saudi (Najdi),0.993,1.0,True
+Levant + Nile,Egyptian + Jordanian + Lebanese + Palestinian + Sudanese + Syrian,0.307,0.441,True
+Gulf + Iraqi + Levant + Nile,Egyptian + Emirati + Iraqi + Jordanian + Kuwaiti + Lebanese + Omani + Palestinian + Qatari + Saudi (Najdi) + Sudanese + Syrian,0.513,0.53,True
+Gulf + Yemeni + Iraqi + Levant + Nile,Egyptian + Emirati + Iraqi + Jordanian + Kuwaiti + Lebanese + Omani + Palestinian + Qatari + Saudi (Najdi) + Sudanese + Syrian + Yemeni,0.968,0.944,True

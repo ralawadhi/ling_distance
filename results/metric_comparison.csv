@@ -1,0 +1,5 @@
+metric,description,cophenetic_r,pearson_r_vs_ldn,ldn_clades_recovered,mean_bootstrap_support
+ldn,LDN (÷ longer word),0.9115,1.0,15/15,0.833
+aligned,÷ alignment length (Heeringa),0.9113,0.9999,15/15,0.832
+raw,raw edit count,0.9073,0.9982,15/15,0.847
+ldnd,"LDND (chance-corrected, ASJP)",0.9191,0.9979,15/15,0.835

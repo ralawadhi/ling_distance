@@ -1,0 +1,18 @@
+dialect,distance,lo95,hi95,region
+Emirati,0.4115,0.356,0.4668,Gulf
+Qatari,0.4115,0.356,0.4668,Gulf
+Kuwaiti,0.4127,0.3578,0.4699,Gulf
+Saudi (Najdi),0.371,0.3165,0.4243,Gulf
+Omani,0.304,0.2502,0.365,Gulf
+Yemeni,0.3029,0.2356,0.3743,Yemen
+Iraqi,0.4134,0.3582,0.4686,Iraq
+Syrian,0.4024,0.3458,0.4637,Levant
+Lebanese,0.4039,0.3452,0.4674,Levant
+Palestinian,0.4099,0.3558,0.4714,Levant
+Jordanian,0.3886,0.3315,0.4452,Levant
+Egyptian,0.41,0.3476,0.4794,Nile
+Sudanese,0.3567,0.3012,0.4151,Nile
+Libyan,0.4694,0.4105,0.5347,Maghreb
+Tunisian,0.4611,0.4021,0.5288,Maghreb
+Algerian,0.5575,0.504,0.6157,Maghreb
+Moroccan,0.5594,0.507,0.6119,Maghreb

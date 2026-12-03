@@ -1,0 +1,23 @@
+variety,source,compared,agrees,different_word,uncertain_compared,agrees_if_uncertain,agrees_if_confident
+msa,ASJP,37,0.946,0.0,0,,0.946
+msa,Ratcliffe 2021,100,0.83,0.08,0,,0.83
+emirati,ASJP,40,0.8,0.075,4,0.5,0.833
+emirati,Ratcliffe 2021,100,0.82,0.08,8,0.5,0.848
+kuwaiti,ASJP,23,1.0,0.0,1,1.0,1.0
+saudi,ASJP,30,0.633,0.067,1,0.0,0.655
+yemeni,ASJP,40,0.925,0.025,2,1.0,0.921
+yemeni,Ratcliffe 2021,96,0.875,0.021,9,0.778,0.885
+iraqi,ASJP,40,0.95,0.0,0,,0.95
+iraqi,Ratcliffe 2021,99,0.929,0.01,1,1.0,0.929
+syrian,ASJP,40,0.9,0.0,0,,0.9
+syrian,Ratcliffe 2021,98,0.908,0.02,1,0.0,0.918
+lebanese,ASJP,40,0.85,0.075,0,,0.85
+palestinian,ASJP,31,0.871,0.032,0,,0.871
+egyptian,ASJP,40,0.95,0.025,0,,0.95
+egyptian,Ratcliffe 2021,99,0.919,0.061,0,,0.919
+sudanese,ASJP,14,0.857,0.071,2,1.0,0.833
+libyan,ASJP,33,0.697,0.061,1,1.0,0.688
+tunisian,ASJP,40,0.75,0.1,2,1.0,0.737
+algerian,ASJP,38,0.895,0.026,1,1.0,0.892
+moroccan,ASJP,37,0.946,0.027,0,,0.946
+moroccan,Ratcliffe 2021,100,0.92,0.03,2,1.0,0.918

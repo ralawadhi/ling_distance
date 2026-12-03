@@ -1,0 +1,16 @@
+clade,members,upgma,ward,complete,single,nj,noisy_upgma
+Algerian + Moroccan,Algerian + Moroccan,True,True,True,True,True,1.0
+Emirati + Qatari,Emirati + Qatari,True,True,True,True,True,1.0
+Lebanese + Palestinian,Lebanese + Palestinian,True,True,True,True,True,0.988
+Libyan + Tunisian,Libyan + Tunisian,True,True,True,True,True,1.0
+Nile,Egyptian + Sudanese,True,True,True,False,False,0.943
+Emirati + Qatari + Kuwaiti,Emirati + Kuwaiti + Qatari,True,True,True,True,True,1.0
+Syrian + Lebanese + Palestinian,Lebanese + Palestinian + Syrian,True,True,True,True,True,1.0
+Emirati + Qatari + Kuwaiti + Saudi (Najdi),Emirati + Kuwaiti + Qatari + Saudi (Najdi),True,True,True,True,True,1.0
+Levant,Jordanian + Lebanese + Palestinian + Syrian,True,True,True,True,True,1.0
+Maghreb,Algerian + Libyan + Moroccan + Tunisian,True,True,True,True,True,1.0
+Gulf,Emirati + Kuwaiti + Omani + Qatari + Saudi (Najdi),True,True,True,True,False,0.977
+Gulf + Iraqi,Emirati + Iraqi + Kuwaiti + Omani + Qatari + Saudi (Najdi),True,True,True,True,True,1.0
+Levant + Nile,Egyptian + Jordanian + Lebanese + Palestinian + Sudanese + Syrian,True,False,True,False,False,0.943
+Gulf + Iraqi + Levant + Nile,Egyptian + Emirati + Iraqi + Jordanian + Kuwaiti + Lebanese + Omani + Palestinian + Qatari + Saudi (Najdi) + Sudanese + Syrian,True,False,False,True,False,0.981
+Gulf + Yemeni + Iraqi + Levant + Nile,Egyptian + Emirati + Iraqi + Jordanian + Kuwaiti + Lebanese + Omani + Palestinian + Qatari + Saudi (Najdi) + Sudanese + Syrian + Yemeni,True,True,True,True,True,1.0

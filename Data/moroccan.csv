@@ -1,0 +1,101 @@
+id,concept,arabic,latin,notes
+1,I,أنا,ʔana,also ʔānāya
+2,you (2sg m),نتا,nta,also ntāya
+3,we,حنا,ħna,also ħnāya
+4,this (m),هادا,hāda,
+5,that (m),داك,dāk,also hādāk
+6,who,شكون,ʃkūn,
+7,what,شنو,ʃnu,"also ʔāʃnu, ʔāʃ"
+8,not,ماشي,māʃi,non-verbal; verbal is ma...ʃ
+9,all,كل,kull,also kāməl
+10,many,بزاف,bəzzāf,
+11,one,واحد,wāħəd,
+12,two,جوج,ʒūʒ,
+13,big,كبير,kbīr,
+14,long,طويل,ṭwīl,
+15,small,صغير,ṣɣīr,
+16,woman,مرا,mra,
+17,man,راجل,rāʒəl,
+18,person,بنادم,bnādəm,
+19,fish,حوت,ħūt,collective
+20,bird,طير,ṭīr,uncertain vowel; also ṭəyr
+21,dog,كلب,kəlb,
+22,louse,قملة,gəmla,
+23,tree,شجرة,ʃəʒra,
+24,seed,زريعة,zrīʕa,
+25,leaf,ورقة,wərqa,
+26,root,جدر,ʒdər,source: Harrell 1962/Caubet 1993 via Ratcliffe 2021 (was ʕərq)
+27,bark,قشرة,qəʃra,source: Harrell 1962/Caubet 1993 via Ratcliffe 2021 (was qʃər)
+28,skin,جلد,ʒəld,
+29,flesh/meat,لحم,lħəm,
+30,blood,دم,dəmm,
+31,bone,عظم,ʕḍəm,
+32,grease/fat,شحم,ʃħəm,uncertain
+33,egg,بيضة,bīḍa,
+34,horn,قرن,qərn,
+35,tail,شوّال,ʃuwwāl,source: Harrell 1962/Caubet 1993 via Ratcliffe 2021 (was ḍīl)
+36,feather,ريشة,rīʃa,
+37,hair,شعر,ʃʕər,
+38,head,راس,rās,
+39,ear,ودن,wədn,
+40,eye,عين,ʕīn,
+41,nose,نيف,nīf,
+42,mouth,فم,fumm,
+43,tooth,سنة,sənna,
+44,tongue,لسان,lsān,
+45,claw,ظفر,ḍfər,word for nail
+46,foot,رجل,rʒəl,
+47,knee,ركبة,rəkba,
+48,hand,يد,yədd,
+49,belly,كرش,kərʃ,
+50,neck,عنق,ʕnəq,
+51,breast,بزولة,bəzzūla,
+52,heart,قلب,qəlb,
+53,liver,كبدة,kəbda,
+54,drink,شرب,ʃrəb,
+55,eat,كلا,klā,
+56,bite,عض,ʕəḍḍ,
+57,see,شاف,ʃāf,
+58,hear,سمع,sməʕ,
+59,know,عرف,ʕrəf,
+60,sleep,نعس,nʕəs,
+61,die,مات,māt,
+62,kill,قتل,qtəl,
+63,swim,عام,ʕām,
+64,fly,طار,ṭār,
+65,walk,تمشّى,tməʃʃa,mʃā = go
+66,come,جا,ʒā,
+67,lie (recline),تّمد,ttməd,source: Harrell 1962/Caubet 1993 via Ratcliffe 2021 (was tkka)
+68,sit,گلس,gləs,
+69,stand,وقف,wqəf,
+70,give,عطى,ʕṭā,
+71,say,قال,gāl,
+72,sun,شمس,ʃəmʃ,
+73,moon,قمر,qmər,
+74,star,نجمة,nəʒma,
+75,water,ما,mā,usually with article: lma
+76,rain,شتا,ʃta,
+77,stone,حجرة,ħəʒra,
+78,sand,رملة,rəmla,
+79,earth (soil),تراب,trāb,
+80,cloud,سحابة,sħāba,
+81,smoke,دخان,dəxxān,
+82,fire,عافية,ʕāfya,
+83,ash,رماد,rmād,
+84,burn (intr.),تحرق,tħrəq,
+85,path,طريق,ṭrīq,
+86,mountain,جبل,ʒbəl,
+87,red,حمر,ħmər,
+88,green,خضر,xḍər,
+89,yellow,صفر,ṣfər,
+90,white,بيض,byəḍ,
+91,black,كحل,kħəl,
+92,night,ليل,līl,
+93,hot,سخون,sxūn,
+94,cold,بارد,bārəd,
+95,full,عامر,ʕāmər,
+96,new,جديد,ʒdīd,
+97,good,مزيان,mzyān,
+98,round,مدوّر,mdəwwər,
+99,dry,يابس,yābəs,source: Harrell 1962/Caubet 1993 via Ratcliffe 2021 (was nāʃəf)
+100,name,سمية,smiyya,

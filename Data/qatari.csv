@@ -1,0 +1,101 @@
+id,concept,arabic,latin,notes
+1,I,أنا,ʔana,
+2,you (2sg m),إنت,ʔint,
+3,we,إحنا,ʔiħna,also niħin
+4,this (m),هذا,hāða,
+5,that (m),هذاك,hāðāk,
+6,who,منو,minu,
+7,what,شنو,ʃinu,also ʃu
+8,not,ما,mā,also mub
+9,all,كل,kill,
+10,many,وايد,wāyid,
+11,one,واحد,wāħid,
+12,two,ثنين,θnēn,
+13,big,چبير,čibīr,
+14,long,طويل,ṭawīl,
+15,small,صغيّر,ṣɣayyir,
+16,woman,حرمة,ħurma,
+17,man,ريّال,rayyāl,
+18,person,آدمي,ʔādmi,uncertain
+19,fish,سمچ,simač,collective
+20,bird,طير,ṭēr,
+21,dog,چلب,čalb,
+22,louse,قملة,gamla,
+23,tree,شجرة,ʃiʤra,
+24,seed,بذرة,biðra,uncertain; also ħabba
+25,leaf,ورقة,waraga,
+26,root,عرق,ʕirg,
+27,bark,قشر,giʃr,uncertain
+28,skin,جلد,yild,
+29,flesh/meat,لحم,laħam,
+30,blood,دم,damm,
+31,bone,عظم,ʕaẓim,
+32,grease/fat,شحم,ʃaħam,uncertain
+33,egg,بيضة,bēẓa,
+34,horn,قرن,garn,
+35,tail,ذيل,ðēl,
+36,feather,ريشة,rīʃa,
+37,hair,شعر,ʃaʕar,
+38,head,راس,rās,
+39,ear,إذن,ʔiðin,
+40,eye,عين,ʕēn,
+41,nose,خشم,xaʃim,
+42,mouth,ثم,θimm,uncertain
+43,tooth,سن,sinn,
+44,tongue,لسان,lsān,
+45,claw,ظفر,ẓifir,word for nail
+46,foot,ريل,rīl,
+47,knee,ركبة,rukba,
+48,hand,إيد,ʔīd,
+49,belly,بطن,baṭin,
+50,neck,رقبة,rugba,
+51,breast,ديس,dēs,uncertain
+52,heart,قلب,galb,
+53,liver,چبد,čabd,
+54,drink,شرب,ʃirib,
+55,eat,كل,kal,
+56,bite,عض,ʕaẓẓ,
+57,see,شاف,ʃāf,
+58,hear,سمع,simaʕ,
+59,know,عرف,ʕiraf,
+60,sleep,رقد,rigad,also nām
+61,die,مات,māt,
+62,kill,كتل,kital,uncertain
+63,swim,سبح,sibaħ,
+64,fly,طار,ṭār,
+65,walk,مشى,miʃa,
+66,come,يا,yā,
+67,lie (recline),انسدح,ʔinsidaħ,
+68,sit,يلس,yilas,
+69,stand,وقف,wigaf,also gām
+70,give,عطى,ʕaṭa,
+71,say,قال,gāl,
+72,sun,شمس,ʃams,
+73,moon,قمر,gamar,
+74,star,نجمة,niyma,uncertain; also niʤma
+75,water,ماي,māy,
+76,rain,مطر,muṭar,
+77,stone,حصاة,ħaṣa,
+78,sand,رمل,ramil,
+79,earth (soil),تراب,trāb,
+80,cloud,غيمة,ɣēma,
+81,smoke,دخان,dixxān,
+82,fire,نار,nār,
+83,ash,رماد,rmād,
+84,burn (intr.),احترق,ħtarag,
+85,path,طريق,ṭarīg,uncertain; also ṭarīʤ
+86,mountain,جبل,yibal,uncertain
+87,red,أحمر,ʔaħmar,
+88,green,أخضر,ʔaxẓar,
+89,yellow,أصفر,ʔaṣfar,
+90,white,أبيض,ʔabyaẓ,
+91,black,أسود,ʔaswad,
+92,night,ليل,lēl,
+93,hot,حار,ħārr,
+94,cold,بارد,bārid,
+95,full,مليان,malyān,also matrūs
+96,new,يديد,yidīd,
+97,good,زين,zēn,
+98,round,مدوّر,mdawwar,
+99,dry,يابس,yābis,
+100,name,اسم,ʔisim,

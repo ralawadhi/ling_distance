@@ -1,0 +1,137 @@
+a,b,km,ldn,predicted,residual,region
+Emirati,Qatari,302.0,0.007,0.1207,-0.1137,Gulf
+Emirati,Kuwaiti,837.0,0.0594,0.2445,-0.1851,Gulf
+Emirati,Saudi (Najdi),779.0,0.0932,0.2358,-0.1426,Gulf
+Emirati,Omani,420.0,0.1659,0.1607,0.0052,Gulf
+Emirati,Yemeni,1467.0,0.3474,0.3126,0.0348,between regions
+Emirati,Iraqi,1385.0,0.1817,0.3056,-0.124,between regions
+Emirati,Syrian,2023.0,0.3087,0.3517,-0.0429,between regions
+Emirati,Lebanese,2107.0,0.3546,0.3566,-0.002,between regions
+Emirati,Palestinian,2044.0,0.3387,0.3529,-0.0142,between regions
+Emirati,Jordanian,1987.0,0.2621,0.3495,-0.0874,between regions
+Emirati,Egyptian,2366.0,0.3673,0.3707,-0.0034,between regions
+Emirati,Sudanese,2484.0,0.2879,0.3766,-0.0887,between regions
+Emirati,Libyan,4100.0,0.3108,0.4375,-0.1267,between regions
+Emirati,Tunisian,4403.0,0.3766,0.4461,-0.0695,between regions
+Emirati,Algerian,5036.0,0.5298,0.4624,0.0674,between regions
+Emirati,Moroccan,6024.0,0.5253,0.4842,0.0411,between regions
+Qatari,Kuwaiti,574.0,0.0524,0.1987,-0.1463,Gulf
+Qatari,Saudi (Najdi),493.0,0.0927,0.1802,-0.0875,Gulf
+Qatari,Omani,722.0,0.1709,0.2265,-0.0556,Gulf
+Qatari,Yemeni,1342.0,0.3494,0.3018,0.0476,between regions
+Qatari,Iraqi,1130.0,0.1747,0.2809,-0.1063,between regions
+Qatari,Syrian,1733.0,0.3137,0.3329,-0.0191,between regions
+Qatari,Lebanese,1818.0,0.3596,0.3387,0.0209,between regions
+Qatari,Palestinian,1747.0,0.3437,0.3339,0.0099,between regions
+Qatari,Jordanian,1691.0,0.2691,0.3299,-0.0608,between regions
+Qatari,Egyptian,2064.0,0.3673,0.3541,0.0132,between regions
+Qatari,Sudanese,2253.0,0.2809,0.3647,-0.0838,between regions
+Qatari,Libyan,3798.0,0.3111,0.4282,-0.117,between regions
+Qatari,Tunisian,4106.0,0.3766,0.4376,-0.061,between regions
+Qatari,Algerian,4738.0,0.5298,0.455,0.0748,between regions
+Qatari,Moroccan,5724.0,0.5245,0.478,0.0465,between regions
+Kuwaiti,Saudi (Najdi),535.0,0.1085,0.1901,-0.0816,Gulf
+Kuwaiti,Omani,1220.0,0.1636,0.2902,-0.1266,Gulf
+Kuwaiti,Yemeni,1606.0,0.3605,0.3236,0.0368,between regions
+Kuwaiti,Iraqi,557.0,0.1497,0.195,-0.0453,between regions
+Kuwaiti,Syrian,1200.0,0.3226,0.2882,0.0344,between regions
+Kuwaiti,Lebanese,1283.0,0.3698,0.2964,0.0734,between regions
+Kuwaiti,Palestinian,1250.0,0.3501,0.2932,0.0569,between regions
+Kuwaiti,Jordanian,1188.0,0.2796,0.287,-0.0074,between regions
+Kuwaiti,Egyptian,1618.0,0.3787,0.3245,0.0542,between regions
+Kuwaiti,Sudanese,2208.0,0.284,0.3623,-0.0783,between regions
+Kuwaiti,Libyan,3320.0,0.3418,0.4118,-0.07,between regions
+Kuwaiti,Tunisian,3593.0,0.395,0.4214,-0.0264,between regions
+Kuwaiti,Algerian,4227.0,0.5459,0.4412,0.1047,between regions
+Kuwaiti,Moroccan,5229.0,0.536,0.467,0.069,between regions
+Saudi (Najdi),Omani,1196.0,0.1252,0.2878,-0.1626,Gulf
+Saudi (Najdi),Yemeni,1071.0,0.3138,0.2744,0.0393,between regions
+Saudi (Najdi),Iraqi,983.0,0.1613,0.264,-0.1027,between regions
+Saudi (Najdi),Syrian,1404.0,0.3122,0.3073,0.0049,between regions
+Saudi (Najdi),Lebanese,1487.0,0.3467,0.3143,0.0324,between regions
+Saudi (Najdi),Palestinian,1369.0,0.3282,0.3042,0.024,between regions
+Saudi (Najdi),Jordanian,1324.0,0.2352,0.3002,-0.065,between regions
+Saudi (Najdi),Egyptian,1634.0,0.3522,0.3257,0.0264,between regions
+Saudi (Najdi),Sudanese,1793.0,0.2526,0.337,-0.0844,between regions
+Saudi (Najdi),Libyan,3372.0,0.3431,0.4137,-0.0706,between regions
+Saudi (Najdi),Tunisian,3711.0,0.3998,0.4254,-0.0256,between regions
+Saudi (Najdi),Algerian,4338.0,0.538,0.4443,0.0937,between regions
+Saudi (Najdi),Moroccan,5303.0,0.5357,0.4687,0.0669,between regions
+Omani,Yemeni,1747.0,0.2963,0.3339,-0.0375,between regions
+Omani,Iraqi,1745.0,0.2014,0.3337,-0.1323,between regions
+Omani,Syrian,2419.0,0.2959,0.3734,-0.0775,between regions
+Omani,Lebanese,2502.0,0.3284,0.3775,-0.0491,between regions
+Omani,Palestinian,2452.0,0.3104,0.375,-0.0646,between regions
+Omani,Jordanian,2393.0,0.2516,0.3721,-0.1204,between regions
+Omani,Egyptian,2783.0,0.3414,0.3904,-0.049,between regions
+Omani,Sudanese,2849.0,0.2573,0.3933,-0.1359,between regions
+Omani,Libyan,4514.0,0.3383,0.4492,-0.1109,between regions
+Omani,Tunisian,4808.0,0.3429,0.4568,-0.1139,between regions
+Omani,Algerian,5441.0,0.4897,0.4718,0.0179,between regions
+Omani,Moroccan,6435.0,0.4957,0.4922,0.0035,between regions
+Yemeni,Iraqi,1996.0,0.3626,0.35,0.0125,between regions
+Yemeni,Syrian,2168.0,0.3899,0.3601,0.0298,between regions
+Yemeni,Lebanese,2236.0,0.3912,0.3638,0.0274,between regions
+Yemeni,Palestinian,2039.0,0.3955,0.3526,0.0429,between regions
+Yemeni,Jordanian,2025.0,0.3408,0.3518,-0.011,between regions
+Yemeni,Egyptian,2100.0,0.3502,0.3562,-0.006,between regions
+Yemeni,Sudanese,1246.0,0.2752,0.2928,-0.0176,between regions
+Yemeni,Libyan,3678.0,0.3816,0.4243,-0.0427,between regions
+Yemeni,Tunisian,4113.0,0.4185,0.4379,-0.0194,between regions
+Yemeni,Algerian,4695.0,0.5291,0.4539,0.0752,between regions
+Yemeni,Moroccan,5553.0,0.5442,0.4743,0.0699,between regions
+Iraqi,Syrian,750.0,0.3044,0.2311,0.0732,between regions
+Iraqi,Lebanese,824.0,0.3487,0.2426,0.1061,between regions
+Iraqi,Palestinian,874.0,0.3207,0.2497,0.071,between regions
+Iraqi,Jordanian,805.0,0.2455,0.2397,0.0057,between regions
+Iraqi,Egyptian,1294.0,0.3599,0.2974,0.0625,between regions
+Iraqi,Sudanese,2310.0,0.2539,0.3678,-0.1139,between regions
+Iraqi,Libyan,2894.0,0.3382,0.3952,-0.057,between regions
+Iraqi,Tunisian,3119.0,0.3978,0.4043,-0.0064,between regions
+Iraqi,Algerian,3751.0,0.5466,0.4267,0.12,between regions
+Iraqi,Moroccan,4768.0,0.538,0.4558,0.0822,between regions
+Syrian,Lebanese,84.0,0.0815,-0.0348,0.1163,Levant
+Syrian,Palestinian,217.0,0.0673,0.0805,-0.0132,Levant
+Syrian,Jordanian,177.0,0.1616,0.0558,0.1058,Levant
+Syrian,Egyptian,614.0,0.2451,0.2068,0.0383,between regions
+Syrian,Sudanese,2037.0,0.2969,0.3525,-0.0556,between regions
+Syrian,Libyan,2146.0,0.3856,0.3588,0.0268,between regions
+Syrian,Tunisian,2394.0,0.424,0.3721,0.0519,between regions
+Syrian,Algerian,3028.0,0.485,0.4007,0.0844,between regions
+Syrian,Moroccan,4035.0,0.5004,0.4355,0.0649,between regions
+Lebanese,Palestinian,236.0,0.0445,0.0907,-0.0462,Levant
+Lebanese,Jordanian,219.0,0.1537,0.0816,0.0721,Levant
+Lebanese,Egyptian,587.0,0.2812,0.2014,0.0798,between regions
+Lebanese,Sudanese,2066.0,0.3335,0.3542,-0.0207,between regions
+Lebanese,Libyan,2070.0,0.4152,0.3545,0.0607,between regions
+Lebanese,Tunisian,2312.0,0.4413,0.3679,0.0734,between regions
+Lebanese,Algerian,2946.0,0.502,0.3973,0.1047,between regions
+Lebanese,Moroccan,3955.0,0.5092,0.4331,0.0761,between regions
+Palestinian,Jordanian,70.0,0.1097,-0.0569,0.1667,Levant
+Palestinian,Egyptian,426.0,0.2519,0.1624,0.0894,between regions
+Palestinian,Sudanese,1830.0,0.3114,0.3395,-0.0281,between regions
+Palestinian,Libyan,2070.0,0.3952,0.3545,0.0407,between regions
+Palestinian,Tunisian,2360.0,0.4308,0.3704,0.0604,between regions
+Palestinian,Algerian,2992.0,0.4899,0.3992,0.0907,between regions
+Palestinian,Moroccan,3983.0,0.4962,0.434,0.0623,between regions
+Jordanian,Egyptian,495.0,0.3013,0.1807,0.1207,between regions
+Jordanian,Sudanese,1861.0,0.2814,0.3415,-0.0601,between regions
+Jordanian,Libyan,2133.0,0.3679,0.3581,0.0098,between regions
+Jordanian,Tunisian,2416.0,0.4242,0.3732,0.051,between regions
+Jordanian,Algerian,3049.0,0.5262,0.4015,0.1247,between regions
+Jordanian,Moroccan,4043.0,0.5242,0.4358,0.0884,between regions
+Egyptian,Sudanese,1622.0,0.2548,0.3248,-0.0701,Nile
+Egyptian,Libyan,1739.0,0.3979,0.3333,0.0646,between regions
+Egyptian,Tunisian,2089.0,0.4388,0.3556,0.0832,between regions
+Egyptian,Algerian,2709.0,0.5057,0.3871,0.1185,between regions
+Egyptian,Moroccan,3669.0,0.515,0.424,0.091,between regions
+Sudanese,Libyan,2747.0,0.3401,0.3888,-0.0487,between regions
+Sudanese,Tunisian,3239.0,0.4185,0.4088,0.0096,between regions
+Sudanese,Algerian,3748.0,0.5025,0.4266,0.0759,between regions
+Sudanese,Moroccan,4493.0,0.5051,0.4486,0.0565,between regions
+Libyan,Tunisian,515.0,0.1266,0.1855,-0.0589,Maghreb
+Libyan,Algerian,1019.0,0.33,0.2684,0.0616,Maghreb
+Libyan,Moroccan,1931.0,0.3619,0.346,0.0158,Maghreb
+Tunisian,Algerian,634.0,0.2844,0.2107,0.0737,Maghreb
+Tunisian,Moroccan,1652.0,0.3376,0.3271,0.0105,Maghreb
+Algerian,Moroccan,1030.0,0.121,0.2697,-0.1487,Maghreb
